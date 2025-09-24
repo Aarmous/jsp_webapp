@@ -1,0 +1,842 @@
+24-Sep-2025 09:19:21.763 Á¤º¸ [main] org.apache.catalina.startup.VersionLoggerListener.log ¼­¹ö ¹öÀü ÀÌ¸§:    Apache Tomcat/9.0.109
+24-Sep-2025 09:19:21.773 Á¤º¸ [main] org.apache.catalina.startup.VersionLoggerListener.log Server ºôµå ½Ã°¢:  Sep 1 2025 12:15:33 UTC
+24-Sep-2025 09:19:21.776 Á¤º¸ [main] org.apache.catalina.startup.VersionLoggerListener.log Server ¹öÀü ¹øÈ£:  9.0.109.0
+24-Sep-2025 09:19:21.778 Á¤º¸ [main] org.apache.catalina.startup.VersionLoggerListener.log ¿î¿µÃ¼Á¦ ÀÌ¸§:     Windows 10
+24-Sep-2025 09:19:21.778 Á¤º¸ [main] org.apache.catalina.startup.VersionLoggerListener.log ¿î¿µÃ¼Á¦ ¹öÀü:     10.0
+24-Sep-2025 09:19:21.779 Á¤º¸ [main] org.apache.catalina.startup.VersionLoggerListener.log ¾ÆÅ°ÅØÃ³:          amd64
+24-Sep-2025 09:19:21.779 Á¤º¸ [main] org.apache.catalina.startup.VersionLoggerListener.log ÀÚ¹Ù È¨:           C:\Program Files\Eclipse Adoptium\jdk-17.0.16.8-hotspot
+24-Sep-2025 09:19:21.780 Á¤º¸ [main] org.apache.catalina.startup.VersionLoggerListener.log JVM ¹öÀü:          17.0.16+8
+24-Sep-2025 09:19:21.781 Á¤º¸ [main] org.apache.catalina.startup.VersionLoggerListener.log JVM º¥´õ:          Eclipse Adoptium
+24-Sep-2025 09:19:21.781 Á¤º¸ [main] org.apache.catalina.startup.VersionLoggerListener.log CATALINA_BASE:     C:\dev\workspace\jsp_webapp\src\main\webapp
+24-Sep-2025 09:19:21.781 Á¤º¸ [main] org.apache.catalina.startup.VersionLoggerListener.log CATALINA_HOME:     C:\dev\apache-tomcat-9.0.109
+24-Sep-2025 09:19:21.792 Á¤º¸ [main] org.apache.catalina.startup.VersionLoggerListener.log ¸í·É Çà ¾Æ±Ô¸ÕÆ®:  --add-opens=java.base/java.lang=ALL-UNNAMED
+24-Sep-2025 09:19:21.792 Á¤º¸ [main] org.apache.catalina.startup.VersionLoggerListener.log ¸í·É Çà ¾Æ±Ô¸ÕÆ®:  --add-opens=java.base/java.io=ALL-UNNAMED
+24-Sep-2025 09:19:21.792 Á¤º¸ [main] org.apache.catalina.startup.VersionLoggerListener.log ¸í·É Çà ¾Æ±Ô¸ÕÆ®:  --add-opens=java.base/java.util=ALL-UNNAMED
+24-Sep-2025 09:19:21.793 Á¤º¸ [main] org.apache.catalina.startup.VersionLoggerListener.log ¸í·É Çà ¾Æ±Ô¸ÕÆ®:  --add-opens=java.base/java.util.concurrent=ALL-UNNAMED
+24-Sep-2025 09:19:21.794 Á¤º¸ [main] org.apache.catalina.startup.VersionLoggerListener.log ¸í·É Çà ¾Æ±Ô¸ÕÆ®:  --add-opens=java.rmi/sun.rmi.transport=ALL-UNNAMED
+24-Sep-2025 09:19:21.794 Á¤º¸ [main] org.apache.catalina.startup.VersionLoggerListener.log ¸í·É Çà ¾Æ±Ô¸ÕÆ®:  -Dcatalina.home=C:\dev\apache-tomcat-9.0.109
+24-Sep-2025 09:19:21.794 Á¤º¸ [main] org.apache.catalina.startup.VersionLoggerListener.log ¸í·É Çà ¾Æ±Ô¸ÕÆ®:  -Dcatalina.base=C:\dev\workspace\jsp_webapp\src\main\webapp
+24-Sep-2025 09:19:21.796 Á¤º¸ [main] org.apache.catalina.startup.VersionLoggerListener.log ¸í·É Çà ¾Æ±Ô¸ÕÆ®:  -Djava.io.tmpdir=C:\dev\workspace\jsp_webapp\src\main\webapp\temp
+24-Sep-2025 09:19:21.796 Á¤º¸ [main] org.apache.catalina.startup.VersionLoggerListener.log ¸í·É Çà ¾Æ±Ô¸ÕÆ®:  -Djava.util.logging.config.file=C:\dev\workspace\jsp_webapp\src\main\webapp\conf\logging.properties
+24-Sep-2025 09:19:21.796 Á¤º¸ [main] org.apache.catalina.startup.VersionLoggerListener.log ¸í·É Çà ¾Æ±Ô¸ÕÆ®:  -Djava.util.logging.manager=org.apache.juli.ClassLoaderLogManager
+24-Sep-2025 09:19:21.797 Á¤º¸ [main] org.apache.catalina.startup.VersionLoggerListener.log ¸í·É Çà ¾Æ±Ô¸ÕÆ®:  -javaagent:C:\Program Files\JetBrains\IntelliJ IDEA Community Edition 2025.2.2\lib\idea_rt.jar=55945
+24-Sep-2025 09:19:21.798 Á¤º¸ [main] org.apache.catalina.startup.VersionLoggerListener.log ¸í·É Çà ¾Æ±Ô¸ÕÆ®:  -Dfile.encoding=UTF-8
+24-Sep-2025 09:19:21.992 Á¤º¸ [main] org.apache.catalina.core.AprLifecycleListener.lifecycleEvent APR ¹öÀü [1.7.4]À»(¸¦) »ç¿ëÇÑ, APR ±â¹İ Apache Tomcat Native ¶óÀÌºê·¯¸® [1.3.1]À»(¸¦) ·ÎµåÇß½À´Ï´Ù.
+24-Sep-2025 09:19:21.999 Á¤º¸ [main] org.apache.catalina.core.AprLifecycleListener.lifecycleEvent APR ¿ë·®Á¤º¸µé: IPv6 [true], sendfile [true], accept filters [false], random [true], UDS [true].
+24-Sep-2025 09:19:22.001 Á¤º¸ [main] org.apache.catalina.core.AprLifecycleListener.lifecycleEvent APR/OpenSSL ¼³Á¤: useAprConnector [false], useOpenSSL [true]
+24-Sep-2025 09:19:22.024 Á¤º¸ [main] org.apache.catalina.core.AprLifecycleListener.initializeSSL OpenSSLÀÌ ¼º°øÀûÀ¸·Î ÃÊ±âÈ­µÇ¾ú½À´Ï´Ù: [OpenSSL 3.0.14 4 Jun 2024]
+24-Sep-2025 09:19:22.571 Á¤º¸ [main] org.apache.coyote.AbstractProtocol.init ÇÁ·ÎÅäÄİ ÇÚµé·¯ ["http-nio-8080"]À»(¸¦) ÃÊ±âÈ­ÇÕ´Ï´Ù.
+24-Sep-2025 09:19:22.599 Á¤º¸ [main] org.apache.catalina.startup.Catalina.load [1383] ¹Ğ¸®ÃÊ ³»¿¡ ¼­¹ö°¡ ÃÊ±âÈ­µÇ¾ú½À´Ï´Ù.
+24-Sep-2025 09:19:22.674 Á¤º¸ [main] org.apache.catalina.core.StandardService.startInternal ¼­ºñ½º [Catalina]À»(¸¦) ½ÃÀÛÇÕ´Ï´Ù.
+24-Sep-2025 09:19:22.674 Á¤º¸ [main] org.apache.catalina.core.StandardEngine.startInternal ¼­¹ö ¿£ÁøÀ» ½ÃÀÛÇÕ´Ï´Ù: [Apache Tomcat/9.0.109]
+24-Sep-2025 09:19:22.691 Á¤º¸ [main] org.apache.catalina.startup.HostConfig.deployDescriptor ¹èÄ¡ descriptor [C:\dev\workspace\jsp_webapp\src\main\webapp\conf\Catalina\localhost\ROOT.xml]À»(¸¦) ¹èÄ¡ÇÕ´Ï´Ù.
+24-Sep-2025 09:19:23.455 °æ°í [main] org.apache.catalina.util.SessionIdGeneratorBase.createSecureRandom [SHA1PRNG] ¾Ë°í¸®ÁòÀ» »ç¿ëÇÏ¿©, ¼¼¼Ç ID¸¦ »ı¼ºÇÏ±â À§ÇÑ SecureRandom °´Ã¼¸¦ »ı¼ºÇÏ´Âµ¥, [120] ¹Ğ¸®ÃÊ°¡ ¼Ò¿äµÆ½À´Ï´Ù.
+24-Sep-2025 09:19:23.506 Á¤º¸ [main] org.apache.catalina.startup.HostConfig.deployDescriptor ¹èÄ¡ descriptor [C:\dev\workspace\jsp_webapp\src\main\webapp\conf\Catalina\localhost\ROOT.xml]ÀÇ ¹èÄ¡°¡ [815] ¹Ğ¸®ÃÊ ³»¿¡ ¿Ï·áµÇ¾ú½À´Ï´Ù.
+24-Sep-2025 09:19:23.514 Á¤º¸ [main] org.apache.coyote.AbstractProtocol.start ÇÁ·ÎÅäÄİ ÇÚµé·¯ ["http-nio-8080"]À»(¸¦) ½ÃÀÛÇÕ´Ï´Ù.
+24-Sep-2025 09:19:23.639 Á¤º¸ [main] org.apache.catalina.startup.Catalina.start ¼­¹ö°¡ [1040] ¹Ğ¸®ÃÊ ³»¿¡ ½ÃÀÛµÇ¾ú½À´Ï´Ù.
+24-Sep-2025 09:33:19.726 Á¤º¸ [Thread-1] org.apache.coyote.AbstractProtocol.pause ÇÁ·ÎÅäÄİ ÇÚµé·¯ ["http-nio-8080"]À»(¸¦) ÀÏ½Ã Á¤Áö Áß
+24-Sep-2025 09:33:19.987 Á¤º¸ [Thread-1] org.apache.catalina.core.StandardService.stopInternal ¼­ºñ½º [Catalina]À»(¸¦) ÁßÁö½ÃÅµ´Ï´Ù.
+24-Sep-2025 09:33:20.003 Á¤º¸ [Thread-1] org.apache.coyote.AbstractProtocol.stop ÇÁ·ÎÅäÄİ ÇÚµé·¯ ["http-nio-8080"]À»(¸¦) ÁßÁö½ÃÅµ´Ï´Ù.
+24-Sep-2025 09:33:20.025 Á¤º¸ [Thread-1] org.apache.coyote.AbstractProtocol.destroy ÇÁ·ÎÅäÄİ ÇÚµé·¯ ["http-nio-8080"]À»(¸¦) ¼Ò¸ê½ÃÅµ´Ï´Ù.
+24-Sep-2025 09:33:23.944 Á¤º¸ [main] org.apache.catalina.startup.VersionLoggerListener.log ¼­¹ö ¹öÀü ÀÌ¸§:    Apache Tomcat/9.0.109
+24-Sep-2025 09:33:23.950 Á¤º¸ [main] org.apache.catalina.startup.VersionLoggerListener.log Server ºôµå ½Ã°¢:  Sep 1 2025 12:15:33 UTC
+24-Sep-2025 09:33:23.950 Á¤º¸ [main] org.apache.catalina.startup.VersionLoggerListener.log Server ¹öÀü ¹øÈ£:  9.0.109.0
+24-Sep-2025 09:33:23.952 Á¤º¸ [main] org.apache.catalina.startup.VersionLoggerListener.log ¿î¿µÃ¼Á¦ ÀÌ¸§:     Windows 10
+24-Sep-2025 09:33:23.953 Á¤º¸ [main] org.apache.catalina.startup.VersionLoggerListener.log ¿î¿µÃ¼Á¦ ¹öÀü:     10.0
+24-Sep-2025 09:33:23.954 Á¤º¸ [main] org.apache.catalina.startup.VersionLoggerListener.log ¾ÆÅ°ÅØÃ³:          amd64
+24-Sep-2025 09:33:23.954 Á¤º¸ [main] org.apache.catalina.startup.VersionLoggerListener.log ÀÚ¹Ù È¨:           C:\Program Files\Eclipse Adoptium\jdk-17.0.16.8-hotspot
+24-Sep-2025 09:33:23.954 Á¤º¸ [main] org.apache.catalina.startup.VersionLoggerListener.log JVM ¹öÀü:          17.0.16+8
+24-Sep-2025 09:33:23.955 Á¤º¸ [main] org.apache.catalina.startup.VersionLoggerListener.log JVM º¥´õ:          Eclipse Adoptium
+24-Sep-2025 09:33:23.955 Á¤º¸ [main] org.apache.catalina.startup.VersionLoggerListener.log CATALINA_BASE:     C:\dev\workspace\jsp_webapp\src\main\webapp
+24-Sep-2025 09:33:23.956 Á¤º¸ [main] org.apache.catalina.startup.VersionLoggerListener.log CATALINA_HOME:     C:\dev\apache-tomcat-9.0.109
+24-Sep-2025 09:33:23.964 Á¤º¸ [main] org.apache.catalina.startup.VersionLoggerListener.log ¸í·É Çà ¾Æ±Ô¸ÕÆ®:  --add-opens=java.base/java.lang=ALL-UNNAMED
+24-Sep-2025 09:33:23.965 Á¤º¸ [main] org.apache.catalina.startup.VersionLoggerListener.log ¸í·É Çà ¾Æ±Ô¸ÕÆ®:  --add-opens=java.base/java.io=ALL-UNNAMED
+24-Sep-2025 09:33:23.965 Á¤º¸ [main] org.apache.catalina.startup.VersionLoggerListener.log ¸í·É Çà ¾Æ±Ô¸ÕÆ®:  --add-opens=java.base/java.util=ALL-UNNAMED
+24-Sep-2025 09:33:23.965 Á¤º¸ [main] org.apache.catalina.startup.VersionLoggerListener.log ¸í·É Çà ¾Æ±Ô¸ÕÆ®:  --add-opens=java.base/java.util.concurrent=ALL-UNNAMED
+24-Sep-2025 09:33:23.966 Á¤º¸ [main] org.apache.catalina.startup.VersionLoggerListener.log ¸í·É Çà ¾Æ±Ô¸ÕÆ®:  --add-opens=java.rmi/sun.rmi.transport=ALL-UNNAMED
+24-Sep-2025 09:33:23.966 Á¤º¸ [main] org.apache.catalina.startup.VersionLoggerListener.log ¸í·É Çà ¾Æ±Ô¸ÕÆ®:  -Dcatalina.home=C:\dev\apache-tomcat-9.0.109
+24-Sep-2025 09:33:23.966 Á¤º¸ [main] org.apache.catalina.startup.VersionLoggerListener.log ¸í·É Çà ¾Æ±Ô¸ÕÆ®:  -Dcatalina.base=C:\dev\workspace\jsp_webapp\src\main\webapp
+24-Sep-2025 09:33:23.966 Á¤º¸ [main] org.apache.catalina.startup.VersionLoggerListener.log ¸í·É Çà ¾Æ±Ô¸ÕÆ®:  -Djava.io.tmpdir=C:\dev\workspace\jsp_webapp\src\main\webapp\temp
+24-Sep-2025 09:33:23.966 Á¤º¸ [main] org.apache.catalina.startup.VersionLoggerListener.log ¸í·É Çà ¾Æ±Ô¸ÕÆ®:  -Djava.util.logging.config.file=C:\dev\workspace\jsp_webapp\src\main\webapp\conf\logging.properties
+24-Sep-2025 09:33:23.967 Á¤º¸ [main] org.apache.catalina.startup.VersionLoggerListener.log ¸í·É Çà ¾Æ±Ô¸ÕÆ®:  -Djava.util.logging.manager=org.apache.juli.ClassLoaderLogManager
+24-Sep-2025 09:33:23.967 Á¤º¸ [main] org.apache.catalina.startup.VersionLoggerListener.log ¸í·É Çà ¾Æ±Ô¸ÕÆ®:  -javaagent:C:\Program Files\JetBrains\IntelliJ IDEA Community Edition 2025.2.2\lib\idea_rt.jar=56051
+24-Sep-2025 09:33:23.967 Á¤º¸ [main] org.apache.catalina.startup.VersionLoggerListener.log ¸í·É Çà ¾Æ±Ô¸ÕÆ®:  -Dfile.encoding=UTF-8
+24-Sep-2025 09:33:23.972 Á¤º¸ [main] org.apache.catalina.core.AprLifecycleListener.lifecycleEvent APR ¹öÀü [1.7.4]À»(¸¦) »ç¿ëÇÑ, APR ±â¹İ Apache Tomcat Native ¶óÀÌºê·¯¸® [1.3.1]À»(¸¦) ·ÎµåÇß½À´Ï´Ù.
+24-Sep-2025 09:33:23.972 Á¤º¸ [main] org.apache.catalina.core.AprLifecycleListener.lifecycleEvent APR ¿ë·®Á¤º¸µé: IPv6 [true], sendfile [true], accept filters [false], random [true], UDS [true].
+24-Sep-2025 09:33:23.972 Á¤º¸ [main] org.apache.catalina.core.AprLifecycleListener.lifecycleEvent APR/OpenSSL ¼³Á¤: useAprConnector [false], useOpenSSL [true]
+24-Sep-2025 09:33:23.983 Á¤º¸ [main] org.apache.catalina.core.AprLifecycleListener.initializeSSL OpenSSLÀÌ ¼º°øÀûÀ¸·Î ÃÊ±âÈ­µÇ¾ú½À´Ï´Ù: [OpenSSL 3.0.14 4 Jun 2024]
+24-Sep-2025 09:33:24.366 Á¤º¸ [main] org.apache.coyote.AbstractProtocol.init ÇÁ·ÎÅäÄİ ÇÚµé·¯ ["http-nio-8080"]À»(¸¦) ÃÊ±âÈ­ÇÕ´Ï´Ù.
+24-Sep-2025 09:33:24.394 Á¤º¸ [main] org.apache.catalina.startup.Catalina.load [878] ¹Ğ¸®ÃÊ ³»¿¡ ¼­¹ö°¡ ÃÊ±âÈ­µÇ¾ú½À´Ï´Ù.
+24-Sep-2025 09:33:24.458 Á¤º¸ [main] org.apache.catalina.core.StandardService.startInternal ¼­ºñ½º [Catalina]À»(¸¦) ½ÃÀÛÇÕ´Ï´Ù.
+24-Sep-2025 09:33:24.458 Á¤º¸ [main] org.apache.catalina.core.StandardEngine.startInternal ¼­¹ö ¿£ÁøÀ» ½ÃÀÛÇÕ´Ï´Ù: [Apache Tomcat/9.0.109]
+24-Sep-2025 09:33:24.473 Á¤º¸ [main] org.apache.catalina.startup.HostConfig.deployDescriptor ¹èÄ¡ descriptor [C:\dev\workspace\jsp_webapp\src\main\webapp\conf\Catalina\localhost\ROOT.xml]À»(¸¦) ¹èÄ¡ÇÕ´Ï´Ù.
+24-Sep-2025 09:33:25.053 °æ°í [main] org.apache.catalina.util.SessionIdGeneratorBase.createSecureRandom [SHA1PRNG] ¾Ë°í¸®ÁòÀ» »ç¿ëÇÏ¿©, ¼¼¼Ç ID¸¦ »ı¼ºÇÏ±â À§ÇÑ SecureRandom °´Ã¼¸¦ »ı¼ºÇÏ´Âµ¥, [105] ¹Ğ¸®ÃÊ°¡ ¼Ò¿äµÆ½À´Ï´Ù.
+24-Sep-2025 09:33:25.079 Á¤º¸ [main] org.apache.catalina.startup.HostConfig.deployDescriptor ¹èÄ¡ descriptor [C:\dev\workspace\jsp_webapp\src\main\webapp\conf\Catalina\localhost\ROOT.xml]ÀÇ ¹èÄ¡°¡ [606] ¹Ğ¸®ÃÊ ³»¿¡ ¿Ï·áµÇ¾ú½À´Ï´Ù.
+24-Sep-2025 09:33:25.085 Á¤º¸ [main] org.apache.coyote.AbstractProtocol.start ÇÁ·ÎÅäÄİ ÇÚµé·¯ ["http-nio-8080"]À»(¸¦) ½ÃÀÛÇÕ´Ï´Ù.
+24-Sep-2025 09:33:25.204 Á¤º¸ [main] org.apache.catalina.startup.Catalina.start ¼­¹ö°¡ [809] ¹Ğ¸®ÃÊ ³»¿¡ ½ÃÀÛµÇ¾ú½À´Ï´Ù.
+24-Sep-2025 09:39:46.437 Á¤º¸ [Thread-1] org.apache.coyote.AbstractProtocol.pause ÇÁ·ÎÅäÄİ ÇÚµé·¯ ["http-nio-8080"]À»(¸¦) ÀÏ½Ã Á¤Áö Áß
+24-Sep-2025 09:39:46.686 Á¤º¸ [Thread-1] org.apache.catalina.core.StandardService.stopInternal ¼­ºñ½º [Catalina]À»(¸¦) ÁßÁö½ÃÅµ´Ï´Ù.
+24-Sep-2025 09:39:46.702 Á¤º¸ [Thread-1] org.apache.coyote.AbstractProtocol.stop ÇÁ·ÎÅäÄİ ÇÚµé·¯ ["http-nio-8080"]À»(¸¦) ÁßÁö½ÃÅµ´Ï´Ù.
+24-Sep-2025 09:39:46.721 Á¤º¸ [Thread-1] org.apache.coyote.AbstractProtocol.destroy ÇÁ·ÎÅäÄİ ÇÚµé·¯ ["http-nio-8080"]À»(¸¦) ¼Ò¸ê½ÃÅµ´Ï´Ù.
+24-Sep-2025 09:40:07.031 Á¤º¸ [main] org.apache.catalina.startup.VersionLoggerListener.log ¼­¹ö ¹öÀü ÀÌ¸§:    Apache Tomcat/9.0.109
+24-Sep-2025 09:40:07.042 Á¤º¸ [main] org.apache.catalina.startup.VersionLoggerListener.log Server ºôµå ½Ã°¢:  Sep 1 2025 12:15:33 UTC
+24-Sep-2025 09:40:07.042 Á¤º¸ [main] org.apache.catalina.startup.VersionLoggerListener.log Server ¹öÀü ¹øÈ£:  9.0.109.0
+24-Sep-2025 09:40:07.043 Á¤º¸ [main] org.apache.catalina.startup.VersionLoggerListener.log ¿î¿µÃ¼Á¦ ÀÌ¸§:     Windows 10
+24-Sep-2025 09:40:07.044 Á¤º¸ [main] org.apache.catalina.startup.VersionLoggerListener.log ¿î¿µÃ¼Á¦ ¹öÀü:     10.0
+24-Sep-2025 09:40:07.046 Á¤º¸ [main] org.apache.catalina.startup.VersionLoggerListener.log ¾ÆÅ°ÅØÃ³:          amd64
+24-Sep-2025 09:40:07.046 Á¤º¸ [main] org.apache.catalina.startup.VersionLoggerListener.log ÀÚ¹Ù È¨:           C:\Program Files\Eclipse Adoptium\jdk-17.0.16.8-hotspot
+24-Sep-2025 09:40:07.047 Á¤º¸ [main] org.apache.catalina.startup.VersionLoggerListener.log JVM ¹öÀü:          17.0.16+8
+24-Sep-2025 09:40:07.047 Á¤º¸ [main] org.apache.catalina.startup.VersionLoggerListener.log JVM º¥´õ:          Eclipse Adoptium
+24-Sep-2025 09:40:07.048 Á¤º¸ [main] org.apache.catalina.startup.VersionLoggerListener.log CATALINA_BASE:     C:\dev\workspace\jsp_webapp\src\main\webapp
+24-Sep-2025 09:40:07.048 Á¤º¸ [main] org.apache.catalina.startup.VersionLoggerListener.log CATALINA_HOME:     C:\dev\apache-tomcat-9.0.109
+24-Sep-2025 09:40:07.065 Á¤º¸ [main] org.apache.catalina.startup.VersionLoggerListener.log ¸í·É Çà ¾Æ±Ô¸ÕÆ®:  --add-opens=java.base/java.lang=ALL-UNNAMED
+24-Sep-2025 09:40:07.066 Á¤º¸ [main] org.apache.catalina.startup.VersionLoggerListener.log ¸í·É Çà ¾Æ±Ô¸ÕÆ®:  --add-opens=java.base/java.io=ALL-UNNAMED
+24-Sep-2025 09:40:07.067 Á¤º¸ [main] org.apache.catalina.startup.VersionLoggerListener.log ¸í·É Çà ¾Æ±Ô¸ÕÆ®:  --add-opens=java.base/java.util=ALL-UNNAMED
+24-Sep-2025 09:40:07.067 Á¤º¸ [main] org.apache.catalina.startup.VersionLoggerListener.log ¸í·É Çà ¾Æ±Ô¸ÕÆ®:  --add-opens=java.base/java.util.concurrent=ALL-UNNAMED
+24-Sep-2025 09:40:07.067 Á¤º¸ [main] org.apache.catalina.startup.VersionLoggerListener.log ¸í·É Çà ¾Æ±Ô¸ÕÆ®:  --add-opens=java.rmi/sun.rmi.transport=ALL-UNNAMED
+24-Sep-2025 09:40:07.067 Á¤º¸ [main] org.apache.catalina.startup.VersionLoggerListener.log ¸í·É Çà ¾Æ±Ô¸ÕÆ®:  -Dcatalina.home=C:\dev\apache-tomcat-9.0.109
+24-Sep-2025 09:40:07.067 Á¤º¸ [main] org.apache.catalina.startup.VersionLoggerListener.log ¸í·É Çà ¾Æ±Ô¸ÕÆ®:  -Dcatalina.base=C:\dev\workspace\jsp_webapp\src\main\webapp
+24-Sep-2025 09:40:07.068 Á¤º¸ [main] org.apache.catalina.startup.VersionLoggerListener.log ¸í·É Çà ¾Æ±Ô¸ÕÆ®:  -Djava.io.tmpdir=C:\dev\workspace\jsp_webapp\src\main\webapp\temp
+24-Sep-2025 09:40:07.068 Á¤º¸ [main] org.apache.catalina.startup.VersionLoggerListener.log ¸í·É Çà ¾Æ±Ô¸ÕÆ®:  -Djava.util.logging.config.file=C:\dev\workspace\jsp_webapp\src\main\webapp\conf\logging.properties
+24-Sep-2025 09:40:07.068 Á¤º¸ [main] org.apache.catalina.startup.VersionLoggerListener.log ¸í·É Çà ¾Æ±Ô¸ÕÆ®:  -Djava.util.logging.manager=org.apache.juli.ClassLoaderLogManager
+24-Sep-2025 09:40:07.068 Á¤º¸ [main] org.apache.catalina.startup.VersionLoggerListener.log ¸í·É Çà ¾Æ±Ô¸ÕÆ®:  -javaagent:C:\Program Files\JetBrains\IntelliJ IDEA Community Edition 2025.2.2\lib\idea_rt.jar=56097
+24-Sep-2025 09:40:07.068 Á¤º¸ [main] org.apache.catalina.startup.VersionLoggerListener.log ¸í·É Çà ¾Æ±Ô¸ÕÆ®:  -Dfile.encoding=UTF-8
+24-Sep-2025 09:40:07.084 Á¤º¸ [main] org.apache.catalina.core.AprLifecycleListener.lifecycleEvent APR ¹öÀü [1.7.4]À»(¸¦) »ç¿ëÇÑ, APR ±â¹İ Apache Tomcat Native ¶óÀÌºê·¯¸® [1.3.1]À»(¸¦) ·ÎµåÇß½À´Ï´Ù.
+24-Sep-2025 09:40:07.084 Á¤º¸ [main] org.apache.catalina.core.AprLifecycleListener.lifecycleEvent APR ¿ë·®Á¤º¸µé: IPv6 [true], sendfile [true], accept filters [false], random [true], UDS [true].
+24-Sep-2025 09:40:07.085 Á¤º¸ [main] org.apache.catalina.core.AprLifecycleListener.lifecycleEvent APR/OpenSSL ¼³Á¤: useAprConnector [false], useOpenSSL [true]
+24-Sep-2025 09:40:07.100 Á¤º¸ [main] org.apache.catalina.core.AprLifecycleListener.initializeSSL OpenSSLÀÌ ¼º°øÀûÀ¸·Î ÃÊ±âÈ­µÇ¾ú½À´Ï´Ù: [OpenSSL 3.0.14 4 Jun 2024]
+24-Sep-2025 09:40:07.566 Á¤º¸ [main] org.apache.coyote.AbstractProtocol.init ÇÁ·ÎÅäÄİ ÇÚµé·¯ ["http-nio-8080"]À»(¸¦) ÃÊ±âÈ­ÇÕ´Ï´Ù.
+24-Sep-2025 09:40:07.590 Á¤º¸ [main] org.apache.catalina.startup.Catalina.load [998] ¹Ğ¸®ÃÊ ³»¿¡ ¼­¹ö°¡ ÃÊ±âÈ­µÇ¾ú½À´Ï´Ù.
+24-Sep-2025 09:40:07.643 Á¤º¸ [main] org.apache.catalina.core.StandardService.startInternal ¼­ºñ½º [Catalina]À»(¸¦) ½ÃÀÛÇÕ´Ï´Ù.
+24-Sep-2025 09:40:07.643 Á¤º¸ [main] org.apache.catalina.core.StandardEngine.startInternal ¼­¹ö ¿£ÁøÀ» ½ÃÀÛÇÕ´Ï´Ù: [Apache Tomcat/9.0.109]
+24-Sep-2025 09:40:07.655 Á¤º¸ [main] org.apache.catalina.startup.HostConfig.deployDescriptor ¹èÄ¡ descriptor [C:\dev\workspace\jsp_webapp\src\main\webapp\conf\Catalina\localhost\ROOT.xml]À»(¸¦) ¹èÄ¡ÇÕ´Ï´Ù.
+24-Sep-2025 09:40:08.219 °æ°í [main] org.apache.catalina.util.SessionIdGeneratorBase.createSecureRandom [SHA1PRNG] ¾Ë°í¸®ÁòÀ» »ç¿ëÇÏ¿©, ¼¼¼Ç ID¸¦ »ı¼ºÇÏ±â À§ÇÑ SecureRandom °´Ã¼¸¦ »ı¼ºÇÏ´Âµ¥, [126] ¹Ğ¸®ÃÊ°¡ ¼Ò¿äµÆ½À´Ï´Ù.
+24-Sep-2025 09:40:08.245 Á¤º¸ [main] org.apache.catalina.startup.HostConfig.deployDescriptor ¹èÄ¡ descriptor [C:\dev\workspace\jsp_webapp\src\main\webapp\conf\Catalina\localhost\ROOT.xml]ÀÇ ¹èÄ¡°¡ [589] ¹Ğ¸®ÃÊ ³»¿¡ ¿Ï·áµÇ¾ú½À´Ï´Ù.
+24-Sep-2025 09:40:08.252 Á¤º¸ [main] org.apache.coyote.AbstractProtocol.start ÇÁ·ÎÅäÄİ ÇÚµé·¯ ["http-nio-8080"]À»(¸¦) ½ÃÀÛÇÕ´Ï´Ù.
+24-Sep-2025 09:40:08.371 Á¤º¸ [main] org.apache.catalina.startup.Catalina.start ¼­¹ö°¡ [780] ¹Ğ¸®ÃÊ ³»¿¡ ½ÃÀÛµÇ¾ú½À´Ï´Ù.
+24-Sep-2025 09:41:58.544 Á¤º¸ [Thread-1] org.apache.coyote.AbstractProtocol.pause ÇÁ·ÎÅäÄİ ÇÚµé·¯ ["http-nio-8080"]À»(¸¦) ÀÏ½Ã Á¤Áö Áß
+24-Sep-2025 09:41:58.786 Á¤º¸ [Thread-1] org.apache.catalina.core.StandardService.stopInternal ¼­ºñ½º [Catalina]À»(¸¦) ÁßÁö½ÃÅµ´Ï´Ù.
+24-Sep-2025 09:41:58.801 Á¤º¸ [Thread-1] org.apache.coyote.AbstractProtocol.stop ÇÁ·ÎÅäÄİ ÇÚµé·¯ ["http-nio-8080"]À»(¸¦) ÁßÁö½ÃÅµ´Ï´Ù.
+24-Sep-2025 09:41:58.814 Á¤º¸ [Thread-1] org.apache.coyote.AbstractProtocol.destroy ÇÁ·ÎÅäÄİ ÇÚµé·¯ ["http-nio-8080"]À»(¸¦) ¼Ò¸ê½ÃÅµ´Ï´Ù.
+24-Sep-2025 09:42:02.451 Á¤º¸ [main] org.apache.catalina.startup.VersionLoggerListener.log ¼­¹ö ¹öÀü ÀÌ¸§:    Apache Tomcat/9.0.109
+24-Sep-2025 09:42:02.459 Á¤º¸ [main] org.apache.catalina.startup.VersionLoggerListener.log Server ºôµå ½Ã°¢:  Sep 1 2025 12:15:33 UTC
+24-Sep-2025 09:42:02.460 Á¤º¸ [main] org.apache.catalina.startup.VersionLoggerListener.log Server ¹öÀü ¹øÈ£:  9.0.109.0
+24-Sep-2025 09:42:02.460 Á¤º¸ [main] org.apache.catalina.startup.VersionLoggerListener.log ¿î¿µÃ¼Á¦ ÀÌ¸§:     Windows 10
+24-Sep-2025 09:42:02.460 Á¤º¸ [main] org.apache.catalina.startup.VersionLoggerListener.log ¿î¿µÃ¼Á¦ ¹öÀü:     10.0
+24-Sep-2025 09:42:02.461 Á¤º¸ [main] org.apache.catalina.startup.VersionLoggerListener.log ¾ÆÅ°ÅØÃ³:          amd64
+24-Sep-2025 09:42:02.461 Á¤º¸ [main] org.apache.catalina.startup.VersionLoggerListener.log ÀÚ¹Ù È¨:           C:\Program Files\Eclipse Adoptium\jdk-17.0.16.8-hotspot
+24-Sep-2025 09:42:02.462 Á¤º¸ [main] org.apache.catalina.startup.VersionLoggerListener.log JVM ¹öÀü:          17.0.16+8
+24-Sep-2025 09:42:02.462 Á¤º¸ [main] org.apache.catalina.startup.VersionLoggerListener.log JVM º¥´õ:          Eclipse Adoptium
+24-Sep-2025 09:42:02.463 Á¤º¸ [main] org.apache.catalina.startup.VersionLoggerListener.log CATALINA_BASE:     C:\dev\workspace\jsp_webapp\src\main\webapp
+24-Sep-2025 09:42:02.464 Á¤º¸ [main] org.apache.catalina.startup.VersionLoggerListener.log CATALINA_HOME:     C:\dev\apache-tomcat-9.0.109
+24-Sep-2025 09:42:02.474 Á¤º¸ [main] org.apache.catalina.startup.VersionLoggerListener.log ¸í·É Çà ¾Æ±Ô¸ÕÆ®:  --add-opens=java.base/java.lang=ALL-UNNAMED
+24-Sep-2025 09:42:02.475 Á¤º¸ [main] org.apache.catalina.startup.VersionLoggerListener.log ¸í·É Çà ¾Æ±Ô¸ÕÆ®:  --add-opens=java.base/java.io=ALL-UNNAMED
+24-Sep-2025 09:42:02.475 Á¤º¸ [main] org.apache.catalina.startup.VersionLoggerListener.log ¸í·É Çà ¾Æ±Ô¸ÕÆ®:  --add-opens=java.base/java.util=ALL-UNNAMED
+24-Sep-2025 09:42:02.475 Á¤º¸ [main] org.apache.catalina.startup.VersionLoggerListener.log ¸í·É Çà ¾Æ±Ô¸ÕÆ®:  --add-opens=java.base/java.util.concurrent=ALL-UNNAMED
+24-Sep-2025 09:42:02.475 Á¤º¸ [main] org.apache.catalina.startup.VersionLoggerListener.log ¸í·É Çà ¾Æ±Ô¸ÕÆ®:  --add-opens=java.rmi/sun.rmi.transport=ALL-UNNAMED
+24-Sep-2025 09:42:02.475 Á¤º¸ [main] org.apache.catalina.startup.VersionLoggerListener.log ¸í·É Çà ¾Æ±Ô¸ÕÆ®:  -Dcatalina.home=C:\dev\apache-tomcat-9.0.109
+24-Sep-2025 09:42:02.475 Á¤º¸ [main] org.apache.catalina.startup.VersionLoggerListener.log ¸í·É Çà ¾Æ±Ô¸ÕÆ®:  -Dcatalina.base=C:\dev\workspace\jsp_webapp\src\main\webapp
+24-Sep-2025 09:42:02.476 Á¤º¸ [main] org.apache.catalina.startup.VersionLoggerListener.log ¸í·É Çà ¾Æ±Ô¸ÕÆ®:  -Djava.io.tmpdir=C:\dev\workspace\jsp_webapp\src\main\webapp\temp
+24-Sep-2025 09:42:02.476 Á¤º¸ [main] org.apache.catalina.startup.VersionLoggerListener.log ¸í·É Çà ¾Æ±Ô¸ÕÆ®:  -Djava.util.logging.config.file=C:\dev\workspace\jsp_webapp\src\main\webapp\conf\logging.properties
+24-Sep-2025 09:42:02.476 Á¤º¸ [main] org.apache.catalina.startup.VersionLoggerListener.log ¸í·É Çà ¾Æ±Ô¸ÕÆ®:  -Djava.util.logging.manager=org.apache.juli.ClassLoaderLogManager
+24-Sep-2025 09:42:02.476 Á¤º¸ [main] org.apache.catalina.startup.VersionLoggerListener.log ¸í·É Çà ¾Æ±Ô¸ÕÆ®:  -javaagent:C:\Program Files\JetBrains\IntelliJ IDEA Community Edition 2025.2.2\lib\idea_rt.jar=56110
+24-Sep-2025 09:42:02.477 Á¤º¸ [main] org.apache.catalina.startup.VersionLoggerListener.log ¸í·É Çà ¾Æ±Ô¸ÕÆ®:  -Dfile.encoding=UTF-8
+24-Sep-2025 09:42:02.482 Á¤º¸ [main] org.apache.catalina.core.AprLifecycleListener.lifecycleEvent APR ¹öÀü [1.7.4]À»(¸¦) »ç¿ëÇÑ, APR ±â¹İ Apache Tomcat Native ¶óÀÌºê·¯¸® [1.3.1]À»(¸¦) ·ÎµåÇß½À´Ï´Ù.
+24-Sep-2025 09:42:02.483 Á¤º¸ [main] org.apache.catalina.core.AprLifecycleListener.lifecycleEvent APR ¿ë·®Á¤º¸µé: IPv6 [true], sendfile [true], accept filters [false], random [true], UDS [true].
+24-Sep-2025 09:42:02.483 Á¤º¸ [main] org.apache.catalina.core.AprLifecycleListener.lifecycleEvent APR/OpenSSL ¼³Á¤: useAprConnector [false], useOpenSSL [true]
+24-Sep-2025 09:42:02.496 Á¤º¸ [main] org.apache.catalina.core.AprLifecycleListener.initializeSSL OpenSSLÀÌ ¼º°øÀûÀ¸·Î ÃÊ±âÈ­µÇ¾ú½À´Ï´Ù: [OpenSSL 3.0.14 4 Jun 2024]
+24-Sep-2025 09:42:03.051 Á¤º¸ [main] org.apache.coyote.AbstractProtocol.init ÇÁ·ÎÅäÄİ ÇÚµé·¯ ["http-nio-8080"]À»(¸¦) ÃÊ±âÈ­ÇÕ´Ï´Ù.
+24-Sep-2025 09:42:03.072 Á¤º¸ [main] org.apache.catalina.startup.Catalina.load [1055] ¹Ğ¸®ÃÊ ³»¿¡ ¼­¹ö°¡ ÃÊ±âÈ­µÇ¾ú½À´Ï´Ù.
+24-Sep-2025 09:42:03.132 Á¤º¸ [main] org.apache.catalina.core.StandardService.startInternal ¼­ºñ½º [Catalina]À»(¸¦) ½ÃÀÛÇÕ´Ï´Ù.
+24-Sep-2025 09:42:03.132 Á¤º¸ [main] org.apache.catalina.core.StandardEngine.startInternal ¼­¹ö ¿£ÁøÀ» ½ÃÀÛÇÕ´Ï´Ù: [Apache Tomcat/9.0.109]
+24-Sep-2025 09:42:03.146 Á¤º¸ [main] org.apache.catalina.startup.HostConfig.deployDescriptor ¹èÄ¡ descriptor [C:\dev\workspace\jsp_webapp\src\main\webapp\conf\Catalina\localhost\ROOT.xml]À»(¸¦) ¹èÄ¡ÇÕ´Ï´Ù.
+24-Sep-2025 09:42:03.852 °æ°í [main] org.apache.catalina.util.SessionIdGeneratorBase.createSecureRandom [SHA1PRNG] ¾Ë°í¸®ÁòÀ» »ç¿ëÇÏ¿©, ¼¼¼Ç ID¸¦ »ı¼ºÇÏ±â À§ÇÑ SecureRandom °´Ã¼¸¦ »ı¼ºÇÏ´Âµ¥, [126] ¹Ğ¸®ÃÊ°¡ ¼Ò¿äµÆ½À´Ï´Ù.
+24-Sep-2025 09:42:03.878 Á¤º¸ [main] org.apache.catalina.startup.HostConfig.deployDescriptor ¹èÄ¡ descriptor [C:\dev\workspace\jsp_webapp\src\main\webapp\conf\Catalina\localhost\ROOT.xml]ÀÇ ¹èÄ¡°¡ [732] ¹Ğ¸®ÃÊ ³»¿¡ ¿Ï·áµÇ¾ú½À´Ï´Ù.
+24-Sep-2025 09:42:03.883 Á¤º¸ [main] org.apache.coyote.AbstractProtocol.start ÇÁ·ÎÅäÄİ ÇÚµé·¯ ["http-nio-8080"]À»(¸¦) ½ÃÀÛÇÕ´Ï´Ù.
+24-Sep-2025 09:42:04.019 Á¤º¸ [main] org.apache.catalina.startup.Catalina.start ¼­¹ö°¡ [947] ¹Ğ¸®ÃÊ ³»¿¡ ½ÃÀÛµÇ¾ú½À´Ï´Ù.
+24-Sep-2025 09:44:24.906 Á¤º¸ [Thread-1] org.apache.coyote.AbstractProtocol.pause ÇÁ·ÎÅäÄİ ÇÚµé·¯ ["http-nio-8080"]À»(¸¦) ÀÏ½Ã Á¤Áö Áß
+24-Sep-2025 09:44:25.182 Á¤º¸ [Thread-1] org.apache.catalina.core.StandardService.stopInternal ¼­ºñ½º [Catalina]À»(¸¦) ÁßÁö½ÃÅµ´Ï´Ù.
+24-Sep-2025 09:44:25.192 Á¤º¸ [Thread-1] org.apache.coyote.AbstractProtocol.stop ÇÁ·ÎÅäÄİ ÇÚµé·¯ ["http-nio-8080"]À»(¸¦) ÁßÁö½ÃÅµ´Ï´Ù.
+24-Sep-2025 09:44:25.213 Á¤º¸ [Thread-1] org.apache.coyote.AbstractProtocol.destroy ÇÁ·ÎÅäÄİ ÇÚµé·¯ ["http-nio-8080"]À»(¸¦) ¼Ò¸ê½ÃÅµ´Ï´Ù.
+24-Sep-2025 09:44:45.021 Á¤º¸ [main] org.apache.catalina.startup.VersionLoggerListener.log ¼­¹ö ¹öÀü ÀÌ¸§:    Apache Tomcat/9.0.109
+24-Sep-2025 09:44:45.027 Á¤º¸ [main] org.apache.catalina.startup.VersionLoggerListener.log Server ºôµå ½Ã°¢:  Sep 1 2025 12:15:33 UTC
+24-Sep-2025 09:44:45.027 Á¤º¸ [main] org.apache.catalina.startup.VersionLoggerListener.log Server ¹öÀü ¹øÈ£:  9.0.109.0
+24-Sep-2025 09:44:45.027 Á¤º¸ [main] org.apache.catalina.startup.VersionLoggerListener.log ¿î¿µÃ¼Á¦ ÀÌ¸§:     Windows 10
+24-Sep-2025 09:44:45.028 Á¤º¸ [main] org.apache.catalina.startup.VersionLoggerListener.log ¿î¿µÃ¼Á¦ ¹öÀü:     10.0
+24-Sep-2025 09:44:45.029 Á¤º¸ [main] org.apache.catalina.startup.VersionLoggerListener.log ¾ÆÅ°ÅØÃ³:          amd64
+24-Sep-2025 09:44:45.029 Á¤º¸ [main] org.apache.catalina.startup.VersionLoggerListener.log ÀÚ¹Ù È¨:           C:\Program Files\Eclipse Adoptium\jdk-17.0.16.8-hotspot
+24-Sep-2025 09:44:45.029 Á¤º¸ [main] org.apache.catalina.startup.VersionLoggerListener.log JVM ¹öÀü:          17.0.16+8
+24-Sep-2025 09:44:45.030 Á¤º¸ [main] org.apache.catalina.startup.VersionLoggerListener.log JVM º¥´õ:          Eclipse Adoptium
+24-Sep-2025 09:44:45.030 Á¤º¸ [main] org.apache.catalina.startup.VersionLoggerListener.log CATALINA_BASE:     C:\dev\workspace\jsp_webapp\src\main\webapp
+24-Sep-2025 09:44:45.030 Á¤º¸ [main] org.apache.catalina.startup.VersionLoggerListener.log CATALINA_HOME:     C:\dev\apache-tomcat-9.0.109
+24-Sep-2025 09:44:45.043 Á¤º¸ [main] org.apache.catalina.startup.VersionLoggerListener.log ¸í·É Çà ¾Æ±Ô¸ÕÆ®:  --add-opens=java.base/java.lang=ALL-UNNAMED
+24-Sep-2025 09:44:45.044 Á¤º¸ [main] org.apache.catalina.startup.VersionLoggerListener.log ¸í·É Çà ¾Æ±Ô¸ÕÆ®:  --add-opens=java.base/java.io=ALL-UNNAMED
+24-Sep-2025 09:44:45.044 Á¤º¸ [main] org.apache.catalina.startup.VersionLoggerListener.log ¸í·É Çà ¾Æ±Ô¸ÕÆ®:  --add-opens=java.base/java.util=ALL-UNNAMED
+24-Sep-2025 09:44:45.045 Á¤º¸ [main] org.apache.catalina.startup.VersionLoggerListener.log ¸í·É Çà ¾Æ±Ô¸ÕÆ®:  --add-opens=java.base/java.util.concurrent=ALL-UNNAMED
+24-Sep-2025 09:44:45.045 Á¤º¸ [main] org.apache.catalina.startup.VersionLoggerListener.log ¸í·É Çà ¾Æ±Ô¸ÕÆ®:  --add-opens=java.rmi/sun.rmi.transport=ALL-UNNAMED
+24-Sep-2025 09:44:45.045 Á¤º¸ [main] org.apache.catalina.startup.VersionLoggerListener.log ¸í·É Çà ¾Æ±Ô¸ÕÆ®:  -Dcatalina.home=C:\dev\apache-tomcat-9.0.109
+24-Sep-2025 09:44:45.046 Á¤º¸ [main] org.apache.catalina.startup.VersionLoggerListener.log ¸í·É Çà ¾Æ±Ô¸ÕÆ®:  -Dcatalina.base=C:\dev\workspace\jsp_webapp\src\main\webapp
+24-Sep-2025 09:44:45.046 Á¤º¸ [main] org.apache.catalina.startup.VersionLoggerListener.log ¸í·É Çà ¾Æ±Ô¸ÕÆ®:  -Djava.io.tmpdir=C:\dev\workspace\jsp_webapp\src\main\webapp\temp
+24-Sep-2025 09:44:45.046 Á¤º¸ [main] org.apache.catalina.startup.VersionLoggerListener.log ¸í·É Çà ¾Æ±Ô¸ÕÆ®:  -Djava.util.logging.config.file=C:\dev\workspace\jsp_webapp\src\main\webapp\conf\logging.properties
+24-Sep-2025 09:44:45.046 Á¤º¸ [main] org.apache.catalina.startup.VersionLoggerListener.log ¸í·É Çà ¾Æ±Ô¸ÕÆ®:  -Djava.util.logging.manager=org.apache.juli.ClassLoaderLogManager
+24-Sep-2025 09:44:45.046 Á¤º¸ [main] org.apache.catalina.startup.VersionLoggerListener.log ¸í·É Çà ¾Æ±Ô¸ÕÆ®:  -javaagent:C:\Program Files\JetBrains\IntelliJ IDEA Community Edition 2025.2.2\lib\idea_rt.jar=56119
+24-Sep-2025 09:44:45.046 Á¤º¸ [main] org.apache.catalina.startup.VersionLoggerListener.log ¸í·É Çà ¾Æ±Ô¸ÕÆ®:  -Dfile.encoding=UTF-8
+24-Sep-2025 09:44:45.054 Á¤º¸ [main] org.apache.catalina.core.AprLifecycleListener.lifecycleEvent APR ¹öÀü [1.7.4]À»(¸¦) »ç¿ëÇÑ, APR ±â¹İ Apache Tomcat Native ¶óÀÌºê·¯¸® [1.3.1]À»(¸¦) ·ÎµåÇß½À´Ï´Ù.
+24-Sep-2025 09:44:45.055 Á¤º¸ [main] org.apache.catalina.core.AprLifecycleListener.lifecycleEvent APR ¿ë·®Á¤º¸µé: IPv6 [true], sendfile [true], accept filters [false], random [true], UDS [true].
+24-Sep-2025 09:44:45.055 Á¤º¸ [main] org.apache.catalina.core.AprLifecycleListener.lifecycleEvent APR/OpenSSL ¼³Á¤: useAprConnector [false], useOpenSSL [true]
+24-Sep-2025 09:44:45.068 Á¤º¸ [main] org.apache.catalina.core.AprLifecycleListener.initializeSSL OpenSSLÀÌ ¼º°øÀûÀ¸·Î ÃÊ±âÈ­µÇ¾ú½À´Ï´Ù: [OpenSSL 3.0.14 4 Jun 2024]
+24-Sep-2025 09:44:45.544 Á¤º¸ [main] org.apache.coyote.AbstractProtocol.init ÇÁ·ÎÅäÄİ ÇÚµé·¯ ["http-nio-8080"]À»(¸¦) ÃÊ±âÈ­ÇÕ´Ï´Ù.
+24-Sep-2025 09:44:45.562 Á¤º¸ [main] org.apache.catalina.startup.Catalina.load [884] ¹Ğ¸®ÃÊ ³»¿¡ ¼­¹ö°¡ ÃÊ±âÈ­µÇ¾ú½À´Ï´Ù.
+24-Sep-2025 09:44:45.627 Á¤º¸ [main] org.apache.catalina.core.StandardService.startInternal ¼­ºñ½º [Catalina]À»(¸¦) ½ÃÀÛÇÕ´Ï´Ù.
+24-Sep-2025 09:44:45.627 Á¤º¸ [main] org.apache.catalina.core.StandardEngine.startInternal ¼­¹ö ¿£ÁøÀ» ½ÃÀÛÇÕ´Ï´Ù: [Apache Tomcat/9.0.109]
+24-Sep-2025 09:44:45.639 Á¤º¸ [main] org.apache.catalina.startup.HostConfig.deployDescriptor ¹èÄ¡ descriptor [C:\dev\workspace\jsp_webapp\src\main\webapp\conf\Catalina\localhost\ROOT.xml]À»(¸¦) ¹èÄ¡ÇÕ´Ï´Ù.
+24-Sep-2025 09:44:46.196 °æ°í [main] org.apache.catalina.util.SessionIdGeneratorBase.createSecureRandom [SHA1PRNG] ¾Ë°í¸®ÁòÀ» »ç¿ëÇÏ¿©, ¼¼¼Ç ID¸¦ »ı¼ºÇÏ±â À§ÇÑ SecureRandom °´Ã¼¸¦ »ı¼ºÇÏ´Âµ¥, [115] ¹Ğ¸®ÃÊ°¡ ¼Ò¿äµÆ½À´Ï´Ù.
+24-Sep-2025 09:44:46.225 Á¤º¸ [main] org.apache.catalina.startup.HostConfig.deployDescriptor ¹èÄ¡ descriptor [C:\dev\workspace\jsp_webapp\src\main\webapp\conf\Catalina\localhost\ROOT.xml]ÀÇ ¹èÄ¡°¡ [586] ¹Ğ¸®ÃÊ ³»¿¡ ¿Ï·áµÇ¾ú½À´Ï´Ù.
+24-Sep-2025 09:44:46.231 Á¤º¸ [main] org.apache.coyote.AbstractProtocol.start ÇÁ·ÎÅäÄİ ÇÚµé·¯ ["http-nio-8080"]À»(¸¦) ½ÃÀÛÇÕ´Ï´Ù.
+24-Sep-2025 09:44:46.350 Á¤º¸ [main] org.apache.catalina.startup.Catalina.start ¼­¹ö°¡ [787] ¹Ğ¸®ÃÊ ³»¿¡ ½ÃÀÛµÇ¾ú½À´Ï´Ù.
+24-Sep-2025 10:16:39.028 Á¤º¸ [Thread-1] org.apache.coyote.AbstractProtocol.pause ÇÁ·ÎÅäÄİ ÇÚµé·¯ ["http-nio-8080"]À»(¸¦) ÀÏ½Ã Á¤Áö Áß
+24-Sep-2025 10:16:39.279 Á¤º¸ [Thread-1] org.apache.catalina.core.StandardService.stopInternal ¼­ºñ½º [Catalina]À»(¸¦) ÁßÁö½ÃÅµ´Ï´Ù.
+24-Sep-2025 10:16:39.290 Á¤º¸ [Thread-1] org.apache.coyote.AbstractProtocol.stop ÇÁ·ÎÅäÄİ ÇÚµé·¯ ["http-nio-8080"]À»(¸¦) ÁßÁö½ÃÅµ´Ï´Ù.
+24-Sep-2025 10:16:39.308 Á¤º¸ [Thread-1] org.apache.coyote.AbstractProtocol.destroy ÇÁ·ÎÅäÄİ ÇÚµé·¯ ["http-nio-8080"]À»(¸¦) ¼Ò¸ê½ÃÅµ´Ï´Ù.
+24-Sep-2025 10:16:44.130 Á¤º¸ [main] org.apache.catalina.startup.VersionLoggerListener.log ¼­¹ö ¹öÀü ÀÌ¸§:    Apache Tomcat/9.0.109
+24-Sep-2025 10:16:44.139 Á¤º¸ [main] org.apache.catalina.startup.VersionLoggerListener.log Server ºôµå ½Ã°¢:  Sep 1 2025 12:15:33 UTC
+24-Sep-2025 10:16:44.139 Á¤º¸ [main] org.apache.catalina.startup.VersionLoggerListener.log Server ¹öÀü ¹øÈ£:  9.0.109.0
+24-Sep-2025 10:16:44.139 Á¤º¸ [main] org.apache.catalina.startup.VersionLoggerListener.log ¿î¿µÃ¼Á¦ ÀÌ¸§:     Windows 10
+24-Sep-2025 10:16:44.139 Á¤º¸ [main] org.apache.catalina.startup.VersionLoggerListener.log ¿î¿µÃ¼Á¦ ¹öÀü:     10.0
+24-Sep-2025 10:16:44.139 Á¤º¸ [main] org.apache.catalina.startup.VersionLoggerListener.log ¾ÆÅ°ÅØÃ³:          amd64
+24-Sep-2025 10:16:44.141 Á¤º¸ [main] org.apache.catalina.startup.VersionLoggerListener.log ÀÚ¹Ù È¨:           C:\Program Files\Eclipse Adoptium\jdk-17.0.16.8-hotspot
+24-Sep-2025 10:16:44.143 Á¤º¸ [main] org.apache.catalina.startup.VersionLoggerListener.log JVM ¹öÀü:          17.0.16+8
+24-Sep-2025 10:16:44.144 Á¤º¸ [main] org.apache.catalina.startup.VersionLoggerListener.log JVM º¥´õ:          Eclipse Adoptium
+24-Sep-2025 10:16:44.145 Á¤º¸ [main] org.apache.catalina.startup.VersionLoggerListener.log CATALINA_BASE:     C:\dev\workspace\jsp_webapp\src\main\webapp
+24-Sep-2025 10:16:44.145 Á¤º¸ [main] org.apache.catalina.startup.VersionLoggerListener.log CATALINA_HOME:     C:\dev\apache-tomcat-9.0.109
+24-Sep-2025 10:16:44.158 Á¤º¸ [main] org.apache.catalina.startup.VersionLoggerListener.log ¸í·É Çà ¾Æ±Ô¸ÕÆ®:  --add-opens=java.base/java.lang=ALL-UNNAMED
+24-Sep-2025 10:16:44.159 Á¤º¸ [main] org.apache.catalina.startup.VersionLoggerListener.log ¸í·É Çà ¾Æ±Ô¸ÕÆ®:  --add-opens=java.base/java.io=ALL-UNNAMED
+24-Sep-2025 10:16:44.159 Á¤º¸ [main] org.apache.catalina.startup.VersionLoggerListener.log ¸í·É Çà ¾Æ±Ô¸ÕÆ®:  --add-opens=java.base/java.util=ALL-UNNAMED
+24-Sep-2025 10:16:44.159 Á¤º¸ [main] org.apache.catalina.startup.VersionLoggerListener.log ¸í·É Çà ¾Æ±Ô¸ÕÆ®:  --add-opens=java.base/java.util.concurrent=ALL-UNNAMED
+24-Sep-2025 10:16:44.160 Á¤º¸ [main] org.apache.catalina.startup.VersionLoggerListener.log ¸í·É Çà ¾Æ±Ô¸ÕÆ®:  --add-opens=java.rmi/sun.rmi.transport=ALL-UNNAMED
+24-Sep-2025 10:16:44.160 Á¤º¸ [main] org.apache.catalina.startup.VersionLoggerListener.log ¸í·É Çà ¾Æ±Ô¸ÕÆ®:  -Dcatalina.home=C:\dev\apache-tomcat-9.0.109
+24-Sep-2025 10:16:44.161 Á¤º¸ [main] org.apache.catalina.startup.VersionLoggerListener.log ¸í·É Çà ¾Æ±Ô¸ÕÆ®:  -Dcatalina.base=C:\dev\workspace\jsp_webapp\src\main\webapp
+24-Sep-2025 10:16:44.161 Á¤º¸ [main] org.apache.catalina.startup.VersionLoggerListener.log ¸í·É Çà ¾Æ±Ô¸ÕÆ®:  -Djava.io.tmpdir=C:\dev\workspace\jsp_webapp\src\main\webapp\temp
+24-Sep-2025 10:16:44.161 Á¤º¸ [main] org.apache.catalina.startup.VersionLoggerListener.log ¸í·É Çà ¾Æ±Ô¸ÕÆ®:  -Djava.util.logging.config.file=C:\dev\workspace\jsp_webapp\src\main\webapp\conf\logging.properties
+24-Sep-2025 10:16:44.162 Á¤º¸ [main] org.apache.catalina.startup.VersionLoggerListener.log ¸í·É Çà ¾Æ±Ô¸ÕÆ®:  -Djava.util.logging.manager=org.apache.juli.ClassLoaderLogManager
+24-Sep-2025 10:16:44.162 Á¤º¸ [main] org.apache.catalina.startup.VersionLoggerListener.log ¸í·É Çà ¾Æ±Ô¸ÕÆ®:  -javaagent:C:\Program Files\JetBrains\IntelliJ IDEA Community Edition 2025.2.2\lib\idea_rt.jar=56486
+24-Sep-2025 10:16:44.163 Á¤º¸ [main] org.apache.catalina.startup.VersionLoggerListener.log ¸í·É Çà ¾Æ±Ô¸ÕÆ®:  -Dfile.encoding=UTF-8
+24-Sep-2025 10:16:44.168 Á¤º¸ [main] org.apache.catalina.core.AprLifecycleListener.lifecycleEvent APR ¹öÀü [1.7.4]À»(¸¦) »ç¿ëÇÑ, APR ±â¹İ Apache Tomcat Native ¶óÀÌºê·¯¸® [1.3.1]À»(¸¦) ·ÎµåÇß½À´Ï´Ù.
+24-Sep-2025 10:16:44.168 Á¤º¸ [main] org.apache.catalina.core.AprLifecycleListener.lifecycleEvent APR ¿ë·®Á¤º¸µé: IPv6 [true], sendfile [true], accept filters [false], random [true], UDS [true].
+24-Sep-2025 10:16:44.168 Á¤º¸ [main] org.apache.catalina.core.AprLifecycleListener.lifecycleEvent APR/OpenSSL ¼³Á¤: useAprConnector [false], useOpenSSL [true]
+24-Sep-2025 10:16:44.179 Á¤º¸ [main] org.apache.catalina.core.AprLifecycleListener.initializeSSL OpenSSLÀÌ ¼º°øÀûÀ¸·Î ÃÊ±âÈ­µÇ¾ú½À´Ï´Ù: [OpenSSL 3.0.14 4 Jun 2024]
+24-Sep-2025 10:16:44.573 Á¤º¸ [main] org.apache.coyote.AbstractProtocol.init ÇÁ·ÎÅäÄİ ÇÚµé·¯ ["http-nio-8080"]À»(¸¦) ÃÊ±âÈ­ÇÕ´Ï´Ù.
+24-Sep-2025 10:16:44.610 Á¤º¸ [main] org.apache.catalina.startup.Catalina.load [846] ¹Ğ¸®ÃÊ ³»¿¡ ¼­¹ö°¡ ÃÊ±âÈ­µÇ¾ú½À´Ï´Ù.
+24-Sep-2025 10:16:44.673 Á¤º¸ [main] org.apache.catalina.core.StandardService.startInternal ¼­ºñ½º [Catalina]À»(¸¦) ½ÃÀÛÇÕ´Ï´Ù.
+24-Sep-2025 10:16:44.673 Á¤º¸ [main] org.apache.catalina.core.StandardEngine.startInternal ¼­¹ö ¿£ÁøÀ» ½ÃÀÛÇÕ´Ï´Ù: [Apache Tomcat/9.0.109]
+24-Sep-2025 10:16:44.690 Á¤º¸ [main] org.apache.catalina.startup.HostConfig.deployDescriptor ¹èÄ¡ descriptor [C:\dev\workspace\jsp_webapp\src\main\webapp\conf\Catalina\localhost\ROOT.xml]À»(¸¦) ¹èÄ¡ÇÕ´Ï´Ù.
+24-Sep-2025 10:16:45.307 °æ°í [main] org.apache.catalina.util.SessionIdGeneratorBase.createSecureRandom [SHA1PRNG] ¾Ë°í¸®ÁòÀ» »ç¿ëÇÏ¿©, ¼¼¼Ç ID¸¦ »ı¼ºÇÏ±â À§ÇÑ SecureRandom °´Ã¼¸¦ »ı¼ºÇÏ´Âµ¥, [136] ¹Ğ¸®ÃÊ°¡ ¼Ò¿äµÆ½À´Ï´Ù.
+24-Sep-2025 10:16:45.338 Á¤º¸ [main] org.apache.catalina.startup.HostConfig.deployDescriptor ¹èÄ¡ descriptor [C:\dev\workspace\jsp_webapp\src\main\webapp\conf\Catalina\localhost\ROOT.xml]ÀÇ ¹èÄ¡°¡ [649] ¹Ğ¸®ÃÊ ³»¿¡ ¿Ï·áµÇ¾ú½À´Ï´Ù.
+24-Sep-2025 10:16:45.346 Á¤º¸ [main] org.apache.coyote.AbstractProtocol.start ÇÁ·ÎÅäÄİ ÇÚµé·¯ ["http-nio-8080"]À»(¸¦) ½ÃÀÛÇÕ´Ï´Ù.
+24-Sep-2025 10:16:45.478 Á¤º¸ [main] org.apache.catalina.startup.Catalina.start ¼­¹ö°¡ [868] ¹Ğ¸®ÃÊ ³»¿¡ ½ÃÀÛµÇ¾ú½À´Ï´Ù.
+24-Sep-2025 10:30:09.044 Á¤º¸ [Thread-1] org.apache.coyote.AbstractProtocol.pause ÇÁ·ÎÅäÄİ ÇÚµé·¯ ["http-nio-8080"]À»(¸¦) ÀÏ½Ã Á¤Áö Áß
+24-Sep-2025 10:30:09.304 Á¤º¸ [Thread-1] org.apache.catalina.core.StandardService.stopInternal ¼­ºñ½º [Catalina]À»(¸¦) ÁßÁö½ÃÅµ´Ï´Ù.
+24-Sep-2025 10:30:09.316 Á¤º¸ [Thread-1] org.apache.coyote.AbstractProtocol.stop ÇÁ·ÎÅäÄİ ÇÚµé·¯ ["http-nio-8080"]À»(¸¦) ÁßÁö½ÃÅµ´Ï´Ù.
+24-Sep-2025 10:30:09.345 Á¤º¸ [Thread-1] org.apache.coyote.AbstractProtocol.destroy ÇÁ·ÎÅäÄİ ÇÚµé·¯ ["http-nio-8080"]À»(¸¦) ¼Ò¸ê½ÃÅµ´Ï´Ù.
+24-Sep-2025 10:30:11.655 ì •ë³´ [main] org.apache.catalina.startup.VersionLoggerListener.log ì„œë²„ ë²„ì „ ì´ë¦„:    Apache Tomcat/9.0.109
+24-Sep-2025 10:30:11.660 ì •ë³´ [main] org.apache.catalina.startup.VersionLoggerListener.log Server ë¹Œë“œ ì‹œê°:  Sep 1 2025 12:15:33 UTC
+24-Sep-2025 10:30:11.663 ì •ë³´ [main] org.apache.catalina.startup.VersionLoggerListener.log Server ë²„ì „ ë²ˆí˜¸:  9.0.109.0
+24-Sep-2025 10:30:11.663 ì •ë³´ [main] org.apache.catalina.startup.VersionLoggerListener.log ìš´ì˜ì²´ì œ ì´ë¦„:     Windows 10
+24-Sep-2025 10:30:11.664 ì •ë³´ [main] org.apache.catalina.startup.VersionLoggerListener.log ìš´ì˜ì²´ì œ ë²„ì „:     10.0
+24-Sep-2025 10:30:11.664 ì •ë³´ [main] org.apache.catalina.startup.VersionLoggerListener.log ì•„í‚¤í…ì²˜:          amd64
+24-Sep-2025 10:30:11.664 ì •ë³´ [main] org.apache.catalina.startup.VersionLoggerListener.log ìë°” í™ˆ:           C:\Program Files\Eclipse Adoptium\jdk-17.0.16.8-hotspot
+24-Sep-2025 10:30:11.664 ì •ë³´ [main] org.apache.catalina.startup.VersionLoggerListener.log JVM ë²„ì „:          17.0.16+8
+24-Sep-2025 10:30:11.664 ì •ë³´ [main] org.apache.catalina.startup.VersionLoggerListener.log JVM ë²¤ë”:          Eclipse Adoptium
+24-Sep-2025 10:30:11.664 ì •ë³´ [main] org.apache.catalina.startup.VersionLoggerListener.log CATALINA_BASE:     C:\dev\workspace\jsp_webapp\src\main\webapp
+24-Sep-2025 10:30:11.665 ì •ë³´ [main] org.apache.catalina.startup.VersionLoggerListener.log CATALINA_HOME:     C:\dev\apache-tomcat-9.0.109
+24-Sep-2025 10:30:11.677 ì •ë³´ [main] org.apache.catalina.startup.VersionLoggerListener.log ëª…ë ¹ í–‰ ì•„ê·œë¨¼íŠ¸:  --add-opens=java.base/java.lang=ALL-UNNAMED
+24-Sep-2025 10:30:11.677 ì •ë³´ [main] org.apache.catalina.startup.VersionLoggerListener.log ëª…ë ¹ í–‰ ì•„ê·œë¨¼íŠ¸:  --add-opens=java.base/java.io=ALL-UNNAMED
+24-Sep-2025 10:30:11.677 ì •ë³´ [main] org.apache.catalina.startup.VersionLoggerListener.log ëª…ë ¹ í–‰ ì•„ê·œë¨¼íŠ¸:  --add-opens=java.base/java.util=ALL-UNNAMED
+24-Sep-2025 10:30:11.677 ì •ë³´ [main] org.apache.catalina.startup.VersionLoggerListener.log ëª…ë ¹ í–‰ ì•„ê·œë¨¼íŠ¸:  --add-opens=java.base/java.util.concurrent=ALL-UNNAMED
+24-Sep-2025 10:30:11.677 ì •ë³´ [main] org.apache.catalina.startup.VersionLoggerListener.log ëª…ë ¹ í–‰ ì•„ê·œë¨¼íŠ¸:  --add-opens=java.rmi/sun.rmi.transport=ALL-UNNAMED
+24-Sep-2025 10:30:11.677 ì •ë³´ [main] org.apache.catalina.startup.VersionLoggerListener.log ëª…ë ¹ í–‰ ì•„ê·œë¨¼íŠ¸:  -Dconsole.encoding=UTF-8
+24-Sep-2025 10:30:11.678 ì •ë³´ [main] org.apache.catalina.startup.VersionLoggerListener.log ëª…ë ¹ í–‰ ì•„ê·œë¨¼íŠ¸:  -Djava.util.logging.config.file=C:\dev\apache-tomcat-9.0.109\conf\logging.properties
+24-Sep-2025 10:30:11.678 ì •ë³´ [main] org.apache.catalina.startup.VersionLoggerListener.log ëª…ë ¹ í–‰ ì•„ê·œë¨¼íŠ¸:  -Dsun.stdout.encoding=UTF-8
+24-Sep-2025 10:30:11.678 ì •ë³´ [main] org.apache.catalina.startup.VersionLoggerListener.log ëª…ë ¹ í–‰ ì•„ê·œë¨¼íŠ¸:  -Dsun.stderr.encoding=UTF-8
+24-Sep-2025 10:30:11.678 ì •ë³´ [main] org.apache.catalina.startup.VersionLoggerListener.log ëª…ë ¹ í–‰ ì•„ê·œë¨¼íŠ¸:  -Dcatalina.home=C:\dev\apache-tomcat-9.0.109
+24-Sep-2025 10:30:11.678 ì •ë³´ [main] org.apache.catalina.startup.VersionLoggerListener.log ëª…ë ¹ í–‰ ì•„ê·œë¨¼íŠ¸:  -Dcatalina.base=C:\dev\workspace\jsp_webapp\src\main\webapp
+24-Sep-2025 10:30:11.678 ì •ë³´ [main] org.apache.catalina.startup.VersionLoggerListener.log ëª…ë ¹ í–‰ ì•„ê·œë¨¼íŠ¸:  -Djava.io.tmpdir=C:\dev\workspace\jsp_webapp\src\main\webapp\temp
+24-Sep-2025 10:30:11.678 ì •ë³´ [main] org.apache.catalina.startup.VersionLoggerListener.log ëª…ë ¹ í–‰ ì•„ê·œë¨¼íŠ¸:  -Djava.util.logging.manager=org.apache.juli.ClassLoaderLogManager
+24-Sep-2025 10:30:11.679 ì •ë³´ [main] org.apache.catalina.startup.VersionLoggerListener.log ëª…ë ¹ í–‰ ì•„ê·œë¨¼íŠ¸:  -javaagent:C:\Program Files\JetBrains\IntelliJ IDEA Community Edition 2025.2.2\lib\idea_rt.jar=56553
+24-Sep-2025 10:30:11.679 ì •ë³´ [main] org.apache.catalina.startup.VersionLoggerListener.log ëª…ë ¹ í–‰ ì•„ê·œë¨¼íŠ¸:  -Dfile.encoding=UTF-8
+24-Sep-2025 10:30:11.684 ì •ë³´ [main] org.apache.catalina.core.AprLifecycleListener.lifecycleEvent APR ë²„ì „ [1.7.4]ì„(ë¥¼) ì‚¬ìš©í•œ, APR ê¸°ë°˜ Apache Tomcat Native ë¼ì´ë¸ŒëŸ¬ë¦¬ [1.3.1]ì„(ë¥¼) ë¡œë“œí–ˆìŠµë‹ˆë‹¤.
+24-Sep-2025 10:30:11.685 ì •ë³´ [main] org.apache.catalina.core.AprLifecycleListener.lifecycleEvent APR ìš©ëŸ‰ì •ë³´ë“¤: IPv6 [true], sendfile [true], accept filters [false], random [true], UDS [true].
+24-Sep-2025 10:30:11.685 ì •ë³´ [main] org.apache.catalina.core.AprLifecycleListener.lifecycleEvent APR/OpenSSL ì„¤ì •: useAprConnector [false], useOpenSSL [true]
+24-Sep-2025 10:30:11.698 ì •ë³´ [main] org.apache.catalina.core.AprLifecycleListener.initializeSSL OpenSSLì´ ì„±ê³µì ìœ¼ë¡œ ì´ˆê¸°í™”ë˜ì—ˆìŠµë‹ˆë‹¤: [OpenSSL 3.0.14 4 Jun 2024]
+24-Sep-2025 10:30:12.069 ì •ë³´ [main] org.apache.coyote.AbstractProtocol.init í”„ë¡œí† ì½œ í•¸ë“¤ëŸ¬ ["http-nio-8080"]ì„(ë¥¼) ì´ˆê¸°í™”í•©ë‹ˆë‹¤.
+24-Sep-2025 10:30:12.090 ì •ë³´ [main] org.apache.catalina.startup.Catalina.load [780] ë°€ë¦¬ì´ˆ ë‚´ì— ì„œë²„ê°€ ì´ˆê¸°í™”ë˜ì—ˆìŠµë‹ˆë‹¤.
+24-Sep-2025 10:30:12.154 ì •ë³´ [main] org.apache.catalina.core.StandardService.startInternal ì„œë¹„ìŠ¤ [Catalina]ì„(ë¥¼) ì‹œì‘í•©ë‹ˆë‹¤.
+24-Sep-2025 10:30:12.155 ì •ë³´ [main] org.apache.catalina.core.StandardEngine.startInternal ì„œë²„ ì—”ì§„ì„ ì‹œì‘í•©ë‹ˆë‹¤: [Apache Tomcat/9.0.109]
+24-Sep-2025 10:30:12.168 ì •ë³´ [main] org.apache.catalina.startup.HostConfig.deployDescriptor ë°°ì¹˜ descriptor [C:\dev\workspace\jsp_webapp\src\main\webapp\conf\Catalina\localhost\ROOT.xml]ì„(ë¥¼) ë°°ì¹˜í•©ë‹ˆë‹¤.
+24-Sep-2025 10:30:12.707 ê²½ê³  [main] org.apache.catalina.util.SessionIdGeneratorBase.createSecureRandom [SHA1PRNG] ì•Œê³ ë¦¬ì¦˜ì„ ì‚¬ìš©í•˜ì—¬, ì„¸ì…˜ IDë¥¼ ìƒì„±í•˜ê¸° ìœ„í•œ SecureRandom ê°ì²´ë¥¼ ìƒì„±í•˜ëŠ”ë°, [109] ë°€ë¦¬ì´ˆê°€ ì†Œìš”ëìŠµë‹ˆë‹¤.
+24-Sep-2025 10:30:12.737 ì •ë³´ [main] org.apache.catalina.startup.HostConfig.deployDescriptor ë°°ì¹˜ descriptor [C:\dev\workspace\jsp_webapp\src\main\webapp\conf\Catalina\localhost\ROOT.xml]ì˜ ë°°ì¹˜ê°€ [570] ë°€ë¦¬ì´ˆ ë‚´ì— ì™„ë£Œë˜ì—ˆìŠµë‹ˆë‹¤.
+24-Sep-2025 10:30:12.746 ì •ë³´ [main] org.apache.coyote.AbstractProtocol.start í”„ë¡œí† ì½œ í•¸ë“¤ëŸ¬ ["http-nio-8080"]ì„(ë¥¼) ì‹œì‘í•©ë‹ˆë‹¤.
+24-Sep-2025 10:30:12.875 ì •ë³´ [main] org.apache.catalina.startup.Catalina.start ì„œë²„ê°€ [784] ë°€ë¦¬ì´ˆ ë‚´ì— ì‹œì‘ë˜ì—ˆìŠµë‹ˆë‹¤.
+24-Sep-2025 10:40:00.473 ì •ë³´ [Thread-1] org.apache.coyote.AbstractProtocol.pause í”„ë¡œí† ì½œ í•¸ë“¤ëŸ¬ ["http-nio-8080"]ì„(ë¥¼) ì¼ì‹œ ì •ì§€ ì¤‘
+24-Sep-2025 10:40:00.717 ì •ë³´ [Thread-1] org.apache.catalina.core.StandardService.stopInternal ì„œë¹„ìŠ¤ [Catalina]ì„(ë¥¼) ì¤‘ì§€ì‹œí‚µë‹ˆë‹¤.
+24-Sep-2025 10:40:00.730 ì •ë³´ [Thread-1] org.apache.coyote.AbstractProtocol.stop í”„ë¡œí† ì½œ í•¸ë“¤ëŸ¬ ["http-nio-8080"]ì„(ë¥¼) ì¤‘ì§€ì‹œí‚µë‹ˆë‹¤.
+24-Sep-2025 10:40:00.743 ì •ë³´ [Thread-1] org.apache.coyote.AbstractProtocol.destroy í”„ë¡œí† ì½œ í•¸ë“¤ëŸ¬ ["http-nio-8080"]ì„(ë¥¼) ì†Œë©¸ì‹œí‚µë‹ˆë‹¤.
+24-Sep-2025 10:40:02.856 ì •ë³´ [main] org.apache.catalina.startup.VersionLoggerListener.log ì„œë²„ ë²„ì „ ì´ë¦„:    Apache Tomcat/9.0.109
+24-Sep-2025 10:40:02.861 ì •ë³´ [main] org.apache.catalina.startup.VersionLoggerListener.log Server ë¹Œë“œ ì‹œê°:  Sep 1 2025 12:15:33 UTC
+24-Sep-2025 10:40:02.863 ì •ë³´ [main] org.apache.catalina.startup.VersionLoggerListener.log Server ë²„ì „ ë²ˆí˜¸:  9.0.109.0
+24-Sep-2025 10:40:02.863 ì •ë³´ [main] org.apache.catalina.startup.VersionLoggerListener.log ìš´ì˜ì²´ì œ ì´ë¦„:     Windows 10
+24-Sep-2025 10:40:02.863 ì •ë³´ [main] org.apache.catalina.startup.VersionLoggerListener.log ìš´ì˜ì²´ì œ ë²„ì „:     10.0
+24-Sep-2025 10:40:02.863 ì •ë³´ [main] org.apache.catalina.startup.VersionLoggerListener.log ì•„í‚¤í…ì²˜:          amd64
+24-Sep-2025 10:40:02.864 ì •ë³´ [main] org.apache.catalina.startup.VersionLoggerListener.log ìë°” í™ˆ:           C:\Program Files\Eclipse Adoptium\jdk-17.0.16.8-hotspot
+24-Sep-2025 10:40:02.864 ì •ë³´ [main] org.apache.catalina.startup.VersionLoggerListener.log JVM ë²„ì „:          17.0.16+8
+24-Sep-2025 10:40:02.864 ì •ë³´ [main] org.apache.catalina.startup.VersionLoggerListener.log JVM ë²¤ë”:          Eclipse Adoptium
+24-Sep-2025 10:40:02.865 ì •ë³´ [main] org.apache.catalina.startup.VersionLoggerListener.log CATALINA_BASE:     C:\dev\workspace\jsp_webapp\src\main\webapp
+24-Sep-2025 10:40:02.865 ì •ë³´ [main] org.apache.catalina.startup.VersionLoggerListener.log CATALINA_HOME:     C:\dev\apache-tomcat-9.0.109
+24-Sep-2025 10:40:02.875 ì •ë³´ [main] org.apache.catalina.startup.VersionLoggerListener.log ëª…ë ¹ í–‰ ì•„ê·œë¨¼íŠ¸:  --add-opens=java.base/java.lang=ALL-UNNAMED
+24-Sep-2025 10:40:02.875 ì •ë³´ [main] org.apache.catalina.startup.VersionLoggerListener.log ëª…ë ¹ í–‰ ì•„ê·œë¨¼íŠ¸:  --add-opens=java.base/java.io=ALL-UNNAMED
+24-Sep-2025 10:40:02.875 ì •ë³´ [main] org.apache.catalina.startup.VersionLoggerListener.log ëª…ë ¹ í–‰ ì•„ê·œë¨¼íŠ¸:  --add-opens=java.base/java.util=ALL-UNNAMED
+24-Sep-2025 10:40:02.875 ì •ë³´ [main] org.apache.catalina.startup.VersionLoggerListener.log ëª…ë ¹ í–‰ ì•„ê·œë¨¼íŠ¸:  --add-opens=java.base/java.util.concurrent=ALL-UNNAMED
+24-Sep-2025 10:40:02.876 ì •ë³´ [main] org.apache.catalina.startup.VersionLoggerListener.log ëª…ë ¹ í–‰ ì•„ê·œë¨¼íŠ¸:  --add-opens=java.rmi/sun.rmi.transport=ALL-UNNAMED
+24-Sep-2025 10:40:02.876 ì •ë³´ [main] org.apache.catalina.startup.VersionLoggerListener.log ëª…ë ¹ í–‰ ì•„ê·œë¨¼íŠ¸:  -Dconsole.encoding=UTF-8
+24-Sep-2025 10:40:02.876 ì •ë³´ [main] org.apache.catalina.startup.VersionLoggerListener.log ëª…ë ¹ í–‰ ì•„ê·œë¨¼íŠ¸:  -Djava.util.logging.config.file=C:\dev\apache-tomcat-9.0.109\conf\logging.properties
+24-Sep-2025 10:40:02.876 ì •ë³´ [main] org.apache.catalina.startup.VersionLoggerListener.log ëª…ë ¹ í–‰ ì•„ê·œë¨¼íŠ¸:  -Dsun.stdout.encoding=UTF-8
+24-Sep-2025 10:40:02.876 ì •ë³´ [main] org.apache.catalina.startup.VersionLoggerListener.log ëª…ë ¹ í–‰ ì•„ê·œë¨¼íŠ¸:  -Dsun.stderr.encoding=UTF-8
+24-Sep-2025 10:40:02.876 ì •ë³´ [main] org.apache.catalina.startup.VersionLoggerListener.log ëª…ë ¹ í–‰ ì•„ê·œë¨¼íŠ¸:  -Dcatalina.home=C:\dev\apache-tomcat-9.0.109
+24-Sep-2025 10:40:02.876 ì •ë³´ [main] org.apache.catalina.startup.VersionLoggerListener.log ëª…ë ¹ í–‰ ì•„ê·œë¨¼íŠ¸:  -Dcatalina.base=C:\dev\workspace\jsp_webapp\src\main\webapp
+24-Sep-2025 10:40:02.877 ì •ë³´ [main] org.apache.catalina.startup.VersionLoggerListener.log ëª…ë ¹ í–‰ ì•„ê·œë¨¼íŠ¸:  -Djava.io.tmpdir=C:\dev\workspace\jsp_webapp\src\main\webapp\temp
+24-Sep-2025 10:40:02.879 ì •ë³´ [main] org.apache.catalina.startup.VersionLoggerListener.log ëª…ë ¹ í–‰ ì•„ê·œë¨¼íŠ¸:  -Djava.util.logging.manager=org.apache.juli.ClassLoaderLogManager
+24-Sep-2025 10:40:02.879 ì •ë³´ [main] org.apache.catalina.startup.VersionLoggerListener.log ëª…ë ¹ í–‰ ì•„ê·œë¨¼íŠ¸:  -javaagent:C:\Program Files\JetBrains\IntelliJ IDEA Community Edition 2025.2.2\lib\idea_rt.jar=56588
+24-Sep-2025 10:40:02.880 ì •ë³´ [main] org.apache.catalina.startup.VersionLoggerListener.log ëª…ë ¹ í–‰ ì•„ê·œë¨¼íŠ¸:  -Dfile.encoding=UTF-8
+24-Sep-2025 10:40:02.884 ì •ë³´ [main] org.apache.catalina.core.AprLifecycleListener.lifecycleEvent APR ë²„ì „ [1.7.4]ì„(ë¥¼) ì‚¬ìš©í•œ, APR ê¸°ë°˜ Apache Tomcat Native ë¼ì´ë¸ŒëŸ¬ë¦¬ [1.3.1]ì„(ë¥¼) ë¡œë“œí–ˆìŠµë‹ˆë‹¤.
+24-Sep-2025 10:40:02.885 ì •ë³´ [main] org.apache.catalina.core.AprLifecycleListener.lifecycleEvent APR ìš©ëŸ‰ì •ë³´ë“¤: IPv6 [true], sendfile [true], accept filters [false], random [true], UDS [true].
+24-Sep-2025 10:40:02.885 ì •ë³´ [main] org.apache.catalina.core.AprLifecycleListener.lifecycleEvent APR/OpenSSL ì„¤ì •: useAprConnector [false], useOpenSSL [true]
+24-Sep-2025 10:40:02.897 ì •ë³´ [main] org.apache.catalina.core.AprLifecycleListener.initializeSSL OpenSSLì´ ì„±ê³µì ìœ¼ë¡œ ì´ˆê¸°í™”ë˜ì—ˆìŠµë‹ˆë‹¤: [OpenSSL 3.0.14 4 Jun 2024]
+24-Sep-2025 10:40:03.343 ì •ë³´ [main] org.apache.coyote.AbstractProtocol.init í”„ë¡œí† ì½œ í•¸ë“¤ëŸ¬ ["http-nio-8080"]ì„(ë¥¼) ì´ˆê¸°í™”í•©ë‹ˆë‹¤.
+24-Sep-2025 10:40:03.383 ì •ë³´ [main] org.apache.catalina.startup.Catalina.load [856] ë°€ë¦¬ì´ˆ ë‚´ì— ì„œë²„ê°€ ì´ˆê¸°í™”ë˜ì—ˆìŠµë‹ˆë‹¤.
+24-Sep-2025 10:40:03.488 ì •ë³´ [main] org.apache.catalina.core.StandardService.startInternal ì„œë¹„ìŠ¤ [Catalina]ì„(ë¥¼) ì‹œì‘í•©ë‹ˆë‹¤.
+24-Sep-2025 10:40:03.489 ì •ë³´ [main] org.apache.catalina.core.StandardEngine.startInternal ì„œë²„ ì—”ì§„ì„ ì‹œì‘í•©ë‹ˆë‹¤: [Apache Tomcat/9.0.109]
+24-Sep-2025 10:40:03.505 ì •ë³´ [main] org.apache.catalina.startup.HostConfig.deployDescriptor ë°°ì¹˜ descriptor [C:\dev\workspace\jsp_webapp\src\main\webapp\conf\Catalina\localhost\ROOT.xml]ì„(ë¥¼) ë°°ì¹˜í•©ë‹ˆë‹¤.
+24-Sep-2025 10:40:04.139 ê²½ê³  [main] org.apache.catalina.util.SessionIdGeneratorBase.createSecureRandom [SHA1PRNG] ì•Œê³ ë¦¬ì¦˜ì„ ì‚¬ìš©í•˜ì—¬, ì„¸ì…˜ IDë¥¼ ìƒì„±í•˜ê¸° ìœ„í•œ SecureRandom ê°ì²´ë¥¼ ìƒì„±í•˜ëŠ”ë°, [102] ë°€ë¦¬ì´ˆê°€ ì†Œìš”ëìŠµë‹ˆë‹¤.
+24-Sep-2025 10:40:04.165 ì •ë³´ [main] org.apache.catalina.startup.HostConfig.deployDescriptor ë°°ì¹˜ descriptor [C:\dev\workspace\jsp_webapp\src\main\webapp\conf\Catalina\localhost\ROOT.xml]ì˜ ë°°ì¹˜ê°€ [661] ë°€ë¦¬ì´ˆ ë‚´ì— ì™„ë£Œë˜ì—ˆìŠµë‹ˆë‹¤.
+24-Sep-2025 10:40:04.170 ì •ë³´ [main] org.apache.coyote.AbstractProtocol.start í”„ë¡œí† ì½œ í•¸ë“¤ëŸ¬ ["http-nio-8080"]ì„(ë¥¼) ì‹œì‘í•©ë‹ˆë‹¤.
+24-Sep-2025 10:40:04.285 ì •ë³´ [main] org.apache.catalina.startup.Catalina.start ì„œë²„ê°€ [902] ë°€ë¦¬ì´ˆ ë‚´ì— ì‹œì‘ë˜ì—ˆìŠµë‹ˆë‹¤.
+24-Sep-2025 10:41:40.554 ì •ë³´ [Thread-1] org.apache.coyote.AbstractProtocol.pause í”„ë¡œí† ì½œ í•¸ë“¤ëŸ¬ ["http-nio-8080"]ì„(ë¥¼) ì¼ì‹œ ì •ì§€ ì¤‘
+24-Sep-2025 10:41:40.815 ì •ë³´ [Thread-1] org.apache.catalina.core.StandardService.stopInternal ì„œë¹„ìŠ¤ [Catalina]ì„(ë¥¼) ì¤‘ì§€ì‹œí‚µë‹ˆë‹¤.
+24-Sep-2025 10:41:40.832 ì •ë³´ [Thread-1] org.apache.coyote.AbstractProtocol.stop í”„ë¡œí† ì½œ í•¸ë“¤ëŸ¬ ["http-nio-8080"]ì„(ë¥¼) ì¤‘ì§€ì‹œí‚µë‹ˆë‹¤.
+24-Sep-2025 10:41:40.855 ì •ë³´ [Thread-1] org.apache.coyote.AbstractProtocol.destroy í”„ë¡œí† ì½œ í•¸ë“¤ëŸ¬ ["http-nio-8080"]ì„(ë¥¼) ì†Œë©¸ì‹œí‚µë‹ˆë‹¤.
+24-Sep-2025 10:41:43.722 ì •ë³´ [main] org.apache.catalina.startup.VersionLoggerListener.log ì„œë²„ ë²„ì „ ì´ë¦„:    Apache Tomcat/9.0.109
+24-Sep-2025 10:41:43.736 ì •ë³´ [main] org.apache.catalina.startup.VersionLoggerListener.log Server ë¹Œë“œ ì‹œê°:  Sep 1 2025 12:15:33 UTC
+24-Sep-2025 10:41:43.736 ì •ë³´ [main] org.apache.catalina.startup.VersionLoggerListener.log Server ë²„ì „ ë²ˆí˜¸:  9.0.109.0
+24-Sep-2025 10:41:43.737 ì •ë³´ [main] org.apache.catalina.startup.VersionLoggerListener.log ìš´ì˜ì²´ì œ ì´ë¦„:     Windows 10
+24-Sep-2025 10:41:43.737 ì •ë³´ [main] org.apache.catalina.startup.VersionLoggerListener.log ìš´ì˜ì²´ì œ ë²„ì „:     10.0
+24-Sep-2025 10:41:43.737 ì •ë³´ [main] org.apache.catalina.startup.VersionLoggerListener.log ì•„í‚¤í…ì²˜:          amd64
+24-Sep-2025 10:41:43.738 ì •ë³´ [main] org.apache.catalina.startup.VersionLoggerListener.log ìë°” í™ˆ:           C:\Program Files\Eclipse Adoptium\jdk-17.0.16.8-hotspot
+24-Sep-2025 10:41:43.738 ì •ë³´ [main] org.apache.catalina.startup.VersionLoggerListener.log JVM ë²„ì „:          17.0.16+8
+24-Sep-2025 10:41:43.738 ì •ë³´ [main] org.apache.catalina.startup.VersionLoggerListener.log JVM ë²¤ë”:          Eclipse Adoptium
+24-Sep-2025 10:41:43.738 ì •ë³´ [main] org.apache.catalina.startup.VersionLoggerListener.log CATALINA_BASE:     C:\dev\workspace\jsp_webapp\src\main\webapp
+24-Sep-2025 10:41:43.739 ì •ë³´ [main] org.apache.catalina.startup.VersionLoggerListener.log CATALINA_HOME:     C:\dev\apache-tomcat-9.0.109
+24-Sep-2025 10:41:43.751 ì •ë³´ [main] org.apache.catalina.startup.VersionLoggerListener.log ëª…ë ¹ í–‰ ì•„ê·œë¨¼íŠ¸:  --add-opens=java.base/java.lang=ALL-UNNAMED
+24-Sep-2025 10:41:43.751 ì •ë³´ [main] org.apache.catalina.startup.VersionLoggerListener.log ëª…ë ¹ í–‰ ì•„ê·œë¨¼íŠ¸:  --add-opens=java.base/java.io=ALL-UNNAMED
+24-Sep-2025 10:41:43.752 ì •ë³´ [main] org.apache.catalina.startup.VersionLoggerListener.log ëª…ë ¹ í–‰ ì•„ê·œë¨¼íŠ¸:  --add-opens=java.base/java.util=ALL-UNNAMED
+24-Sep-2025 10:41:43.752 ì •ë³´ [main] org.apache.catalina.startup.VersionLoggerListener.log ëª…ë ¹ í–‰ ì•„ê·œë¨¼íŠ¸:  --add-opens=java.base/java.util.concurrent=ALL-UNNAMED
+24-Sep-2025 10:41:43.752 ì •ë³´ [main] org.apache.catalina.startup.VersionLoggerListener.log ëª…ë ¹ í–‰ ì•„ê·œë¨¼íŠ¸:  --add-opens=java.rmi/sun.rmi.transport=ALL-UNNAMED
+24-Sep-2025 10:41:43.752 ì •ë³´ [main] org.apache.catalina.startup.VersionLoggerListener.log ëª…ë ¹ í–‰ ì•„ê·œë¨¼íŠ¸:  -Dconsole.encoding=UTF-8
+24-Sep-2025 10:41:43.752 ì •ë³´ [main] org.apache.catalina.startup.VersionLoggerListener.log ëª…ë ¹ í–‰ ì•„ê·œë¨¼íŠ¸:  -Djava.util.logging.config.file=C:\dev\apache-tomcat-9.0.109\conf\logging.properties
+24-Sep-2025 10:41:43.752 ì •ë³´ [main] org.apache.catalina.startup.VersionLoggerListener.log ëª…ë ¹ í–‰ ì•„ê·œë¨¼íŠ¸:  -Dsun.stdout.encoding=UTF-8
+24-Sep-2025 10:41:43.753 ì •ë³´ [main] org.apache.catalina.startup.VersionLoggerListener.log ëª…ë ¹ í–‰ ì•„ê·œë¨¼íŠ¸:  -Dsun.stderr.encoding=UTF-8
+24-Sep-2025 10:41:43.753 ì •ë³´ [main] org.apache.catalina.startup.VersionLoggerListener.log ëª…ë ¹ í–‰ ì•„ê·œë¨¼íŠ¸:  -Dcatalina.home=C:\dev\apache-tomcat-9.0.109
+24-Sep-2025 10:41:43.753 ì •ë³´ [main] org.apache.catalina.startup.VersionLoggerListener.log ëª…ë ¹ í–‰ ì•„ê·œë¨¼íŠ¸:  -Dcatalina.base=C:\dev\workspace\jsp_webapp\src\main\webapp
+24-Sep-2025 10:41:43.753 ì •ë³´ [main] org.apache.catalina.startup.VersionLoggerListener.log ëª…ë ¹ í–‰ ì•„ê·œë¨¼íŠ¸:  -Djava.io.tmpdir=C:\dev\workspace\jsp_webapp\src\main\webapp\temp
+24-Sep-2025 10:41:43.753 ì •ë³´ [main] org.apache.catalina.startup.VersionLoggerListener.log ëª…ë ¹ í–‰ ì•„ê·œë¨¼íŠ¸:  -Djava.util.logging.manager=org.apache.juli.ClassLoaderLogManager
+24-Sep-2025 10:41:43.754 ì •ë³´ [main] org.apache.catalina.startup.VersionLoggerListener.log ëª…ë ¹ í–‰ ì•„ê·œë¨¼íŠ¸:  -javaagent:C:\Program Files\JetBrains\IntelliJ IDEA Community Edition 2025.2.2\lib\idea_rt.jar=56604
+24-Sep-2025 10:41:43.754 ì •ë³´ [main] org.apache.catalina.startup.VersionLoggerListener.log ëª…ë ¹ í–‰ ì•„ê·œë¨¼íŠ¸:  -Dfile.encoding=UTF-8
+24-Sep-2025 10:41:43.760 ì •ë³´ [main] org.apache.catalina.core.AprLifecycleListener.lifecycleEvent APR ë²„ì „ [1.7.4]ì„(ë¥¼) ì‚¬ìš©í•œ, APR ê¸°ë°˜ Apache Tomcat Native ë¼ì´ë¸ŒëŸ¬ë¦¬ [1.3.1]ì„(ë¥¼) ë¡œë“œí–ˆìŠµë‹ˆë‹¤.
+24-Sep-2025 10:41:43.760 ì •ë³´ [main] org.apache.catalina.core.AprLifecycleListener.lifecycleEvent APR ìš©ëŸ‰ì •ë³´ë“¤: IPv6 [true], sendfile [true], accept filters [false], random [true], UDS [true].
+24-Sep-2025 10:41:43.760 ì •ë³´ [main] org.apache.catalina.core.AprLifecycleListener.lifecycleEvent APR/OpenSSL ì„¤ì •: useAprConnector [false], useOpenSSL [true]
+24-Sep-2025 10:41:43.771 ì •ë³´ [main] org.apache.catalina.core.AprLifecycleListener.initializeSSL OpenSSLì´ ì„±ê³µì ìœ¼ë¡œ ì´ˆê¸°í™”ë˜ì—ˆìŠµë‹ˆë‹¤: [OpenSSL 3.0.14 4 Jun 2024]
+24-Sep-2025 10:41:44.318 ì •ë³´ [main] org.apache.coyote.AbstractProtocol.init í”„ë¡œí† ì½œ í•¸ë“¤ëŸ¬ ["http-nio-8080"]ì„(ë¥¼) ì´ˆê¸°í™”í•©ë‹ˆë‹¤.
+24-Sep-2025 10:41:44.415 ì •ë³´ [main] org.apache.catalina.startup.Catalina.load [1433] ë°€ë¦¬ì´ˆ ë‚´ì— ì„œë²„ê°€ ì´ˆê¸°í™”ë˜ì—ˆìŠµë‹ˆë‹¤.
+24-Sep-2025 10:41:44.555 ì •ë³´ [main] org.apache.catalina.core.StandardService.startInternal ì„œë¹„ìŠ¤ [Catalina]ì„(ë¥¼) ì‹œì‘í•©ë‹ˆë‹¤.
+24-Sep-2025 10:41:44.556 ì •ë³´ [main] org.apache.catalina.core.StandardEngine.startInternal ì„œë²„ ì—”ì§„ì„ ì‹œì‘í•©ë‹ˆë‹¤: [Apache Tomcat/9.0.109]
+24-Sep-2025 10:41:44.578 ì •ë³´ [main] org.apache.catalina.startup.HostConfig.deployDescriptor ë°°ì¹˜ descriptor [C:\dev\workspace\jsp_webapp\src\main\webapp\conf\Catalina\localhost\ROOT.xml]ì„(ë¥¼) ë°°ì¹˜í•©ë‹ˆë‹¤.
+24-Sep-2025 10:41:45.346 ê²½ê³  [main] org.apache.catalina.util.SessionIdGeneratorBase.createSecureRandom [SHA1PRNG] ì•Œê³ ë¦¬ì¦˜ì„ ì‚¬ìš©í•˜ì—¬, ì„¸ì…˜ IDë¥¼ ìƒì„±í•˜ê¸° ìœ„í•œ SecureRandom ê°ì²´ë¥¼ ìƒì„±í•˜ëŠ”ë°, [106] ë°€ë¦¬ì´ˆê°€ ì†Œìš”ëìŠµë‹ˆë‹¤.
+24-Sep-2025 10:41:45.370 ì •ë³´ [main] org.apache.catalina.startup.HostConfig.deployDescriptor ë°°ì¹˜ descriptor [C:\dev\workspace\jsp_webapp\src\main\webapp\conf\Catalina\localhost\ROOT.xml]ì˜ ë°°ì¹˜ê°€ [792] ë°€ë¦¬ì´ˆ ë‚´ì— ì™„ë£Œë˜ì—ˆìŠµë‹ˆë‹¤.
+24-Sep-2025 10:41:45.375 ì •ë³´ [main] org.apache.coyote.AbstractProtocol.start í”„ë¡œí† ì½œ í•¸ë“¤ëŸ¬ ["http-nio-8080"]ì„(ë¥¼) ì‹œì‘í•©ë‹ˆë‹¤.
+24-Sep-2025 10:41:45.492 ì •ë³´ [main] org.apache.catalina.startup.Catalina.start ì„œë²„ê°€ [1076] ë°€ë¦¬ì´ˆ ë‚´ì— ì‹œì‘ë˜ì—ˆìŠµë‹ˆë‹¤.
+24-Sep-2025 10:46:21.734 ì •ë³´ [Thread-1] org.apache.coyote.AbstractProtocol.pause í”„ë¡œí† ì½œ í•¸ë“¤ëŸ¬ ["http-nio-8080"]ì„(ë¥¼) ì¼ì‹œ ì •ì§€ ì¤‘
+24-Sep-2025 10:46:21.966 ì •ë³´ [Thread-1] org.apache.catalina.core.StandardService.stopInternal ì„œë¹„ìŠ¤ [Catalina]ì„(ë¥¼) ì¤‘ì§€ì‹œí‚µë‹ˆë‹¤.
+24-Sep-2025 10:46:21.986 ì •ë³´ [Thread-1] org.apache.coyote.AbstractProtocol.stop í”„ë¡œí† ì½œ í•¸ë“¤ëŸ¬ ["http-nio-8080"]ì„(ë¥¼) ì¤‘ì§€ì‹œí‚µë‹ˆë‹¤.
+24-Sep-2025 10:46:21.999 ì •ë³´ [Thread-1] org.apache.coyote.AbstractProtocol.destroy í”„ë¡œí† ì½œ í•¸ë“¤ëŸ¬ ["http-nio-8080"]ì„(ë¥¼) ì†Œë©¸ì‹œí‚µë‹ˆë‹¤.
+24-Sep-2025 10:46:24.814 ì •ë³´ [main] org.apache.catalina.startup.VersionLoggerListener.log ì„œë²„ ë²„ì „ ì´ë¦„:    Apache Tomcat/9.0.109
+24-Sep-2025 10:46:24.822 ì •ë³´ [main] org.apache.catalina.startup.VersionLoggerListener.log Server ë¹Œë“œ ì‹œê°:  Sep 1 2025 12:15:33 UTC
+24-Sep-2025 10:46:24.822 ì •ë³´ [main] org.apache.catalina.startup.VersionLoggerListener.log Server ë²„ì „ ë²ˆí˜¸:  9.0.109.0
+24-Sep-2025 10:46:24.822 ì •ë³´ [main] org.apache.catalina.startup.VersionLoggerListener.log ìš´ì˜ì²´ì œ ì´ë¦„:     Windows 10
+24-Sep-2025 10:46:24.822 ì •ë³´ [main] org.apache.catalina.startup.VersionLoggerListener.log ìš´ì˜ì²´ì œ ë²„ì „:     10.0
+24-Sep-2025 10:46:24.823 ì •ë³´ [main] org.apache.catalina.startup.VersionLoggerListener.log ì•„í‚¤í…ì²˜:          amd64
+24-Sep-2025 10:46:24.823 ì •ë³´ [main] org.apache.catalina.startup.VersionLoggerListener.log ìë°” í™ˆ:           C:\Program Files\Eclipse Adoptium\jdk-17.0.16.8-hotspot
+24-Sep-2025 10:46:24.824 ì •ë³´ [main] org.apache.catalina.startup.VersionLoggerListener.log JVM ë²„ì „:          17.0.16+8
+24-Sep-2025 10:46:24.824 ì •ë³´ [main] org.apache.catalina.startup.VersionLoggerListener.log JVM ë²¤ë”:          Eclipse Adoptium
+24-Sep-2025 10:46:24.824 ì •ë³´ [main] org.apache.catalina.startup.VersionLoggerListener.log CATALINA_BASE:     C:\dev\workspace\jsp_webapp\src\main\webapp
+24-Sep-2025 10:46:24.825 ì •ë³´ [main] org.apache.catalina.startup.VersionLoggerListener.log CATALINA_HOME:     C:\dev\apache-tomcat-9.0.109
+24-Sep-2025 10:46:24.845 ì •ë³´ [main] org.apache.catalina.startup.VersionLoggerListener.log ëª…ë ¹ í–‰ ì•„ê·œë¨¼íŠ¸:  --add-opens=java.base/java.lang=ALL-UNNAMED
+24-Sep-2025 10:46:24.845 ì •ë³´ [main] org.apache.catalina.startup.VersionLoggerListener.log ëª…ë ¹ í–‰ ì•„ê·œë¨¼íŠ¸:  --add-opens=java.base/java.io=ALL-UNNAMED
+24-Sep-2025 10:46:24.845 ì •ë³´ [main] org.apache.catalina.startup.VersionLoggerListener.log ëª…ë ¹ í–‰ ì•„ê·œë¨¼íŠ¸:  --add-opens=java.base/java.util=ALL-UNNAMED
+24-Sep-2025 10:46:24.845 ì •ë³´ [main] org.apache.catalina.startup.VersionLoggerListener.log ëª…ë ¹ í–‰ ì•„ê·œë¨¼íŠ¸:  --add-opens=java.base/java.util.concurrent=ALL-UNNAMED
+24-Sep-2025 10:46:24.845 ì •ë³´ [main] org.apache.catalina.startup.VersionLoggerListener.log ëª…ë ¹ í–‰ ì•„ê·œë¨¼íŠ¸:  --add-opens=java.rmi/sun.rmi.transport=ALL-UNNAMED
+24-Sep-2025 10:46:24.846 ì •ë³´ [main] org.apache.catalina.startup.VersionLoggerListener.log ëª…ë ¹ í–‰ ì•„ê·œë¨¼íŠ¸:  -Dconsole.encoding=UTF-8
+24-Sep-2025 10:46:24.846 ì •ë³´ [main] org.apache.catalina.startup.VersionLoggerListener.log ëª…ë ¹ í–‰ ì•„ê·œë¨¼íŠ¸:  -Djava.util.logging.config.file=C:\dev\apache-tomcat-9.0.109\conf\logging.properties
+24-Sep-2025 10:46:24.846 ì •ë³´ [main] org.apache.catalina.startup.VersionLoggerListener.log ëª…ë ¹ í–‰ ì•„ê·œë¨¼íŠ¸:  -Dsun.stdout.encoding=UTF-8
+24-Sep-2025 10:46:24.846 ì •ë³´ [main] org.apache.catalina.startup.VersionLoggerListener.log ëª…ë ¹ í–‰ ì•„ê·œë¨¼íŠ¸:  -Dsun.stderr.encoding=UTF-8
+24-Sep-2025 10:46:24.846 ì •ë³´ [main] org.apache.catalina.startup.VersionLoggerListener.log ëª…ë ¹ í–‰ ì•„ê·œë¨¼íŠ¸:  -Dcatalina.home=C:\dev\apache-tomcat-9.0.109
+24-Sep-2025 10:46:24.847 ì •ë³´ [main] org.apache.catalina.startup.VersionLoggerListener.log ëª…ë ¹ í–‰ ì•„ê·œë¨¼íŠ¸:  -Dcatalina.base=C:\dev\workspace\jsp_webapp\src\main\webapp
+24-Sep-2025 10:46:24.847 ì •ë³´ [main] org.apache.catalina.startup.VersionLoggerListener.log ëª…ë ¹ í–‰ ì•„ê·œë¨¼íŠ¸:  -Djava.io.tmpdir=C:\dev\workspace\jsp_webapp\src\main\webapp\temp
+24-Sep-2025 10:46:24.847 ì •ë³´ [main] org.apache.catalina.startup.VersionLoggerListener.log ëª…ë ¹ í–‰ ì•„ê·œë¨¼íŠ¸:  -Djava.util.logging.manager=org.apache.juli.ClassLoaderLogManager
+24-Sep-2025 10:46:24.847 ì •ë³´ [main] org.apache.catalina.startup.VersionLoggerListener.log ëª…ë ¹ í–‰ ì•„ê·œë¨¼íŠ¸:  -javaagent:C:\Program Files\JetBrains\IntelliJ IDEA Community Edition 2025.2.2\lib\idea_rt.jar=56639
+24-Sep-2025 10:46:24.847 ì •ë³´ [main] org.apache.catalina.startup.VersionLoggerListener.log ëª…ë ¹ í–‰ ì•„ê·œë¨¼íŠ¸:  -Dfile.encoding=UTF-8
+24-Sep-2025 10:46:24.852 ì •ë³´ [main] org.apache.catalina.core.AprLifecycleListener.lifecycleEvent APR ë²„ì „ [1.7.4]ì„(ë¥¼) ì‚¬ìš©í•œ, APR ê¸°ë°˜ Apache Tomcat Native ë¼ì´ë¸ŒëŸ¬ë¦¬ [1.3.1]ì„(ë¥¼) ë¡œë“œí–ˆìŠµë‹ˆë‹¤.
+24-Sep-2025 10:46:24.853 ì •ë³´ [main] org.apache.catalina.core.AprLifecycleListener.lifecycleEvent APR ìš©ëŸ‰ì •ë³´ë“¤: IPv6 [true], sendfile [true], accept filters [false], random [true], UDS [true].
+24-Sep-2025 10:46:24.853 ì •ë³´ [main] org.apache.catalina.core.AprLifecycleListener.lifecycleEvent APR/OpenSSL ì„¤ì •: useAprConnector [false], useOpenSSL [true]
+24-Sep-2025 10:46:24.867 ì •ë³´ [main] org.apache.catalina.core.AprLifecycleListener.initializeSSL OpenSSLì´ ì„±ê³µì ìœ¼ë¡œ ì´ˆê¸°í™”ë˜ì—ˆìŠµë‹ˆë‹¤: [OpenSSL 3.0.14 4 Jun 2024]
+24-Sep-2025 10:46:25.291 ì •ë³´ [main] org.apache.coyote.AbstractProtocol.init í”„ë¡œí† ì½œ í•¸ë“¤ëŸ¬ ["http-nio-8080"]ì„(ë¥¼) ì´ˆê¸°í™”í•©ë‹ˆë‹¤.
+24-Sep-2025 10:46:25.318 ì •ë³´ [main] org.apache.catalina.startup.Catalina.load [907] ë°€ë¦¬ì´ˆ ë‚´ì— ì„œë²„ê°€ ì´ˆê¸°í™”ë˜ì—ˆìŠµë‹ˆë‹¤.
+24-Sep-2025 10:46:25.387 ì •ë³´ [main] org.apache.catalina.core.StandardService.startInternal ì„œë¹„ìŠ¤ [Catalina]ì„(ë¥¼) ì‹œì‘í•©ë‹ˆë‹¤.
+24-Sep-2025 10:46:25.388 ì •ë³´ [main] org.apache.catalina.core.StandardEngine.startInternal ì„œë²„ ì—”ì§„ì„ ì‹œì‘í•©ë‹ˆë‹¤: [Apache Tomcat/9.0.109]
+24-Sep-2025 10:46:25.401 ì •ë³´ [main] org.apache.catalina.startup.HostConfig.deployDescriptor ë°°ì¹˜ descriptor [C:\dev\workspace\jsp_webapp\src\main\webapp\conf\Catalina\localhost\ROOT.xml]ì„(ë¥¼) ë°°ì¹˜í•©ë‹ˆë‹¤.
+24-Sep-2025 10:46:26.215 ê²½ê³  [main] org.apache.catalina.util.SessionIdGeneratorBase.createSecureRandom [SHA1PRNG] ì•Œê³ ë¦¬ì¦˜ì„ ì‚¬ìš©í•˜ì—¬, ì„¸ì…˜ IDë¥¼ ìƒì„±í•˜ê¸° ìœ„í•œ SecureRandom ê°ì²´ë¥¼ ìƒì„±í•˜ëŠ”ë°, [146] ë°€ë¦¬ì´ˆê°€ ì†Œìš”ëìŠµë‹ˆë‹¤.
+24-Sep-2025 10:46:26.273 ì •ë³´ [main] org.apache.catalina.startup.HostConfig.deployDescriptor ë°°ì¹˜ descriptor [C:\dev\workspace\jsp_webapp\src\main\webapp\conf\Catalina\localhost\ROOT.xml]ì˜ ë°°ì¹˜ê°€ [871] ë°€ë¦¬ì´ˆ ë‚´ì— ì™„ë£Œë˜ì—ˆìŠµë‹ˆë‹¤.
+24-Sep-2025 10:46:26.284 ì •ë³´ [main] org.apache.coyote.AbstractProtocol.start í”„ë¡œí† ì½œ í•¸ë“¤ëŸ¬ ["http-nio-8080"]ì„(ë¥¼) ì‹œì‘í•©ë‹ˆë‹¤.
+24-Sep-2025 10:46:26.418 ì •ë³´ [main] org.apache.catalina.startup.Catalina.start ì„œë²„ê°€ [1099] ë°€ë¦¬ì´ˆ ë‚´ì— ì‹œì‘ë˜ì—ˆìŠµë‹ˆë‹¤.
+24-Sep-2025 10:50:55.742 ì •ë³´ [Thread-1] org.apache.coyote.AbstractProtocol.pause í”„ë¡œí† ì½œ í•¸ë“¤ëŸ¬ ["http-nio-8080"]ì„(ë¥¼) ì¼ì‹œ ì •ì§€ ì¤‘
+24-Sep-2025 10:50:55.987 ì •ë³´ [Thread-1] org.apache.catalina.core.StandardService.stopInternal ì„œë¹„ìŠ¤ [Catalina]ì„(ë¥¼) ì¤‘ì§€ì‹œí‚µë‹ˆë‹¤.
+24-Sep-2025 10:50:56.003 ì •ë³´ [Thread-1] org.apache.coyote.AbstractProtocol.stop í”„ë¡œí† ì½œ í•¸ë“¤ëŸ¬ ["http-nio-8080"]ì„(ë¥¼) ì¤‘ì§€ì‹œí‚µë‹ˆë‹¤.
+24-Sep-2025 10:50:56.024 ì •ë³´ [Thread-1] org.apache.coyote.AbstractProtocol.destroy í”„ë¡œí† ì½œ í•¸ë“¤ëŸ¬ ["http-nio-8080"]ì„(ë¥¼) ì†Œë©¸ì‹œí‚µë‹ˆë‹¤.
+24-Sep-2025 10:50:58.791 ì •ë³´ [main] org.apache.catalina.startup.VersionLoggerListener.log ì„œë²„ ë²„ì „ ì´ë¦„:    Apache Tomcat/9.0.109
+24-Sep-2025 10:50:58.798 ì •ë³´ [main] org.apache.catalina.startup.VersionLoggerListener.log Server ë¹Œë“œ ì‹œê°:  Sep 1 2025 12:15:33 UTC
+24-Sep-2025 10:50:58.798 ì •ë³´ [main] org.apache.catalina.startup.VersionLoggerListener.log Server ë²„ì „ ë²ˆí˜¸:  9.0.109.0
+24-Sep-2025 10:50:58.798 ì •ë³´ [main] org.apache.catalina.startup.VersionLoggerListener.log ìš´ì˜ì²´ì œ ì´ë¦„:     Windows 10
+24-Sep-2025 10:50:58.798 ì •ë³´ [main] org.apache.catalina.startup.VersionLoggerListener.log ìš´ì˜ì²´ì œ ë²„ì „:     10.0
+24-Sep-2025 10:50:58.798 ì •ë³´ [main] org.apache.catalina.startup.VersionLoggerListener.log ì•„í‚¤í…ì²˜:          amd64
+24-Sep-2025 10:50:58.799 ì •ë³´ [main] org.apache.catalina.startup.VersionLoggerListener.log ìë°” í™ˆ:           C:\Program Files\Eclipse Adoptium\jdk-17.0.16.8-hotspot
+24-Sep-2025 10:50:58.799 ì •ë³´ [main] org.apache.catalina.startup.VersionLoggerListener.log JVM ë²„ì „:          17.0.16+8
+24-Sep-2025 10:50:58.799 ì •ë³´ [main] org.apache.catalina.startup.VersionLoggerListener.log JVM ë²¤ë”:          Eclipse Adoptium
+24-Sep-2025 10:50:58.800 ì •ë³´ [main] org.apache.catalina.startup.VersionLoggerListener.log CATALINA_BASE:     C:\dev\workspace\jsp_webapp\src\main\webapp
+24-Sep-2025 10:50:58.800 ì •ë³´ [main] org.apache.catalina.startup.VersionLoggerListener.log CATALINA_HOME:     C:\dev\apache-tomcat-9.0.109
+24-Sep-2025 10:50:58.811 ì •ë³´ [main] org.apache.catalina.startup.VersionLoggerListener.log ëª…ë ¹ í–‰ ì•„ê·œë¨¼íŠ¸:  --add-opens=java.base/java.lang=ALL-UNNAMED
+24-Sep-2025 10:50:58.811 ì •ë³´ [main] org.apache.catalina.startup.VersionLoggerListener.log ëª…ë ¹ í–‰ ì•„ê·œë¨¼íŠ¸:  --add-opens=java.base/java.io=ALL-UNNAMED
+24-Sep-2025 10:50:58.811 ì •ë³´ [main] org.apache.catalina.startup.VersionLoggerListener.log ëª…ë ¹ í–‰ ì•„ê·œë¨¼íŠ¸:  --add-opens=java.base/java.util=ALL-UNNAMED
+24-Sep-2025 10:50:58.811 ì •ë³´ [main] org.apache.catalina.startup.VersionLoggerListener.log ëª…ë ¹ í–‰ ì•„ê·œë¨¼íŠ¸:  --add-opens=java.base/java.util.concurrent=ALL-UNNAMED
+24-Sep-2025 10:50:58.812 ì •ë³´ [main] org.apache.catalina.startup.VersionLoggerListener.log ëª…ë ¹ í–‰ ì•„ê·œë¨¼íŠ¸:  --add-opens=java.rmi/sun.rmi.transport=ALL-UNNAMED
+24-Sep-2025 10:50:58.812 ì •ë³´ [main] org.apache.catalina.startup.VersionLoggerListener.log ëª…ë ¹ í–‰ ì•„ê·œë¨¼íŠ¸:  -Dconsole.encoding=UTF-8
+24-Sep-2025 10:50:58.812 ì •ë³´ [main] org.apache.catalina.startup.VersionLoggerListener.log ëª…ë ¹ í–‰ ì•„ê·œë¨¼íŠ¸:  -Djava.util.logging.config.file=C:\dev\apache-tomcat-9.0.109\conf\logging.properties
+24-Sep-2025 10:50:58.813 ì •ë³´ [main] org.apache.catalina.startup.VersionLoggerListener.log ëª…ë ¹ í–‰ ì•„ê·œë¨¼íŠ¸:  -Dsun.stdout.encoding=UTF-8
+24-Sep-2025 10:50:58.813 ì •ë³´ [main] org.apache.catalina.startup.VersionLoggerListener.log ëª…ë ¹ í–‰ ì•„ê·œë¨¼íŠ¸:  -Dsun.stderr.encoding=UTF-8
+24-Sep-2025 10:50:58.813 ì •ë³´ [main] org.apache.catalina.startup.VersionLoggerListener.log ëª…ë ¹ í–‰ ì•„ê·œë¨¼íŠ¸:  -Dcatalina.home=C:\dev\apache-tomcat-9.0.109
+24-Sep-2025 10:50:58.813 ì •ë³´ [main] org.apache.catalina.startup.VersionLoggerListener.log ëª…ë ¹ í–‰ ì•„ê·œë¨¼íŠ¸:  -Dcatalina.base=C:\dev\workspace\jsp_webapp\src\main\webapp
+24-Sep-2025 10:50:58.813 ì •ë³´ [main] org.apache.catalina.startup.VersionLoggerListener.log ëª…ë ¹ í–‰ ì•„ê·œë¨¼íŠ¸:  -Djava.io.tmpdir=C:\dev\workspace\jsp_webapp\src\main\webapp\temp
+24-Sep-2025 10:50:58.813 ì •ë³´ [main] org.apache.catalina.startup.VersionLoggerListener.log ëª…ë ¹ í–‰ ì•„ê·œë¨¼íŠ¸:  -Djava.util.logging.manager=org.apache.juli.ClassLoaderLogManager
+24-Sep-2025 10:50:58.813 ì •ë³´ [main] org.apache.catalina.startup.VersionLoggerListener.log ëª…ë ¹ í–‰ ì•„ê·œë¨¼íŠ¸:  -javaagent:C:\Program Files\JetBrains\IntelliJ IDEA Community Edition 2025.2.2\lib\idea_rt.jar=56677
+24-Sep-2025 10:50:58.814 ì •ë³´ [main] org.apache.catalina.startup.VersionLoggerListener.log ëª…ë ¹ í–‰ ì•„ê·œë¨¼íŠ¸:  -Dfile.encoding=UTF-8
+24-Sep-2025 10:50:58.827 ì •ë³´ [main] org.apache.catalina.core.AprLifecycleListener.lifecycleEvent APR ë²„ì „ [1.7.4]ì„(ë¥¼) ì‚¬ìš©í•œ, APR ê¸°ë°˜ Apache Tomcat Native ë¼ì´ë¸ŒëŸ¬ë¦¬ [1.3.1]ì„(ë¥¼) ë¡œë“œí–ˆìŠµë‹ˆë‹¤.
+24-Sep-2025 10:50:58.827 ì •ë³´ [main] org.apache.catalina.core.AprLifecycleListener.lifecycleEvent APR ìš©ëŸ‰ì •ë³´ë“¤: IPv6 [true], sendfile [true], accept filters [false], random [true], UDS [true].
+24-Sep-2025 10:50:58.827 ì •ë³´ [main] org.apache.catalina.core.AprLifecycleListener.lifecycleEvent APR/OpenSSL ì„¤ì •: useAprConnector [false], useOpenSSL [true]
+24-Sep-2025 10:50:58.844 ì •ë³´ [main] org.apache.catalina.core.AprLifecycleListener.initializeSSL OpenSSLì´ ì„±ê³µì ìœ¼ë¡œ ì´ˆê¸°í™”ë˜ì—ˆìŠµë‹ˆë‹¤: [OpenSSL 3.0.14 4 Jun 2024]
+24-Sep-2025 10:50:59.220 ì •ë³´ [main] org.apache.coyote.AbstractProtocol.init í”„ë¡œí† ì½œ í•¸ë“¤ëŸ¬ ["http-nio-8080"]ì„(ë¥¼) ì´ˆê¸°í™”í•©ë‹ˆë‹¤.
+24-Sep-2025 10:50:59.239 ì •ë³´ [main] org.apache.catalina.startup.Catalina.load [819] ë°€ë¦¬ì´ˆ ë‚´ì— ì„œë²„ê°€ ì´ˆê¸°í™”ë˜ì—ˆìŠµë‹ˆë‹¤.
+24-Sep-2025 10:50:59.298 ì •ë³´ [main] org.apache.catalina.core.StandardService.startInternal ì„œë¹„ìŠ¤ [Catalina]ì„(ë¥¼) ì‹œì‘í•©ë‹ˆë‹¤.
+24-Sep-2025 10:50:59.298 ì •ë³´ [main] org.apache.catalina.core.StandardEngine.startInternal ì„œë²„ ì—”ì§„ì„ ì‹œì‘í•©ë‹ˆë‹¤: [Apache Tomcat/9.0.109]
+24-Sep-2025 10:50:59.312 ì •ë³´ [main] org.apache.catalina.startup.HostConfig.deployDescriptor ë°°ì¹˜ descriptor [C:\dev\workspace\jsp_webapp\src\main\webapp\conf\Catalina\localhost\ROOT.xml]ì„(ë¥¼) ë°°ì¹˜í•©ë‹ˆë‹¤.
+24-Sep-2025 10:50:59.842 ê²½ê³  [main] org.apache.catalina.util.SessionIdGeneratorBase.createSecureRandom [SHA1PRNG] ì•Œê³ ë¦¬ì¦˜ì„ ì‚¬ìš©í•˜ì—¬, ì„¸ì…˜ IDë¥¼ ìƒì„±í•˜ê¸° ìœ„í•œ SecureRandom ê°ì²´ë¥¼ ìƒì„±í•˜ëŠ”ë°, [106] ë°€ë¦¬ì´ˆê°€ ì†Œìš”ëìŠµë‹ˆë‹¤.
+24-Sep-2025 10:50:59.877 ì •ë³´ [main] org.apache.catalina.startup.HostConfig.deployDescriptor ë°°ì¹˜ descriptor [C:\dev\workspace\jsp_webapp\src\main\webapp\conf\Catalina\localhost\ROOT.xml]ì˜ ë°°ì¹˜ê°€ [566] ë°€ë¦¬ì´ˆ ë‚´ì— ì™„ë£Œë˜ì—ˆìŠµë‹ˆë‹¤.
+24-Sep-2025 10:50:59.882 ì •ë³´ [main] org.apache.coyote.AbstractProtocol.start í”„ë¡œí† ì½œ í•¸ë“¤ëŸ¬ ["http-nio-8080"]ì„(ë¥¼) ì‹œì‘í•©ë‹ˆë‹¤.
+24-Sep-2025 10:51:00.007 ì •ë³´ [main] org.apache.catalina.startup.Catalina.start ì„œë²„ê°€ [767] ë°€ë¦¬ì´ˆ ë‚´ì— ì‹œì‘ë˜ì—ˆìŠµë‹ˆë‹¤.
+24-Sep-2025 10:54:28.965 ì •ë³´ [Thread-1] org.apache.coyote.AbstractProtocol.pause í”„ë¡œí† ì½œ í•¸ë“¤ëŸ¬ ["http-nio-8080"]ì„(ë¥¼) ì¼ì‹œ ì •ì§€ ì¤‘
+24-Sep-2025 10:54:29.239 ì •ë³´ [Thread-1] org.apache.catalina.core.StandardService.stopInternal ì„œë¹„ìŠ¤ [Catalina]ì„(ë¥¼) ì¤‘ì§€ì‹œí‚µë‹ˆë‹¤.
+24-Sep-2025 10:54:29.252 ì •ë³´ [Thread-1] org.apache.coyote.AbstractProtocol.stop í”„ë¡œí† ì½œ í•¸ë“¤ëŸ¬ ["http-nio-8080"]ì„(ë¥¼) ì¤‘ì§€ì‹œí‚µë‹ˆë‹¤.
+24-Sep-2025 10:54:29.268 ì •ë³´ [Thread-1] org.apache.coyote.AbstractProtocol.destroy í”„ë¡œí† ì½œ í•¸ë“¤ëŸ¬ ["http-nio-8080"]ì„(ë¥¼) ì†Œë©¸ì‹œí‚µë‹ˆë‹¤.
+24-Sep-2025 10:54:31.493 ì •ë³´ [main] org.apache.catalina.startup.VersionLoggerListener.log ì„œë²„ ë²„ì „ ì´ë¦„:    Apache Tomcat/9.0.109
+24-Sep-2025 10:54:31.500 ì •ë³´ [main] org.apache.catalina.startup.VersionLoggerListener.log Server ë¹Œë“œ ì‹œê°:  Sep 1 2025 12:15:33 UTC
+24-Sep-2025 10:54:31.500 ì •ë³´ [main] org.apache.catalina.startup.VersionLoggerListener.log Server ë²„ì „ ë²ˆí˜¸:  9.0.109.0
+24-Sep-2025 10:54:31.501 ì •ë³´ [main] org.apache.catalina.startup.VersionLoggerListener.log ìš´ì˜ì²´ì œ ì´ë¦„:     Windows 10
+24-Sep-2025 10:54:31.501 ì •ë³´ [main] org.apache.catalina.startup.VersionLoggerListener.log ìš´ì˜ì²´ì œ ë²„ì „:     10.0
+24-Sep-2025 10:54:31.501 ì •ë³´ [main] org.apache.catalina.startup.VersionLoggerListener.log ì•„í‚¤í…ì²˜:          amd64
+24-Sep-2025 10:54:31.501 ì •ë³´ [main] org.apache.catalina.startup.VersionLoggerListener.log ìë°” í™ˆ:           C:\Program Files\Eclipse Adoptium\jdk-17.0.16.8-hotspot
+24-Sep-2025 10:54:31.501 ì •ë³´ [main] org.apache.catalina.startup.VersionLoggerListener.log JVM ë²„ì „:          17.0.16+8
+24-Sep-2025 10:54:31.502 ì •ë³´ [main] org.apache.catalina.startup.VersionLoggerListener.log JVM ë²¤ë”:          Eclipse Adoptium
+24-Sep-2025 10:54:31.502 ì •ë³´ [main] org.apache.catalina.startup.VersionLoggerListener.log CATALINA_BASE:     C:\dev\workspace\jsp_webapp\src\main\webapp
+24-Sep-2025 10:54:31.502 ì •ë³´ [main] org.apache.catalina.startup.VersionLoggerListener.log CATALINA_HOME:     C:\dev\apache-tomcat-9.0.109
+24-Sep-2025 10:54:31.514 ì •ë³´ [main] org.apache.catalina.startup.VersionLoggerListener.log ëª…ë ¹ í–‰ ì•„ê·œë¨¼íŠ¸:  --add-opens=java.base/java.lang=ALL-UNNAMED
+24-Sep-2025 10:54:31.514 ì •ë³´ [main] org.apache.catalina.startup.VersionLoggerListener.log ëª…ë ¹ í–‰ ì•„ê·œë¨¼íŠ¸:  --add-opens=java.base/java.io=ALL-UNNAMED
+24-Sep-2025 10:54:31.514 ì •ë³´ [main] org.apache.catalina.startup.VersionLoggerListener.log ëª…ë ¹ í–‰ ì•„ê·œë¨¼íŠ¸:  --add-opens=java.base/java.util=ALL-UNNAMED
+24-Sep-2025 10:54:31.515 ì •ë³´ [main] org.apache.catalina.startup.VersionLoggerListener.log ëª…ë ¹ í–‰ ì•„ê·œë¨¼íŠ¸:  --add-opens=java.base/java.util.concurrent=ALL-UNNAMED
+24-Sep-2025 10:54:31.515 ì •ë³´ [main] org.apache.catalina.startup.VersionLoggerListener.log ëª…ë ¹ í–‰ ì•„ê·œë¨¼íŠ¸:  --add-opens=java.rmi/sun.rmi.transport=ALL-UNNAMED
+24-Sep-2025 10:54:31.515 ì •ë³´ [main] org.apache.catalina.startup.VersionLoggerListener.log ëª…ë ¹ í–‰ ì•„ê·œë¨¼íŠ¸:  -Dconsole.encoding=UTF-8
+24-Sep-2025 10:54:31.515 ì •ë³´ [main] org.apache.catalina.startup.VersionLoggerListener.log ëª…ë ¹ í–‰ ì•„ê·œë¨¼íŠ¸:  -Djava.util.logging.config.file=C:\dev\apache-tomcat-9.0.109\conf\logging.properties
+24-Sep-2025 10:54:31.515 ì •ë³´ [main] org.apache.catalina.startup.VersionLoggerListener.log ëª…ë ¹ í–‰ ì•„ê·œë¨¼íŠ¸:  -Dsun.stdout.encoding=UTF-8
+24-Sep-2025 10:54:31.515 ì •ë³´ [main] org.apache.catalina.startup.VersionLoggerListener.log ëª…ë ¹ í–‰ ì•„ê·œë¨¼íŠ¸:  -Dsun.stderr.encoding=UTF-8
+24-Sep-2025 10:54:31.516 ì •ë³´ [main] org.apache.catalina.startup.VersionLoggerListener.log ëª…ë ¹ í–‰ ì•„ê·œë¨¼íŠ¸:  -Dcatalina.home=C:\dev\apache-tomcat-9.0.109
+24-Sep-2025 10:54:31.516 ì •ë³´ [main] org.apache.catalina.startup.VersionLoggerListener.log ëª…ë ¹ í–‰ ì•„ê·œë¨¼íŠ¸:  -Dcatalina.base=C:\dev\workspace\jsp_webapp\src\main\webapp
+24-Sep-2025 10:54:31.516 ì •ë³´ [main] org.apache.catalina.startup.VersionLoggerListener.log ëª…ë ¹ í–‰ ì•„ê·œë¨¼íŠ¸:  -Djava.io.tmpdir=C:\dev\workspace\jsp_webapp\src\main\webapp\temp
+24-Sep-2025 10:54:31.516 ì •ë³´ [main] org.apache.catalina.startup.VersionLoggerListener.log ëª…ë ¹ í–‰ ì•„ê·œë¨¼íŠ¸:  -Djava.util.logging.manager=org.apache.juli.ClassLoaderLogManager
+24-Sep-2025 10:54:31.516 ì •ë³´ [main] org.apache.catalina.startup.VersionLoggerListener.log ëª…ë ¹ í–‰ ì•„ê·œë¨¼íŠ¸:  -javaagent:C:\Program Files\JetBrains\IntelliJ IDEA Community Edition 2025.2.2\lib\idea_rt.jar=56701
+24-Sep-2025 10:54:31.516 ì •ë³´ [main] org.apache.catalina.startup.VersionLoggerListener.log ëª…ë ¹ í–‰ ì•„ê·œë¨¼íŠ¸:  -Dfile.encoding=UTF-8
+24-Sep-2025 10:54:31.521 ì •ë³´ [main] org.apache.catalina.core.AprLifecycleListener.lifecycleEvent APR ë²„ì „ [1.7.4]ì„(ë¥¼) ì‚¬ìš©í•œ, APR ê¸°ë°˜ Apache Tomcat Native ë¼ì´ë¸ŒëŸ¬ë¦¬ [1.3.1]ì„(ë¥¼) ë¡œë“œí–ˆìŠµë‹ˆë‹¤.
+24-Sep-2025 10:54:31.521 ì •ë³´ [main] org.apache.catalina.core.AprLifecycleListener.lifecycleEvent APR ìš©ëŸ‰ì •ë³´ë“¤: IPv6 [true], sendfile [true], accept filters [false], random [true], UDS [true].
+24-Sep-2025 10:54:31.521 ì •ë³´ [main] org.apache.catalina.core.AprLifecycleListener.lifecycleEvent APR/OpenSSL ì„¤ì •: useAprConnector [false], useOpenSSL [true]
+24-Sep-2025 10:54:31.532 ì •ë³´ [main] org.apache.catalina.core.AprLifecycleListener.initializeSSL OpenSSLì´ ì„±ê³µì ìœ¼ë¡œ ì´ˆê¸°í™”ë˜ì—ˆìŠµë‹ˆë‹¤: [OpenSSL 3.0.14 4 Jun 2024]
+24-Sep-2025 10:54:31.885 ì •ë³´ [main] org.apache.coyote.AbstractProtocol.init í”„ë¡œí† ì½œ í•¸ë“¤ëŸ¬ ["http-nio-8080"]ì„(ë¥¼) ì´ˆê¸°í™”í•©ë‹ˆë‹¤.
+24-Sep-2025 10:54:31.905 ì •ë³´ [main] org.apache.catalina.startup.Catalina.load [815] ë°€ë¦¬ì´ˆ ë‚´ì— ì„œë²„ê°€ ì´ˆê¸°í™”ë˜ì—ˆìŠµë‹ˆë‹¤.
+24-Sep-2025 10:54:31.968 ì •ë³´ [main] org.apache.catalina.core.StandardService.startInternal ì„œë¹„ìŠ¤ [Catalina]ì„(ë¥¼) ì‹œì‘í•©ë‹ˆë‹¤.
+24-Sep-2025 10:54:31.968 ì •ë³´ [main] org.apache.catalina.core.StandardEngine.startInternal ì„œë²„ ì—”ì§„ì„ ì‹œì‘í•©ë‹ˆë‹¤: [Apache Tomcat/9.0.109]
+24-Sep-2025 10:54:31.984 ì •ë³´ [main] org.apache.catalina.startup.HostConfig.deployDescriptor ë°°ì¹˜ descriptor [C:\dev\workspace\jsp_webapp\src\main\webapp\conf\Catalina\localhost\ROOT.xml]ì„(ë¥¼) ë°°ì¹˜í•©ë‹ˆë‹¤.
+24-Sep-2025 10:54:32.634 ê²½ê³  [main] org.apache.catalina.util.SessionIdGeneratorBase.createSecureRandom [SHA1PRNG] ì•Œê³ ë¦¬ì¦˜ì„ ì‚¬ìš©í•˜ì—¬, ì„¸ì…˜ IDë¥¼ ìƒì„±í•˜ê¸° ìœ„í•œ SecureRandom ê°ì²´ë¥¼ ìƒì„±í•˜ëŠ”ë°, [121] ë°€ë¦¬ì´ˆê°€ ì†Œìš”ëìŠµë‹ˆë‹¤.
+24-Sep-2025 10:54:32.674 ì •ë³´ [main] org.apache.catalina.startup.HostConfig.deployDescriptor ë°°ì¹˜ descriptor [C:\dev\workspace\jsp_webapp\src\main\webapp\conf\Catalina\localhost\ROOT.xml]ì˜ ë°°ì¹˜ê°€ [690] ë°€ë¦¬ì´ˆ ë‚´ì— ì™„ë£Œë˜ì—ˆìŠµë‹ˆë‹¤.
+24-Sep-2025 10:54:32.684 ì •ë³´ [main] org.apache.coyote.AbstractProtocol.start í”„ë¡œí† ì½œ í•¸ë“¤ëŸ¬ ["http-nio-8080"]ì„(ë¥¼) ì‹œì‘í•©ë‹ˆë‹¤.
+24-Sep-2025 10:54:32.815 ì •ë³´ [main] org.apache.catalina.startup.Catalina.start ì„œë²„ê°€ [909] ë°€ë¦¬ì´ˆ ë‚´ì— ì‹œì‘ë˜ì—ˆìŠµë‹ˆë‹¤.
+24-Sep-2025 10:55:45.579 ì •ë³´ [Thread-1] org.apache.coyote.AbstractProtocol.pause í”„ë¡œí† ì½œ í•¸ë“¤ëŸ¬ ["http-nio-8080"]ì„(ë¥¼) ì¼ì‹œ ì •ì§€ ì¤‘
+24-Sep-2025 10:55:45.829 ì •ë³´ [Thread-1] org.apache.catalina.core.StandardService.stopInternal ì„œë¹„ìŠ¤ [Catalina]ì„(ë¥¼) ì¤‘ì§€ì‹œí‚µë‹ˆë‹¤.
+24-Sep-2025 10:55:45.843 ì •ë³´ [Thread-1] org.apache.coyote.AbstractProtocol.stop í”„ë¡œí† ì½œ í•¸ë“¤ëŸ¬ ["http-nio-8080"]ì„(ë¥¼) ì¤‘ì§€ì‹œí‚µë‹ˆë‹¤.
+24-Sep-2025 10:55:45.852 ì •ë³´ [Thread-1] org.apache.coyote.AbstractProtocol.destroy í”„ë¡œí† ì½œ í•¸ë“¤ëŸ¬ ["http-nio-8080"]ì„(ë¥¼) ì†Œë©¸ì‹œí‚µë‹ˆë‹¤.
+24-Sep-2025 10:55:48.503 ì •ë³´ [main] org.apache.catalina.startup.VersionLoggerListener.log ì„œë²„ ë²„ì „ ì´ë¦„:    Apache Tomcat/9.0.109
+24-Sep-2025 10:55:48.515 ì •ë³´ [main] org.apache.catalina.startup.VersionLoggerListener.log Server ë¹Œë“œ ì‹œê°:  Sep 1 2025 12:15:33 UTC
+24-Sep-2025 10:55:48.515 ì •ë³´ [main] org.apache.catalina.startup.VersionLoggerListener.log Server ë²„ì „ ë²ˆí˜¸:  9.0.109.0
+24-Sep-2025 10:55:48.517 ì •ë³´ [main] org.apache.catalina.startup.VersionLoggerListener.log ìš´ì˜ì²´ì œ ì´ë¦„:     Windows 10
+24-Sep-2025 10:55:48.518 ì •ë³´ [main] org.apache.catalina.startup.VersionLoggerListener.log ìš´ì˜ì²´ì œ ë²„ì „:     10.0
+24-Sep-2025 10:55:48.518 ì •ë³´ [main] org.apache.catalina.startup.VersionLoggerListener.log ì•„í‚¤í…ì²˜:          amd64
+24-Sep-2025 10:55:48.518 ì •ë³´ [main] org.apache.catalina.startup.VersionLoggerListener.log ìë°” í™ˆ:           C:\Program Files\Eclipse Adoptium\jdk-17.0.16.8-hotspot
+24-Sep-2025 10:55:48.519 ì •ë³´ [main] org.apache.catalina.startup.VersionLoggerListener.log JVM ë²„ì „:          17.0.16+8
+24-Sep-2025 10:55:48.519 ì •ë³´ [main] org.apache.catalina.startup.VersionLoggerListener.log JVM ë²¤ë”:          Eclipse Adoptium
+24-Sep-2025 10:55:48.520 ì •ë³´ [main] org.apache.catalina.startup.VersionLoggerListener.log CATALINA_BASE:     C:\dev\workspace\jsp_webapp\src\main\webapp
+24-Sep-2025 10:55:48.520 ì •ë³´ [main] org.apache.catalina.startup.VersionLoggerListener.log CATALINA_HOME:     C:\dev\apache-tomcat-9.0.109
+24-Sep-2025 10:55:48.535 ì •ë³´ [main] org.apache.catalina.startup.VersionLoggerListener.log ëª…ë ¹ í–‰ ì•„ê·œë¨¼íŠ¸:  --add-opens=java.base/java.lang=ALL-UNNAMED
+24-Sep-2025 10:55:48.535 ì •ë³´ [main] org.apache.catalina.startup.VersionLoggerListener.log ëª…ë ¹ í–‰ ì•„ê·œë¨¼íŠ¸:  --add-opens=java.base/java.io=ALL-UNNAMED
+24-Sep-2025 10:55:48.535 ì •ë³´ [main] org.apache.catalina.startup.VersionLoggerListener.log ëª…ë ¹ í–‰ ì•„ê·œë¨¼íŠ¸:  --add-opens=java.base/java.util=ALL-UNNAMED
+24-Sep-2025 10:55:48.536 ì •ë³´ [main] org.apache.catalina.startup.VersionLoggerListener.log ëª…ë ¹ í–‰ ì•„ê·œë¨¼íŠ¸:  --add-opens=java.base/java.util.concurrent=ALL-UNNAMED
+24-Sep-2025 10:55:48.536 ì •ë³´ [main] org.apache.catalina.startup.VersionLoggerListener.log ëª…ë ¹ í–‰ ì•„ê·œë¨¼íŠ¸:  --add-opens=java.rmi/sun.rmi.transport=ALL-UNNAMED
+24-Sep-2025 10:55:48.536 ì •ë³´ [main] org.apache.catalina.startup.VersionLoggerListener.log ëª…ë ¹ í–‰ ì•„ê·œë¨¼íŠ¸:  -Dconsole.encoding=UTF-8
+24-Sep-2025 10:55:48.536 ì •ë³´ [main] org.apache.catalina.startup.VersionLoggerListener.log ëª…ë ¹ í–‰ ì•„ê·œë¨¼íŠ¸:  -Djava.util.logging.config.file=C:\dev\apache-tomcat-9.0.109\conf\logging.properties
+24-Sep-2025 10:55:48.537 ì •ë³´ [main] org.apache.catalina.startup.VersionLoggerListener.log ëª…ë ¹ í–‰ ì•„ê·œë¨¼íŠ¸:  -Dsun.stdout.encoding=UTF-8
+24-Sep-2025 10:55:48.537 ì •ë³´ [main] org.apache.catalina.startup.VersionLoggerListener.log ëª…ë ¹ í–‰ ì•„ê·œë¨¼íŠ¸:  -Dsun.stderr.encoding=UTF-8
+24-Sep-2025 10:55:48.537 ì •ë³´ [main] org.apache.catalina.startup.VersionLoggerListener.log ëª…ë ¹ í–‰ ì•„ê·œë¨¼íŠ¸:  -Dcatalina.home=C:\dev\apache-tomcat-9.0.109
+24-Sep-2025 10:55:48.537 ì •ë³´ [main] org.apache.catalina.startup.VersionLoggerListener.log ëª…ë ¹ í–‰ ì•„ê·œë¨¼íŠ¸:  -Dcatalina.base=C:\dev\workspace\jsp_webapp\src\main\webapp
+24-Sep-2025 10:55:48.537 ì •ë³´ [main] org.apache.catalina.startup.VersionLoggerListener.log ëª…ë ¹ í–‰ ì•„ê·œë¨¼íŠ¸:  -Djava.io.tmpdir=C:\dev\workspace\jsp_webapp\src\main\webapp\temp
+24-Sep-2025 10:55:48.538 ì •ë³´ [main] org.apache.catalina.startup.VersionLoggerListener.log ëª…ë ¹ í–‰ ì•„ê·œë¨¼íŠ¸:  -Djava.util.logging.manager=org.apache.juli.ClassLoaderLogManager
+24-Sep-2025 10:55:48.538 ì •ë³´ [main] org.apache.catalina.startup.VersionLoggerListener.log ëª…ë ¹ í–‰ ì•„ê·œë¨¼íŠ¸:  -javaagent:C:\Program Files\JetBrains\IntelliJ IDEA Community Edition 2025.2.2\lib\idea_rt.jar=56710
+24-Sep-2025 10:55:48.538 ì •ë³´ [main] org.apache.catalina.startup.VersionLoggerListener.log ëª…ë ¹ í–‰ ì•„ê·œë¨¼íŠ¸:  -Dfile.encoding=UTF-8
+24-Sep-2025 10:55:48.547 ì •ë³´ [main] org.apache.catalina.core.AprLifecycleListener.lifecycleEvent APR ë²„ì „ [1.7.4]ì„(ë¥¼) ì‚¬ìš©í•œ, APR ê¸°ë°˜ Apache Tomcat Native ë¼ì´ë¸ŒëŸ¬ë¦¬ [1.3.1]ì„(ë¥¼) ë¡œë“œí–ˆìŠµë‹ˆë‹¤.
+24-Sep-2025 10:55:48.547 ì •ë³´ [main] org.apache.catalina.core.AprLifecycleListener.lifecycleEvent APR ìš©ëŸ‰ì •ë³´ë“¤: IPv6 [true], sendfile [true], accept filters [false], random [true], UDS [true].
+24-Sep-2025 10:55:48.547 ì •ë³´ [main] org.apache.catalina.core.AprLifecycleListener.lifecycleEvent APR/OpenSSL ì„¤ì •: useAprConnector [false], useOpenSSL [true]
+24-Sep-2025 10:55:48.562 ì •ë³´ [main] org.apache.catalina.core.AprLifecycleListener.initializeSSL OpenSSLì´ ì„±ê³µì ìœ¼ë¡œ ì´ˆê¸°í™”ë˜ì—ˆìŠµë‹ˆë‹¤: [OpenSSL 3.0.14 4 Jun 2024]
+24-Sep-2025 10:55:49.019 ì •ë³´ [main] org.apache.coyote.AbstractProtocol.init í”„ë¡œí† ì½œ í•¸ë“¤ëŸ¬ ["http-nio-8080"]ì„(ë¥¼) ì´ˆê¸°í™”í•©ë‹ˆë‹¤.
+24-Sep-2025 10:55:49.062 ì •ë³´ [main] org.apache.catalina.startup.Catalina.load [1035] ë°€ë¦¬ì´ˆ ë‚´ì— ì„œë²„ê°€ ì´ˆê¸°í™”ë˜ì—ˆìŠµë‹ˆë‹¤.
+24-Sep-2025 10:55:49.128 ì •ë³´ [main] org.apache.catalina.core.StandardService.startInternal ì„œë¹„ìŠ¤ [Catalina]ì„(ë¥¼) ì‹œì‘í•©ë‹ˆë‹¤.
+24-Sep-2025 10:55:49.128 ì •ë³´ [main] org.apache.catalina.core.StandardEngine.startInternal ì„œë²„ ì—”ì§„ì„ ì‹œì‘í•©ë‹ˆë‹¤: [Apache Tomcat/9.0.109]
+24-Sep-2025 10:55:49.142 ì •ë³´ [main] org.apache.catalina.startup.HostConfig.deployDescriptor ë°°ì¹˜ descriptor [C:\dev\workspace\jsp_webapp\src\main\webapp\conf\Catalina\localhost\ROOT.xml]ì„(ë¥¼) ë°°ì¹˜í•©ë‹ˆë‹¤.
+24-Sep-2025 10:55:49.780 ê²½ê³  [main] org.apache.catalina.util.SessionIdGeneratorBase.createSecureRandom [SHA1PRNG] ì•Œê³ ë¦¬ì¦˜ì„ ì‚¬ìš©í•˜ì—¬, ì„¸ì…˜ IDë¥¼ ìƒì„±í•˜ê¸° ìœ„í•œ SecureRandom ê°ì²´ë¥¼ ìƒì„±í•˜ëŠ”ë°, [123] ë°€ë¦¬ì´ˆê°€ ì†Œìš”ëìŠµë‹ˆë‹¤.
+24-Sep-2025 10:55:49.832 ì •ë³´ [main] org.apache.catalina.startup.HostConfig.deployDescriptor ë°°ì¹˜ descriptor [C:\dev\workspace\jsp_webapp\src\main\webapp\conf\Catalina\localhost\ROOT.xml]ì˜ ë°°ì¹˜ê°€ [690] ë°€ë¦¬ì´ˆ ë‚´ì— ì™„ë£Œë˜ì—ˆìŠµë‹ˆë‹¤.
+24-Sep-2025 10:55:49.840 ì •ë³´ [main] org.apache.coyote.AbstractProtocol.start í”„ë¡œí† ì½œ í•¸ë“¤ëŸ¬ ["http-nio-8080"]ì„(ë¥¼) ì‹œì‘í•©ë‹ˆë‹¤.
+24-Sep-2025 10:55:49.970 ì •ë³´ [main] org.apache.catalina.startup.Catalina.start ì„œë²„ê°€ [907] ë°€ë¦¬ì´ˆ ë‚´ì— ì‹œì‘ë˜ì—ˆìŠµë‹ˆë‹¤.
+24-Sep-2025 10:56:11.583 ì •ë³´ [Thread-1] org.apache.coyote.AbstractProtocol.pause í”„ë¡œí† ì½œ í•¸ë“¤ëŸ¬ ["http-nio-8080"]ì„(ë¥¼) ì¼ì‹œ ì •ì§€ ì¤‘
+24-Sep-2025 10:56:11.857 ì •ë³´ [Thread-1] org.apache.catalina.core.StandardService.stopInternal ì„œë¹„ìŠ¤ [Catalina]ì„(ë¥¼) ì¤‘ì§€ì‹œí‚µë‹ˆë‹¤.
+24-Sep-2025 10:56:11.876 ì •ë³´ [Thread-1] org.apache.coyote.AbstractProtocol.stop í”„ë¡œí† ì½œ í•¸ë“¤ëŸ¬ ["http-nio-8080"]ì„(ë¥¼) ì¤‘ì§€ì‹œí‚µë‹ˆë‹¤.
+24-Sep-2025 10:56:11.887 ì •ë³´ [Thread-1] org.apache.coyote.AbstractProtocol.destroy í”„ë¡œí† ì½œ í•¸ë“¤ëŸ¬ ["http-nio-8080"]ì„(ë¥¼) ì†Œë©¸ì‹œí‚µë‹ˆë‹¤.
+24-Sep-2025 10:56:14.668 ì •ë³´ [main] org.apache.catalina.startup.VersionLoggerListener.log ì„œë²„ ë²„ì „ ì´ë¦„:    Apache Tomcat/9.0.109
+24-Sep-2025 10:56:14.673 ì •ë³´ [main] org.apache.catalina.startup.VersionLoggerListener.log Server ë¹Œë“œ ì‹œê°:  Sep 1 2025 12:15:33 UTC
+24-Sep-2025 10:56:14.674 ì •ë³´ [main] org.apache.catalina.startup.VersionLoggerListener.log Server ë²„ì „ ë²ˆí˜¸:  9.0.109.0
+24-Sep-2025 10:56:14.674 ì •ë³´ [main] org.apache.catalina.startup.VersionLoggerListener.log ìš´ì˜ì²´ì œ ì´ë¦„:     Windows 10
+24-Sep-2025 10:56:14.674 ì •ë³´ [main] org.apache.catalina.startup.VersionLoggerListener.log ìš´ì˜ì²´ì œ ë²„ì „:     10.0
+24-Sep-2025 10:56:14.674 ì •ë³´ [main] org.apache.catalina.startup.VersionLoggerListener.log ì•„í‚¤í…ì²˜:          amd64
+24-Sep-2025 10:56:14.674 ì •ë³´ [main] org.apache.catalina.startup.VersionLoggerListener.log ìë°” í™ˆ:           C:\Program Files\Eclipse Adoptium\jdk-17.0.16.8-hotspot
+24-Sep-2025 10:56:14.674 ì •ë³´ [main] org.apache.catalina.startup.VersionLoggerListener.log JVM ë²„ì „:          17.0.16+8
+24-Sep-2025 10:56:14.675 ì •ë³´ [main] org.apache.catalina.startup.VersionLoggerListener.log JVM ë²¤ë”:          Eclipse Adoptium
+24-Sep-2025 10:56:14.675 ì •ë³´ [main] org.apache.catalina.startup.VersionLoggerListener.log CATALINA_BASE:     C:\dev\workspace\jsp_webapp\src\main\webapp
+24-Sep-2025 10:56:14.675 ì •ë³´ [main] org.apache.catalina.startup.VersionLoggerListener.log CATALINA_HOME:     C:\dev\apache-tomcat-9.0.109
+24-Sep-2025 10:56:14.687 ì •ë³´ [main] org.apache.catalina.startup.VersionLoggerListener.log ëª…ë ¹ í–‰ ì•„ê·œë¨¼íŠ¸:  --add-opens=java.base/java.lang=ALL-UNNAMED
+24-Sep-2025 10:56:14.688 ì •ë³´ [main] org.apache.catalina.startup.VersionLoggerListener.log ëª…ë ¹ í–‰ ì•„ê·œë¨¼íŠ¸:  --add-opens=java.base/java.io=ALL-UNNAMED
+24-Sep-2025 10:56:14.688 ì •ë³´ [main] org.apache.catalina.startup.VersionLoggerListener.log ëª…ë ¹ í–‰ ì•„ê·œë¨¼íŠ¸:  --add-opens=java.base/java.util=ALL-UNNAMED
+24-Sep-2025 10:56:14.688 ì •ë³´ [main] org.apache.catalina.startup.VersionLoggerListener.log ëª…ë ¹ í–‰ ì•„ê·œë¨¼íŠ¸:  --add-opens=java.base/java.util.concurrent=ALL-UNNAMED
+24-Sep-2025 10:56:14.688 ì •ë³´ [main] org.apache.catalina.startup.VersionLoggerListener.log ëª…ë ¹ í–‰ ì•„ê·œë¨¼íŠ¸:  --add-opens=java.rmi/sun.rmi.transport=ALL-UNNAMED
+24-Sep-2025 10:56:14.688 ì •ë³´ [main] org.apache.catalina.startup.VersionLoggerListener.log ëª…ë ¹ í–‰ ì•„ê·œë¨¼íŠ¸:  -Dconsole.encoding=UTF-8
+24-Sep-2025 10:56:14.689 ì •ë³´ [main] org.apache.catalina.startup.VersionLoggerListener.log ëª…ë ¹ í–‰ ì•„ê·œë¨¼íŠ¸:  -Djava.util.logging.config.file=C:\dev\apache-tomcat-9.0.109\conf\logging.properties
+24-Sep-2025 10:56:14.689 ì •ë³´ [main] org.apache.catalina.startup.VersionLoggerListener.log ëª…ë ¹ í–‰ ì•„ê·œë¨¼íŠ¸:  -Dsun.stdout.encoding=UTF-8
+24-Sep-2025 10:56:14.689 ì •ë³´ [main] org.apache.catalina.startup.VersionLoggerListener.log ëª…ë ¹ í–‰ ì•„ê·œë¨¼íŠ¸:  -Dsun.stderr.encoding=UTF-8
+24-Sep-2025 10:56:14.689 ì •ë³´ [main] org.apache.catalina.startup.VersionLoggerListener.log ëª…ë ¹ í–‰ ì•„ê·œë¨¼íŠ¸:  -Dcatalina.home=C:\dev\apache-tomcat-9.0.109
+24-Sep-2025 10:56:14.689 ì •ë³´ [main] org.apache.catalina.startup.VersionLoggerListener.log ëª…ë ¹ í–‰ ì•„ê·œë¨¼íŠ¸:  -Dcatalina.base=C:\dev\workspace\jsp_webapp\src\main\webapp
+24-Sep-2025 10:56:14.689 ì •ë³´ [main] org.apache.catalina.startup.VersionLoggerListener.log ëª…ë ¹ í–‰ ì•„ê·œë¨¼íŠ¸:  -Djava.io.tmpdir=C:\dev\workspace\jsp_webapp\src\main\webapp\temp
+24-Sep-2025 10:56:14.690 ì •ë³´ [main] org.apache.catalina.startup.VersionLoggerListener.log ëª…ë ¹ í–‰ ì•„ê·œë¨¼íŠ¸:  -Djava.util.logging.manager=org.apache.juli.ClassLoaderLogManager
+24-Sep-2025 10:56:14.690 ì •ë³´ [main] org.apache.catalina.startup.VersionLoggerListener.log ëª…ë ¹ í–‰ ì•„ê·œë¨¼íŠ¸:  -javaagent:C:\Program Files\JetBrains\IntelliJ IDEA Community Edition 2025.2.2\lib\idea_rt.jar=56717
+24-Sep-2025 10:56:14.690 ì •ë³´ [main] org.apache.catalina.startup.VersionLoggerListener.log ëª…ë ¹ í–‰ ì•„ê·œë¨¼íŠ¸:  -Dfile.encoding=UTF-8
+24-Sep-2025 10:56:14.695 ì •ë³´ [main] org.apache.catalina.core.AprLifecycleListener.lifecycleEvent APR ë²„ì „ [1.7.4]ì„(ë¥¼) ì‚¬ìš©í•œ, APR ê¸°ë°˜ Apache Tomcat Native ë¼ì´ë¸ŒëŸ¬ë¦¬ [1.3.1]ì„(ë¥¼) ë¡œë“œí–ˆìŠµë‹ˆë‹¤.
+24-Sep-2025 10:56:14.695 ì •ë³´ [main] org.apache.catalina.core.AprLifecycleListener.lifecycleEvent APR ìš©ëŸ‰ì •ë³´ë“¤: IPv6 [true], sendfile [true], accept filters [false], random [true], UDS [true].
+24-Sep-2025 10:56:14.696 ì •ë³´ [main] org.apache.catalina.core.AprLifecycleListener.lifecycleEvent APR/OpenSSL ì„¤ì •: useAprConnector [false], useOpenSSL [true]
+24-Sep-2025 10:56:14.708 ì •ë³´ [main] org.apache.catalina.core.AprLifecycleListener.initializeSSL OpenSSLì´ ì„±ê³µì ìœ¼ë¡œ ì´ˆê¸°í™”ë˜ì—ˆìŠµë‹ˆë‹¤: [OpenSSL 3.0.14 4 Jun 2024]
+24-Sep-2025 10:56:15.061 ì •ë³´ [main] org.apache.coyote.AbstractProtocol.init í”„ë¡œí† ì½œ í•¸ë“¤ëŸ¬ ["http-nio-8080"]ì„(ë¥¼) ì´ˆê¸°í™”í•©ë‹ˆë‹¤.
+24-Sep-2025 10:56:15.080 ì •ë³´ [main] org.apache.catalina.startup.Catalina.load [817] ë°€ë¦¬ì´ˆ ë‚´ì— ì„œë²„ê°€ ì´ˆê¸°í™”ë˜ì—ˆìŠµë‹ˆë‹¤.
+24-Sep-2025 10:56:15.147 ì •ë³´ [main] org.apache.catalina.core.StandardService.startInternal ì„œë¹„ìŠ¤ [Catalina]ì„(ë¥¼) ì‹œì‘í•©ë‹ˆë‹¤.
+24-Sep-2025 10:56:15.147 ì •ë³´ [main] org.apache.catalina.core.StandardEngine.startInternal ì„œë²„ ì—”ì§„ì„ ì‹œì‘í•©ë‹ˆë‹¤: [Apache Tomcat/9.0.109]
+24-Sep-2025 10:56:15.160 ì •ë³´ [main] org.apache.catalina.startup.HostConfig.deployDescriptor ë°°ì¹˜ descriptor [C:\dev\workspace\jsp_webapp\src\main\webapp\conf\Catalina\localhost\ROOT.xml]ì„(ë¥¼) ë°°ì¹˜í•©ë‹ˆë‹¤.
+24-Sep-2025 10:56:15.706 ê²½ê³  [main] org.apache.catalina.util.SessionIdGeneratorBase.createSecureRandom [SHA1PRNG] ì•Œê³ ë¦¬ì¦˜ì„ ì‚¬ìš©í•˜ì—¬, ì„¸ì…˜ IDë¥¼ ìƒì„±í•˜ê¸° ìœ„í•œ SecureRandom ê°ì²´ë¥¼ ìƒì„±í•˜ëŠ”ë°, [106] ë°€ë¦¬ì´ˆê°€ ì†Œìš”ëìŠµë‹ˆë‹¤.
+24-Sep-2025 10:56:15.739 ì •ë³´ [main] org.apache.catalina.startup.HostConfig.deployDescriptor ë°°ì¹˜ descriptor [C:\dev\workspace\jsp_webapp\src\main\webapp\conf\Catalina\localhost\ROOT.xml]ì˜ ë°°ì¹˜ê°€ [580] ë°€ë¦¬ì´ˆ ë‚´ì— ì™„ë£Œë˜ì—ˆìŠµë‹ˆë‹¤.
+24-Sep-2025 10:56:15.745 ì •ë³´ [main] org.apache.coyote.AbstractProtocol.start í”„ë¡œí† ì½œ í•¸ë“¤ëŸ¬ ["http-nio-8080"]ì„(ë¥¼) ì‹œì‘í•©ë‹ˆë‹¤.
+24-Sep-2025 10:56:15.862 ì •ë³´ [main] org.apache.catalina.startup.Catalina.start ì„œë²„ê°€ [782] ë°€ë¦¬ì´ˆ ë‚´ì— ì‹œì‘ë˜ì—ˆìŠµë‹ˆë‹¤.
+24-Sep-2025 11:18:34.668 ì •ë³´ [Thread-1] org.apache.coyote.AbstractProtocol.pause í”„ë¡œí† ì½œ í•¸ë“¤ëŸ¬ ["http-nio-8080"]ì„(ë¥¼) ì¼ì‹œ ì •ì§€ ì¤‘
+24-Sep-2025 11:18:34.907 ì •ë³´ [Thread-1] org.apache.catalina.core.StandardService.stopInternal ì„œë¹„ìŠ¤ [Catalina]ì„(ë¥¼) ì¤‘ì§€ì‹œí‚µë‹ˆë‹¤.
+24-Sep-2025 11:18:34.924 ì •ë³´ [Thread-1] org.apache.coyote.AbstractProtocol.stop í”„ë¡œí† ì½œ í•¸ë“¤ëŸ¬ ["http-nio-8080"]ì„(ë¥¼) ì¤‘ì§€ì‹œí‚µë‹ˆë‹¤.
+24-Sep-2025 11:18:34.937 ì •ë³´ [Thread-1] org.apache.coyote.AbstractProtocol.destroy í”„ë¡œí† ì½œ í•¸ë“¤ëŸ¬ ["http-nio-8080"]ì„(ë¥¼) ì†Œë©¸ì‹œí‚µë‹ˆë‹¤.
+24-Sep-2025 11:18:37.062 ì •ë³´ [main] org.apache.catalina.startup.VersionLoggerListener.log ì„œë²„ ë²„ì „ ì´ë¦„:    Apache Tomcat/9.0.109
+24-Sep-2025 11:18:37.069 ì •ë³´ [main] org.apache.catalina.startup.VersionLoggerListener.log Server ë¹Œë“œ ì‹œê°:  Sep 1 2025 12:15:33 UTC
+24-Sep-2025 11:18:37.069 ì •ë³´ [main] org.apache.catalina.startup.VersionLoggerListener.log Server ë²„ì „ ë²ˆí˜¸:  9.0.109.0
+24-Sep-2025 11:18:37.069 ì •ë³´ [main] org.apache.catalina.startup.VersionLoggerListener.log ìš´ì˜ì²´ì œ ì´ë¦„:     Windows 10
+24-Sep-2025 11:18:37.069 ì •ë³´ [main] org.apache.catalina.startup.VersionLoggerListener.log ìš´ì˜ì²´ì œ ë²„ì „:     10.0
+24-Sep-2025 11:18:37.070 ì •ë³´ [main] org.apache.catalina.startup.VersionLoggerListener.log ì•„í‚¤í…ì²˜:          amd64
+24-Sep-2025 11:18:37.070 ì •ë³´ [main] org.apache.catalina.startup.VersionLoggerListener.log ìë°” í™ˆ:           C:\Program Files\Eclipse Adoptium\jdk-17.0.16.8-hotspot
+24-Sep-2025 11:18:37.070 ì •ë³´ [main] org.apache.catalina.startup.VersionLoggerListener.log JVM ë²„ì „:          17.0.16+8
+24-Sep-2025 11:18:37.070 ì •ë³´ [main] org.apache.catalina.startup.VersionLoggerListener.log JVM ë²¤ë”:          Eclipse Adoptium
+24-Sep-2025 11:18:37.070 ì •ë³´ [main] org.apache.catalina.startup.VersionLoggerListener.log CATALINA_BASE:     C:\dev\workspace\jsp_webapp\src\main\webapp
+24-Sep-2025 11:18:37.071 ì •ë³´ [main] org.apache.catalina.startup.VersionLoggerListener.log CATALINA_HOME:     C:\dev\apache-tomcat-9.0.109
+24-Sep-2025 11:18:37.088 ì •ë³´ [main] org.apache.catalina.startup.VersionLoggerListener.log ëª…ë ¹ í–‰ ì•„ê·œë¨¼íŠ¸:  --add-opens=java.base/java.lang=ALL-UNNAMED
+24-Sep-2025 11:18:37.088 ì •ë³´ [main] org.apache.catalina.startup.VersionLoggerListener.log ëª…ë ¹ í–‰ ì•„ê·œë¨¼íŠ¸:  --add-opens=java.base/java.io=ALL-UNNAMED
+24-Sep-2025 11:18:37.088 ì •ë³´ [main] org.apache.catalina.startup.VersionLoggerListener.log ëª…ë ¹ í–‰ ì•„ê·œë¨¼íŠ¸:  --add-opens=java.base/java.util=ALL-UNNAMED
+24-Sep-2025 11:18:37.089 ì •ë³´ [main] org.apache.catalina.startup.VersionLoggerListener.log ëª…ë ¹ í–‰ ì•„ê·œë¨¼íŠ¸:  --add-opens=java.base/java.util.concurrent=ALL-UNNAMED
+24-Sep-2025 11:18:37.090 ì •ë³´ [main] org.apache.catalina.startup.VersionLoggerListener.log ëª…ë ¹ í–‰ ì•„ê·œë¨¼íŠ¸:  --add-opens=java.rmi/sun.rmi.transport=ALL-UNNAMED
+24-Sep-2025 11:18:37.090 ì •ë³´ [main] org.apache.catalina.startup.VersionLoggerListener.log ëª…ë ¹ í–‰ ì•„ê·œë¨¼íŠ¸:  -Dconsole.encoding=UTF-8
+24-Sep-2025 11:18:37.090 ì •ë³´ [main] org.apache.catalina.startup.VersionLoggerListener.log ëª…ë ¹ í–‰ ì•„ê·œë¨¼íŠ¸:  -Djava.util.logging.config.file=C:\dev\apache-tomcat-9.0.109\conf\logging.properties
+24-Sep-2025 11:18:37.090 ì •ë³´ [main] org.apache.catalina.startup.VersionLoggerListener.log ëª…ë ¹ í–‰ ì•„ê·œë¨¼íŠ¸:  -Dsun.stdout.encoding=UTF-8
+24-Sep-2025 11:18:37.090 ì •ë³´ [main] org.apache.catalina.startup.VersionLoggerListener.log ëª…ë ¹ í–‰ ì•„ê·œë¨¼íŠ¸:  -Dsun.stderr.encoding=UTF-8
+24-Sep-2025 11:18:37.090 ì •ë³´ [main] org.apache.catalina.startup.VersionLoggerListener.log ëª…ë ¹ í–‰ ì•„ê·œë¨¼íŠ¸:  -Dcatalina.home=C:\dev\apache-tomcat-9.0.109
+24-Sep-2025 11:18:37.090 ì •ë³´ [main] org.apache.catalina.startup.VersionLoggerListener.log ëª…ë ¹ í–‰ ì•„ê·œë¨¼íŠ¸:  -Dcatalina.base=C:\dev\workspace\jsp_webapp\src\main\webapp
+24-Sep-2025 11:18:37.091 ì •ë³´ [main] org.apache.catalina.startup.VersionLoggerListener.log ëª…ë ¹ í–‰ ì•„ê·œë¨¼íŠ¸:  -Djava.io.tmpdir=C:\dev\workspace\jsp_webapp\src\main\webapp\temp
+24-Sep-2025 11:18:37.091 ì •ë³´ [main] org.apache.catalina.startup.VersionLoggerListener.log ëª…ë ¹ í–‰ ì•„ê·œë¨¼íŠ¸:  -Djava.util.logging.manager=org.apache.juli.ClassLoaderLogManager
+24-Sep-2025 11:18:37.091 ì •ë³´ [main] org.apache.catalina.startup.VersionLoggerListener.log ëª…ë ¹ í–‰ ì•„ê·œë¨¼íŠ¸:  -javaagent:C:\Program Files\JetBrains\IntelliJ IDEA Community Edition 2025.2.2\lib\idea_rt.jar=56840
+24-Sep-2025 11:18:37.092 ì •ë³´ [main] org.apache.catalina.startup.VersionLoggerListener.log ëª…ë ¹ í–‰ ì•„ê·œë¨¼íŠ¸:  -Dfile.encoding=UTF-8
+24-Sep-2025 11:18:37.102 ì •ë³´ [main] org.apache.catalina.core.AprLifecycleListener.lifecycleEvent APR ë²„ì „ [1.7.4]ì„(ë¥¼) ì‚¬ìš©í•œ, APR ê¸°ë°˜ Apache Tomcat Native ë¼ì´ë¸ŒëŸ¬ë¦¬ [1.3.1]ì„(ë¥¼) ë¡œë“œí–ˆìŠµë‹ˆë‹¤.
+24-Sep-2025 11:18:37.102 ì •ë³´ [main] org.apache.catalina.core.AprLifecycleListener.lifecycleEvent APR ìš©ëŸ‰ì •ë³´ë“¤: IPv6 [true], sendfile [true], accept filters [false], random [true], UDS [true].
+24-Sep-2025 11:18:37.102 ì •ë³´ [main] org.apache.catalina.core.AprLifecycleListener.lifecycleEvent APR/OpenSSL ì„¤ì •: useAprConnector [false], useOpenSSL [true]
+24-Sep-2025 11:18:37.115 ì •ë³´ [main] org.apache.catalina.core.AprLifecycleListener.initializeSSL OpenSSLì´ ì„±ê³µì ìœ¼ë¡œ ì´ˆê¸°í™”ë˜ì—ˆìŠµë‹ˆë‹¤: [OpenSSL 3.0.14 4 Jun 2024]
+24-Sep-2025 11:18:37.538 ì •ë³´ [main] org.apache.coyote.AbstractProtocol.init í”„ë¡œí† ì½œ í•¸ë“¤ëŸ¬ ["http-nio-8080"]ì„(ë¥¼) ì´ˆê¸°í™”í•©ë‹ˆë‹¤.
+24-Sep-2025 11:18:37.568 ì •ë³´ [main] org.apache.catalina.startup.Catalina.load [945] ë°€ë¦¬ì´ˆ ë‚´ì— ì„œë²„ê°€ ì´ˆê¸°í™”ë˜ì—ˆìŠµë‹ˆë‹¤.
+24-Sep-2025 11:18:37.633 ì •ë³´ [main] org.apache.catalina.core.StandardService.startInternal ì„œë¹„ìŠ¤ [Catalina]ì„(ë¥¼) ì‹œì‘í•©ë‹ˆë‹¤.
+24-Sep-2025 11:18:37.634 ì •ë³´ [main] org.apache.catalina.core.StandardEngine.startInternal ì„œë²„ ì—”ì§„ì„ ì‹œì‘í•©ë‹ˆë‹¤: [Apache Tomcat/9.0.109]
+24-Sep-2025 11:18:37.648 ì •ë³´ [main] org.apache.catalina.startup.HostConfig.deployDescriptor ë°°ì¹˜ descriptor [C:\dev\workspace\jsp_webapp\src\main\webapp\conf\Catalina\localhost\ROOT.xml]ì„(ë¥¼) ë°°ì¹˜í•©ë‹ˆë‹¤.
+24-Sep-2025 11:18:38.272 ê²½ê³  [main] org.apache.catalina.util.SessionIdGeneratorBase.createSecureRandom [SHA1PRNG] ì•Œê³ ë¦¬ì¦˜ì„ ì‚¬ìš©í•˜ì—¬, ì„¸ì…˜ IDë¥¼ ìƒì„±í•˜ê¸° ìœ„í•œ SecureRandom ê°ì²´ë¥¼ ìƒì„±í•˜ëŠ”ë°, [139] ë°€ë¦¬ì´ˆê°€ ì†Œìš”ëìŠµë‹ˆë‹¤.
+24-Sep-2025 11:18:38.318 ì •ë³´ [main] org.apache.catalina.startup.HostConfig.deployDescriptor ë°°ì¹˜ descriptor [C:\dev\workspace\jsp_webapp\src\main\webapp\conf\Catalina\localhost\ROOT.xml]ì˜ ë°°ì¹˜ê°€ [670] ë°€ë¦¬ì´ˆ ë‚´ì— ì™„ë£Œë˜ì—ˆìŠµë‹ˆë‹¤.
+24-Sep-2025 11:18:38.324 ì •ë³´ [main] org.apache.coyote.AbstractProtocol.start í”„ë¡œí† ì½œ í•¸ë“¤ëŸ¬ ["http-nio-8080"]ì„(ë¥¼) ì‹œì‘í•©ë‹ˆë‹¤.
+24-Sep-2025 11:18:38.455 ì •ë³´ [main] org.apache.catalina.startup.Catalina.start ì„œë²„ê°€ [886] ë°€ë¦¬ì´ˆ ë‚´ì— ì‹œì‘ë˜ì—ˆìŠµë‹ˆë‹¤.
+24-Sep-2025 11:29:00.105 ì •ë³´ [Thread-1] org.apache.coyote.AbstractProtocol.pause í”„ë¡œí† ì½œ í•¸ë“¤ëŸ¬ ["http-nio-8080"]ì„(ë¥¼) ì¼ì‹œ ì •ì§€ ì¤‘
+24-Sep-2025 11:29:00.365 ì •ë³´ [Thread-1] org.apache.catalina.core.StandardService.stopInternal ì„œë¹„ìŠ¤ [Catalina]ì„(ë¥¼) ì¤‘ì§€ì‹œí‚µë‹ˆë‹¤.
+24-Sep-2025 11:29:00.382 ì •ë³´ [Thread-1] org.apache.coyote.AbstractProtocol.stop í”„ë¡œí† ì½œ í•¸ë“¤ëŸ¬ ["http-nio-8080"]ì„(ë¥¼) ì¤‘ì§€ì‹œí‚µë‹ˆë‹¤.
+24-Sep-2025 11:29:00.401 ì •ë³´ [Thread-1] org.apache.coyote.AbstractProtocol.destroy í”„ë¡œí† ì½œ í•¸ë“¤ëŸ¬ ["http-nio-8080"]ì„(ë¥¼) ì†Œë©¸ì‹œí‚µë‹ˆë‹¤.
+24-Sep-2025 11:29:02.457 ì •ë³´ [main] org.apache.catalina.startup.VersionLoggerListener.log ì„œë²„ ë²„ì „ ì´ë¦„:    Apache Tomcat/9.0.109
+24-Sep-2025 11:29:02.462 ì •ë³´ [main] org.apache.catalina.startup.VersionLoggerListener.log Server ë¹Œë“œ ì‹œê°:  Sep 1 2025 12:15:33 UTC
+24-Sep-2025 11:29:02.462 ì •ë³´ [main] org.apache.catalina.startup.VersionLoggerListener.log Server ë²„ì „ ë²ˆí˜¸:  9.0.109.0
+24-Sep-2025 11:29:02.462 ì •ë³´ [main] org.apache.catalina.startup.VersionLoggerListener.log ìš´ì˜ì²´ì œ ì´ë¦„:     Windows 10
+24-Sep-2025 11:29:02.462 ì •ë³´ [main] org.apache.catalina.startup.VersionLoggerListener.log ìš´ì˜ì²´ì œ ë²„ì „:     10.0
+24-Sep-2025 11:29:02.462 ì •ë³´ [main] org.apache.catalina.startup.VersionLoggerListener.log ì•„í‚¤í…ì²˜:          amd64
+24-Sep-2025 11:29:02.463 ì •ë³´ [main] org.apache.catalina.startup.VersionLoggerListener.log ìë°” í™ˆ:           C:\Program Files\Eclipse Adoptium\jdk-17.0.16.8-hotspot
+24-Sep-2025 11:29:02.463 ì •ë³´ [main] org.apache.catalina.startup.VersionLoggerListener.log JVM ë²„ì „:          17.0.16+8
+24-Sep-2025 11:29:02.463 ì •ë³´ [main] org.apache.catalina.startup.VersionLoggerListener.log JVM ë²¤ë”:          Eclipse Adoptium
+24-Sep-2025 11:29:02.464 ì •ë³´ [main] org.apache.catalina.startup.VersionLoggerListener.log CATALINA_BASE:     C:\dev\workspace\jsp_webapp\src\main\webapp
+24-Sep-2025 11:29:02.464 ì •ë³´ [main] org.apache.catalina.startup.VersionLoggerListener.log CATALINA_HOME:     C:\dev\apache-tomcat-9.0.109
+24-Sep-2025 11:29:02.475 ì •ë³´ [main] org.apache.catalina.startup.VersionLoggerListener.log ëª…ë ¹ í–‰ ì•„ê·œë¨¼íŠ¸:  --add-opens=java.base/java.lang=ALL-UNNAMED
+24-Sep-2025 11:29:02.476 ì •ë³´ [main] org.apache.catalina.startup.VersionLoggerListener.log ëª…ë ¹ í–‰ ì•„ê·œë¨¼íŠ¸:  --add-opens=java.base/java.io=ALL-UNNAMED
+24-Sep-2025 11:29:02.477 ì •ë³´ [main] org.apache.catalina.startup.VersionLoggerListener.log ëª…ë ¹ í–‰ ì•„ê·œë¨¼íŠ¸:  --add-opens=java.base/java.util=ALL-UNNAMED
+24-Sep-2025 11:29:02.477 ì •ë³´ [main] org.apache.catalina.startup.VersionLoggerListener.log ëª…ë ¹ í–‰ ì•„ê·œë¨¼íŠ¸:  --add-opens=java.base/java.util.concurrent=ALL-UNNAMED
+24-Sep-2025 11:29:02.477 ì •ë³´ [main] org.apache.catalina.startup.VersionLoggerListener.log ëª…ë ¹ í–‰ ì•„ê·œë¨¼íŠ¸:  --add-opens=java.rmi/sun.rmi.transport=ALL-UNNAMED
+24-Sep-2025 11:29:02.478 ì •ë³´ [main] org.apache.catalina.startup.VersionLoggerListener.log ëª…ë ¹ í–‰ ì•„ê·œë¨¼íŠ¸:  -Dconsole.encoding=UTF-8
+24-Sep-2025 11:29:02.478 ì •ë³´ [main] org.apache.catalina.startup.VersionLoggerListener.log ëª…ë ¹ í–‰ ì•„ê·œë¨¼íŠ¸:  -Djava.util.logging.config.file=C:\dev\apache-tomcat-9.0.109\conf\logging.properties
+24-Sep-2025 11:29:02.478 ì •ë³´ [main] org.apache.catalina.startup.VersionLoggerListener.log ëª…ë ¹ í–‰ ì•„ê·œë¨¼íŠ¸:  -Dsun.stdout.encoding=UTF-8
+24-Sep-2025 11:29:02.478 ì •ë³´ [main] org.apache.catalina.startup.VersionLoggerListener.log ëª…ë ¹ í–‰ ì•„ê·œë¨¼íŠ¸:  -Dsun.stderr.encoding=UTF-8
+24-Sep-2025 11:29:02.478 ì •ë³´ [main] org.apache.catalina.startup.VersionLoggerListener.log ëª…ë ¹ í–‰ ì•„ê·œë¨¼íŠ¸:  -Dcatalina.home=C:\dev\apache-tomcat-9.0.109
+24-Sep-2025 11:29:02.478 ì •ë³´ [main] org.apache.catalina.startup.VersionLoggerListener.log ëª…ë ¹ í–‰ ì•„ê·œë¨¼íŠ¸:  -Dcatalina.base=C:\dev\workspace\jsp_webapp\src\main\webapp
+24-Sep-2025 11:29:02.479 ì •ë³´ [main] org.apache.catalina.startup.VersionLoggerListener.log ëª…ë ¹ í–‰ ì•„ê·œë¨¼íŠ¸:  -Djava.io.tmpdir=C:\dev\workspace\jsp_webapp\src\main\webapp\temp
+24-Sep-2025 11:29:02.479 ì •ë³´ [main] org.apache.catalina.startup.VersionLoggerListener.log ëª…ë ¹ í–‰ ì•„ê·œë¨¼íŠ¸:  -Djava.util.logging.manager=org.apache.juli.ClassLoaderLogManager
+24-Sep-2025 11:29:02.479 ì •ë³´ [main] org.apache.catalina.startup.VersionLoggerListener.log ëª…ë ¹ í–‰ ì•„ê·œë¨¼íŠ¸:  -javaagent:C:\Program Files\JetBrains\IntelliJ IDEA Community Edition 2025.2.2\lib\idea_rt.jar=56884
+24-Sep-2025 11:29:02.482 ì •ë³´ [main] org.apache.catalina.startup.VersionLoggerListener.log ëª…ë ¹ í–‰ ì•„ê·œë¨¼íŠ¸:  -Dfile.encoding=UTF-8
+24-Sep-2025 11:29:02.488 ì •ë³´ [main] org.apache.catalina.core.AprLifecycleListener.lifecycleEvent APR ë²„ì „ [1.7.4]ì„(ë¥¼) ì‚¬ìš©í•œ, APR ê¸°ë°˜ Apache Tomcat Native ë¼ì´ë¸ŒëŸ¬ë¦¬ [1.3.1]ì„(ë¥¼) ë¡œë“œí–ˆìŠµë‹ˆë‹¤.
+24-Sep-2025 11:29:02.489 ì •ë³´ [main] org.apache.catalina.core.AprLifecycleListener.lifecycleEvent APR ìš©ëŸ‰ì •ë³´ë“¤: IPv6 [true], sendfile [true], accept filters [false], random [true], UDS [true].
+24-Sep-2025 11:29:02.489 ì •ë³´ [main] org.apache.catalina.core.AprLifecycleListener.lifecycleEvent APR/OpenSSL ì„¤ì •: useAprConnector [false], useOpenSSL [true]
+24-Sep-2025 11:29:02.500 ì •ë³´ [main] org.apache.catalina.core.AprLifecycleListener.initializeSSL OpenSSLì´ ì„±ê³µì ìœ¼ë¡œ ì´ˆê¸°í™”ë˜ì—ˆìŠµë‹ˆë‹¤: [OpenSSL 3.0.14 4 Jun 2024]
+24-Sep-2025 11:29:02.902 ì •ë³´ [main] org.apache.coyote.AbstractProtocol.init í”„ë¡œí† ì½œ í•¸ë“¤ëŸ¬ ["http-nio-8080"]ì„(ë¥¼) ì´ˆê¸°í™”í•©ë‹ˆë‹¤.
+24-Sep-2025 11:29:02.929 ì •ë³´ [main] org.apache.catalina.startup.Catalina.load [917] ë°€ë¦¬ì´ˆ ë‚´ì— ì„œë²„ê°€ ì´ˆê¸°í™”ë˜ì—ˆìŠµë‹ˆë‹¤.
+24-Sep-2025 11:29:02.996 ì •ë³´ [main] org.apache.catalina.core.StandardService.startInternal ì„œë¹„ìŠ¤ [Catalina]ì„(ë¥¼) ì‹œì‘í•©ë‹ˆë‹¤.
+24-Sep-2025 11:29:02.997 ì •ë³´ [main] org.apache.catalina.core.StandardEngine.startInternal ì„œë²„ ì—”ì§„ì„ ì‹œì‘í•©ë‹ˆë‹¤: [Apache Tomcat/9.0.109]
+24-Sep-2025 11:29:03.009 ì •ë³´ [main] org.apache.catalina.startup.HostConfig.deployDescriptor ë°°ì¹˜ descriptor [C:\dev\workspace\jsp_webapp\src\main\webapp\conf\Catalina\localhost\ROOT.xml]ì„(ë¥¼) ë°°ì¹˜í•©ë‹ˆë‹¤.
+24-Sep-2025 11:29:03.707 ê²½ê³  [main] org.apache.catalina.util.SessionIdGeneratorBase.createSecureRandom [SHA1PRNG] ì•Œê³ ë¦¬ì¦˜ì„ ì‚¬ìš©í•˜ì—¬, ì„¸ì…˜ IDë¥¼ ìƒì„±í•˜ê¸° ìœ„í•œ SecureRandom ê°ì²´ë¥¼ ìƒì„±í•˜ëŠ”ë°, [126] ë°€ë¦¬ì´ˆê°€ ì†Œìš”ëìŠµë‹ˆë‹¤.
+24-Sep-2025 11:29:03.749 ì •ë³´ [main] org.apache.catalina.startup.HostConfig.deployDescriptor ë°°ì¹˜ descriptor [C:\dev\workspace\jsp_webapp\src\main\webapp\conf\Catalina\localhost\ROOT.xml]ì˜ ë°°ì¹˜ê°€ [740] ë°€ë¦¬ì´ˆ ë‚´ì— ì™„ë£Œë˜ì—ˆìŠµë‹ˆë‹¤.
+24-Sep-2025 11:29:03.760 ì •ë³´ [main] org.apache.coyote.AbstractProtocol.start í”„ë¡œí† ì½œ í•¸ë“¤ëŸ¬ ["http-nio-8080"]ì„(ë¥¼) ì‹œì‘í•©ë‹ˆë‹¤.
+24-Sep-2025 11:29:03.892 ì •ë³´ [main] org.apache.catalina.startup.Catalina.start ì„œë²„ê°€ [962] ë°€ë¦¬ì´ˆ ë‚´ì— ì‹œì‘ë˜ì—ˆìŠµë‹ˆë‹¤.
+24-Sep-2025 11:34:57.048 ì •ë³´ [Thread-1] org.apache.coyote.AbstractProtocol.pause í”„ë¡œí† ì½œ í•¸ë“¤ëŸ¬ ["http-nio-8080"]ì„(ë¥¼) ì¼ì‹œ ì •ì§€ ì¤‘
+24-Sep-2025 11:34:57.277 ì •ë³´ [Thread-1] org.apache.catalina.core.StandardService.stopInternal ì„œë¹„ìŠ¤ [Catalina]ì„(ë¥¼) ì¤‘ì§€ì‹œí‚µë‹ˆë‹¤.
+24-Sep-2025 11:34:57.293 ì •ë³´ [Thread-1] org.apache.coyote.AbstractProtocol.stop í”„ë¡œí† ì½œ í•¸ë“¤ëŸ¬ ["http-nio-8080"]ì„(ë¥¼) ì¤‘ì§€ì‹œí‚µë‹ˆë‹¤.
+24-Sep-2025 11:34:57.304 ì •ë³´ [Thread-1] org.apache.coyote.AbstractProtocol.destroy í”„ë¡œí† ì½œ í•¸ë“¤ëŸ¬ ["http-nio-8080"]ì„(ë¥¼) ì†Œë©¸ì‹œí‚µë‹ˆë‹¤.
+24-Sep-2025 11:35:01.409 ì •ë³´ [main] org.apache.catalina.startup.VersionLoggerListener.log ì„œë²„ ë²„ì „ ì´ë¦„:    Apache Tomcat/9.0.109
+24-Sep-2025 11:35:01.417 ì •ë³´ [main] org.apache.catalina.startup.VersionLoggerListener.log Server ë¹Œë“œ ì‹œê°:  Sep 1 2025 12:15:33 UTC
+24-Sep-2025 11:35:01.418 ì •ë³´ [main] org.apache.catalina.startup.VersionLoggerListener.log Server ë²„ì „ ë²ˆí˜¸:  9.0.109.0
+24-Sep-2025 11:35:01.418 ì •ë³´ [main] org.apache.catalina.startup.VersionLoggerListener.log ìš´ì˜ì²´ì œ ì´ë¦„:     Windows 10
+24-Sep-2025 11:35:01.418 ì •ë³´ [main] org.apache.catalina.startup.VersionLoggerListener.log ìš´ì˜ì²´ì œ ë²„ì „:     10.0
+24-Sep-2025 11:35:01.418 ì •ë³´ [main] org.apache.catalina.startup.VersionLoggerListener.log ì•„í‚¤í…ì²˜:          amd64
+24-Sep-2025 11:35:01.418 ì •ë³´ [main] org.apache.catalina.startup.VersionLoggerListener.log ìë°” í™ˆ:           C:\Program Files\Eclipse Adoptium\jdk-17.0.16.8-hotspot
+24-Sep-2025 11:35:01.419 ì •ë³´ [main] org.apache.catalina.startup.VersionLoggerListener.log JVM ë²„ì „:          17.0.16+8
+24-Sep-2025 11:35:01.419 ì •ë³´ [main] org.apache.catalina.startup.VersionLoggerListener.log JVM ë²¤ë”:          Eclipse Adoptium
+24-Sep-2025 11:35:01.421 ì •ë³´ [main] org.apache.catalina.startup.VersionLoggerListener.log CATALINA_BASE:     C:\dev\workspace\jsp_webapp\src\main\webapp
+24-Sep-2025 11:35:01.421 ì •ë³´ [main] org.apache.catalina.startup.VersionLoggerListener.log CATALINA_HOME:     C:\dev\apache-tomcat-9.0.109
+24-Sep-2025 11:35:01.433 ì •ë³´ [main] org.apache.catalina.startup.VersionLoggerListener.log ëª…ë ¹ í–‰ ì•„ê·œë¨¼íŠ¸:  --add-opens=java.base/java.lang=ALL-UNNAMED
+24-Sep-2025 11:35:01.434 ì •ë³´ [main] org.apache.catalina.startup.VersionLoggerListener.log ëª…ë ¹ í–‰ ì•„ê·œë¨¼íŠ¸:  --add-opens=java.base/java.io=ALL-UNNAMED
+24-Sep-2025 11:35:01.434 ì •ë³´ [main] org.apache.catalina.startup.VersionLoggerListener.log ëª…ë ¹ í–‰ ì•„ê·œë¨¼íŠ¸:  --add-opens=java.base/java.util=ALL-UNNAMED
+24-Sep-2025 11:35:01.434 ì •ë³´ [main] org.apache.catalina.startup.VersionLoggerListener.log ëª…ë ¹ í–‰ ì•„ê·œë¨¼íŠ¸:  --add-opens=java.base/java.util.concurrent=ALL-UNNAMED
+24-Sep-2025 11:35:01.434 ì •ë³´ [main] org.apache.catalina.startup.VersionLoggerListener.log ëª…ë ¹ í–‰ ì•„ê·œë¨¼íŠ¸:  --add-opens=java.rmi/sun.rmi.transport=ALL-UNNAMED
+24-Sep-2025 11:35:01.435 ì •ë³´ [main] org.apache.catalina.startup.VersionLoggerListener.log ëª…ë ¹ í–‰ ì•„ê·œë¨¼íŠ¸:  -Dconsole.encoding=UTF-8
+24-Sep-2025 11:35:01.435 ì •ë³´ [main] org.apache.catalina.startup.VersionLoggerListener.log ëª…ë ¹ í–‰ ì•„ê·œë¨¼íŠ¸:  -Djava.util.logging.config.file=C:\dev\apache-tomcat-9.0.109\conf\logging.properties
+24-Sep-2025 11:35:01.435 ì •ë³´ [main] org.apache.catalina.startup.VersionLoggerListener.log ëª…ë ¹ í–‰ ì•„ê·œë¨¼íŠ¸:  -Dsun.stdout.encoding=UTF-8
+24-Sep-2025 11:35:01.436 ì •ë³´ [main] org.apache.catalina.startup.VersionLoggerListener.log ëª…ë ¹ í–‰ ì•„ê·œë¨¼íŠ¸:  -Dsun.stderr.encoding=UTF-8
+24-Sep-2025 11:35:01.436 ì •ë³´ [main] org.apache.catalina.startup.VersionLoggerListener.log ëª…ë ¹ í–‰ ì•„ê·œë¨¼íŠ¸:  -Dcatalina.home=C:\dev\apache-tomcat-9.0.109
+24-Sep-2025 11:35:01.436 ì •ë³´ [main] org.apache.catalina.startup.VersionLoggerListener.log ëª…ë ¹ í–‰ ì•„ê·œë¨¼íŠ¸:  -Dcatalina.base=C:\dev\workspace\jsp_webapp\src\main\webapp
+24-Sep-2025 11:35:01.437 ì •ë³´ [main] org.apache.catalina.startup.VersionLoggerListener.log ëª…ë ¹ í–‰ ì•„ê·œë¨¼íŠ¸:  -Djava.io.tmpdir=C:\dev\workspace\jsp_webapp\src\main\webapp\temp
+24-Sep-2025 11:35:01.437 ì •ë³´ [main] org.apache.catalina.startup.VersionLoggerListener.log ëª…ë ¹ í–‰ ì•„ê·œë¨¼íŠ¸:  -Djava.util.logging.manager=org.apache.juli.ClassLoaderLogManager
+24-Sep-2025 11:35:01.437 ì •ë³´ [main] org.apache.catalina.startup.VersionLoggerListener.log ëª…ë ¹ í–‰ ì•„ê·œë¨¼íŠ¸:  -javaagent:C:\Program Files\JetBrains\IntelliJ IDEA Community Edition 2025.2.2\lib\idea_rt.jar=56920
+24-Sep-2025 11:35:01.438 ì •ë³´ [main] org.apache.catalina.startup.VersionLoggerListener.log ëª…ë ¹ í–‰ ì•„ê·œë¨¼íŠ¸:  -Dfile.encoding=UTF-8
+24-Sep-2025 11:35:01.442 ì •ë³´ [main] org.apache.catalina.core.AprLifecycleListener.lifecycleEvent APR ë²„ì „ [1.7.4]ì„(ë¥¼) ì‚¬ìš©í•œ, APR ê¸°ë°˜ Apache Tomcat Native ë¼ì´ë¸ŒëŸ¬ë¦¬ [1.3.1]ì„(ë¥¼) ë¡œë“œí–ˆìŠµë‹ˆë‹¤.
+24-Sep-2025 11:35:01.442 ì •ë³´ [main] org.apache.catalina.core.AprLifecycleListener.lifecycleEvent APR ìš©ëŸ‰ì •ë³´ë“¤: IPv6 [true], sendfile [true], accept filters [false], random [true], UDS [true].
+24-Sep-2025 11:35:01.443 ì •ë³´ [main] org.apache.catalina.core.AprLifecycleListener.lifecycleEvent APR/OpenSSL ì„¤ì •: useAprConnector [false], useOpenSSL [true]
+24-Sep-2025 11:35:01.456 ì •ë³´ [main] org.apache.catalina.core.AprLifecycleListener.initializeSSL OpenSSLì´ ì„±ê³µì ìœ¼ë¡œ ì´ˆê¸°í™”ë˜ì—ˆìŠµë‹ˆë‹¤: [OpenSSL 3.0.14 4 Jun 2024]
+24-Sep-2025 11:35:01.854 ì •ë³´ [main] org.apache.coyote.AbstractProtocol.init í”„ë¡œí† ì½œ í•¸ë“¤ëŸ¬ ["http-nio-8080"]ì„(ë¥¼) ì´ˆê¸°í™”í•©ë‹ˆë‹¤.
+24-Sep-2025 11:35:01.874 ì •ë³´ [main] org.apache.catalina.startup.Catalina.load [822] ë°€ë¦¬ì´ˆ ë‚´ì— ì„œë²„ê°€ ì´ˆê¸°í™”ë˜ì—ˆìŠµë‹ˆë‹¤.
+24-Sep-2025 11:35:01.939 ì •ë³´ [main] org.apache.catalina.core.StandardService.startInternal ì„œë¹„ìŠ¤ [Catalina]ì„(ë¥¼) ì‹œì‘í•©ë‹ˆë‹¤.
+24-Sep-2025 11:35:01.939 ì •ë³´ [main] org.apache.catalina.core.StandardEngine.startInternal ì„œë²„ ì—”ì§„ì„ ì‹œì‘í•©ë‹ˆë‹¤: [Apache Tomcat/9.0.109]
+24-Sep-2025 11:35:01.951 ì •ë³´ [main] org.apache.catalina.startup.HostConfig.deployDescriptor ë°°ì¹˜ descriptor [C:\dev\workspace\jsp_webapp\src\main\webapp\conf\Catalina\localhost\ROOT.xml]ì„(ë¥¼) ë°°ì¹˜í•©ë‹ˆë‹¤.
+24-Sep-2025 11:35:02.673 ê²½ê³  [main] org.apache.catalina.util.SessionIdGeneratorBase.createSecureRandom [SHA1PRNG] ì•Œê³ ë¦¬ì¦˜ì„ ì‚¬ìš©í•˜ì—¬, ì„¸ì…˜ IDë¥¼ ìƒì„±í•˜ê¸° ìœ„í•œ SecureRandom ê°ì²´ë¥¼ ìƒì„±í•˜ëŠ”ë°, [109] ë°€ë¦¬ì´ˆê°€ ì†Œìš”ëìŠµë‹ˆë‹¤.
+24-Sep-2025 11:35:02.710 ì •ë³´ [main] org.apache.catalina.startup.HostConfig.deployDescriptor ë°°ì¹˜ descriptor [C:\dev\workspace\jsp_webapp\src\main\webapp\conf\Catalina\localhost\ROOT.xml]ì˜ ë°°ì¹˜ê°€ [758] ë°€ë¦¬ì´ˆ ë‚´ì— ì™„ë£Œë˜ì—ˆìŠµë‹ˆë‹¤.
+24-Sep-2025 11:35:02.717 ì •ë³´ [main] org.apache.coyote.AbstractProtocol.start í”„ë¡œí† ì½œ í•¸ë“¤ëŸ¬ ["http-nio-8080"]ì„(ë¥¼) ì‹œì‘í•©ë‹ˆë‹¤.
+24-Sep-2025 11:35:02.839 ì •ë³´ [main] org.apache.catalina.startup.Catalina.start ì„œë²„ê°€ [965] ë°€ë¦¬ì´ˆ ë‚´ì— ì‹œì‘ë˜ì—ˆìŠµë‹ˆë‹¤.
+24-Sep-2025 11:42:50.285 ì •ë³´ [Thread-1] org.apache.coyote.AbstractProtocol.pause í”„ë¡œí† ì½œ í•¸ë“¤ëŸ¬ ["http-nio-8080"]ì„(ë¥¼) ì¼ì‹œ ì •ì§€ ì¤‘
+24-Sep-2025 11:42:50.544 ì •ë³´ [Thread-1] org.apache.catalina.core.StandardService.stopInternal ì„œë¹„ìŠ¤ [Catalina]ì„(ë¥¼) ì¤‘ì§€ì‹œí‚µë‹ˆë‹¤.
+24-Sep-2025 11:42:50.558 ì •ë³´ [Thread-1] org.apache.coyote.AbstractProtocol.stop í”„ë¡œí† ì½œ í•¸ë“¤ëŸ¬ ["http-nio-8080"]ì„(ë¥¼) ì¤‘ì§€ì‹œí‚µë‹ˆë‹¤.
+24-Sep-2025 11:42:50.569 ì •ë³´ [Thread-1] org.apache.coyote.AbstractProtocol.destroy í”„ë¡œí† ì½œ í•¸ë“¤ëŸ¬ ["http-nio-8080"]ì„(ë¥¼) ì†Œë©¸ì‹œí‚µë‹ˆë‹¤.
+24-Sep-2025 11:42:54.120 ì •ë³´ [main] org.apache.catalina.startup.VersionLoggerListener.log ì„œë²„ ë²„ì „ ì´ë¦„:    Apache Tomcat/9.0.109
+24-Sep-2025 11:42:54.124 ì •ë³´ [main] org.apache.catalina.startup.VersionLoggerListener.log Server ë¹Œë“œ ì‹œê°:  Sep 1 2025 12:15:33 UTC
+24-Sep-2025 11:42:54.125 ì •ë³´ [main] org.apache.catalina.startup.VersionLoggerListener.log Server ë²„ì „ ë²ˆí˜¸:  9.0.109.0
+24-Sep-2025 11:42:54.125 ì •ë³´ [main] org.apache.catalina.startup.VersionLoggerListener.log ìš´ì˜ì²´ì œ ì´ë¦„:     Windows 10
+24-Sep-2025 11:42:54.125 ì •ë³´ [main] org.apache.catalina.startup.VersionLoggerListener.log ìš´ì˜ì²´ì œ ë²„ì „:     10.0
+24-Sep-2025 11:42:54.125 ì •ë³´ [main] org.apache.catalina.startup.VersionLoggerListener.log ì•„í‚¤í…ì²˜:          amd64
+24-Sep-2025 11:42:54.125 ì •ë³´ [main] org.apache.catalina.startup.VersionLoggerListener.log ìë°” í™ˆ:           C:\Program Files\Eclipse Adoptium\jdk-17.0.16.8-hotspot
+24-Sep-2025 11:42:54.126 ì •ë³´ [main] org.apache.catalina.startup.VersionLoggerListener.log JVM ë²„ì „:          17.0.16+8
+24-Sep-2025 11:42:54.126 ì •ë³´ [main] org.apache.catalina.startup.VersionLoggerListener.log JVM ë²¤ë”:          Eclipse Adoptium
+24-Sep-2025 11:42:54.126 ì •ë³´ [main] org.apache.catalina.startup.VersionLoggerListener.log CATALINA_BASE:     C:\dev\workspace\jsp_webapp\src\main\webapp
+24-Sep-2025 11:42:54.126 ì •ë³´ [main] org.apache.catalina.startup.VersionLoggerListener.log CATALINA_HOME:     C:\dev\apache-tomcat-9.0.109
+24-Sep-2025 11:42:54.138 ì •ë³´ [main] org.apache.catalina.startup.VersionLoggerListener.log ëª…ë ¹ í–‰ ì•„ê·œë¨¼íŠ¸:  --add-opens=java.base/java.lang=ALL-UNNAMED
+24-Sep-2025 11:42:54.138 ì •ë³´ [main] org.apache.catalina.startup.VersionLoggerListener.log ëª…ë ¹ í–‰ ì•„ê·œë¨¼íŠ¸:  --add-opens=java.base/java.io=ALL-UNNAMED
+24-Sep-2025 11:42:54.138 ì •ë³´ [main] org.apache.catalina.startup.VersionLoggerListener.log ëª…ë ¹ í–‰ ì•„ê·œë¨¼íŠ¸:  --add-opens=java.base/java.util=ALL-UNNAMED
+24-Sep-2025 11:42:54.139 ì •ë³´ [main] org.apache.catalina.startup.VersionLoggerListener.log ëª…ë ¹ í–‰ ì•„ê·œë¨¼íŠ¸:  --add-opens=java.base/java.util.concurrent=ALL-UNNAMED
+24-Sep-2025 11:42:54.139 ì •ë³´ [main] org.apache.catalina.startup.VersionLoggerListener.log ëª…ë ¹ í–‰ ì•„ê·œë¨¼íŠ¸:  --add-opens=java.rmi/sun.rmi.transport=ALL-UNNAMED
+24-Sep-2025 11:42:54.139 ì •ë³´ [main] org.apache.catalina.startup.VersionLoggerListener.log ëª…ë ¹ í–‰ ì•„ê·œë¨¼íŠ¸:  -Dconsole.encoding=UTF-8
+24-Sep-2025 11:42:54.139 ì •ë³´ [main] org.apache.catalina.startup.VersionLoggerListener.log ëª…ë ¹ í–‰ ì•„ê·œë¨¼íŠ¸:  -Djava.util.logging.config.file=C:\dev\apache-tomcat-9.0.109\conf\logging.properties
+24-Sep-2025 11:42:54.139 ì •ë³´ [main] org.apache.catalina.startup.VersionLoggerListener.log ëª…ë ¹ í–‰ ì•„ê·œë¨¼íŠ¸:  -Dsun.stdout.encoding=UTF-8
+24-Sep-2025 11:42:54.139 ì •ë³´ [main] org.apache.catalina.startup.VersionLoggerListener.log ëª…ë ¹ í–‰ ì•„ê·œë¨¼íŠ¸:  -Dsun.stderr.encoding=UTF-8
+24-Sep-2025 11:42:54.139 ì •ë³´ [main] org.apache.catalina.startup.VersionLoggerListener.log ëª…ë ¹ í–‰ ì•„ê·œë¨¼íŠ¸:  -Dcatalina.home=C:\dev\apache-tomcat-9.0.109
+24-Sep-2025 11:42:54.140 ì •ë³´ [main] org.apache.catalina.startup.VersionLoggerListener.log ëª…ë ¹ í–‰ ì•„ê·œë¨¼íŠ¸:  -Dcatalina.base=C:\dev\workspace\jsp_webapp\src\main\webapp
+24-Sep-2025 11:42:54.140 ì •ë³´ [main] org.apache.catalina.startup.VersionLoggerListener.log ëª…ë ¹ í–‰ ì•„ê·œë¨¼íŠ¸:  -Djava.io.tmpdir=C:\dev\workspace\jsp_webapp\src\main\webapp\temp
+24-Sep-2025 11:42:54.140 ì •ë³´ [main] org.apache.catalina.startup.VersionLoggerListener.log ëª…ë ¹ í–‰ ì•„ê·œë¨¼íŠ¸:  -Djava.util.logging.manager=org.apache.juli.ClassLoaderLogManager
+24-Sep-2025 11:42:54.140 ì •ë³´ [main] org.apache.catalina.startup.VersionLoggerListener.log ëª…ë ¹ í–‰ ì•„ê·œë¨¼íŠ¸:  -javaagent:C:\Program Files\JetBrains\IntelliJ IDEA Community Edition 2025.2.2\lib\idea_rt.jar=56952
+24-Sep-2025 11:42:54.140 ì •ë³´ [main] org.apache.catalina.startup.VersionLoggerListener.log ëª…ë ¹ í–‰ ì•„ê·œë¨¼íŠ¸:  -Dfile.encoding=UTF-8
+24-Sep-2025 11:42:54.145 ì •ë³´ [main] org.apache.catalina.core.AprLifecycleListener.lifecycleEvent APR ë²„ì „ [1.7.4]ì„(ë¥¼) ì‚¬ìš©í•œ, APR ê¸°ë°˜ Apache Tomcat Native ë¼ì´ë¸ŒëŸ¬ë¦¬ [1.3.1]ì„(ë¥¼) ë¡œë“œí–ˆìŠµë‹ˆë‹¤.
+24-Sep-2025 11:42:54.145 ì •ë³´ [main] org.apache.catalina.core.AprLifecycleListener.lifecycleEvent APR ìš©ëŸ‰ì •ë³´ë“¤: IPv6 [true], sendfile [true], accept filters [false], random [true], UDS [true].
+24-Sep-2025 11:42:54.145 ì •ë³´ [main] org.apache.catalina.core.AprLifecycleListener.lifecycleEvent APR/OpenSSL ì„¤ì •: useAprConnector [false], useOpenSSL [true]
+24-Sep-2025 11:42:54.156 ì •ë³´ [main] org.apache.catalina.core.AprLifecycleListener.initializeSSL OpenSSLì´ ì„±ê³µì ìœ¼ë¡œ ì´ˆê¸°í™”ë˜ì—ˆìŠµë‹ˆë‹¤: [OpenSSL 3.0.14 4 Jun 2024]
+24-Sep-2025 11:42:54.515 ì •ë³´ [main] org.apache.coyote.AbstractProtocol.init í”„ë¡œí† ì½œ í•¸ë“¤ëŸ¬ ["http-nio-8080"]ì„(ë¥¼) ì´ˆê¸°í™”í•©ë‹ˆë‹¤.
+24-Sep-2025 11:42:54.538 ì •ë³´ [main] org.apache.catalina.startup.Catalina.load [750] ë°€ë¦¬ì´ˆ ë‚´ì— ì„œë²„ê°€ ì´ˆê¸°í™”ë˜ì—ˆìŠµë‹ˆë‹¤.
+24-Sep-2025 11:42:54.600 ì •ë³´ [main] org.apache.catalina.core.StandardService.startInternal ì„œë¹„ìŠ¤ [Catalina]ì„(ë¥¼) ì‹œì‘í•©ë‹ˆë‹¤.
+24-Sep-2025 11:42:54.600 ì •ë³´ [main] org.apache.catalina.core.StandardEngine.startInternal ì„œë²„ ì—”ì§„ì„ ì‹œì‘í•©ë‹ˆë‹¤: [Apache Tomcat/9.0.109]
+24-Sep-2025 11:42:54.613 ì •ë³´ [main] org.apache.catalina.startup.HostConfig.deployDescriptor ë°°ì¹˜ descriptor [C:\dev\workspace\jsp_webapp\src\main\webapp\conf\Catalina\localhost\ROOT.xml]ì„(ë¥¼) ë°°ì¹˜í•©ë‹ˆë‹¤.
+24-Sep-2025 11:42:55.247 ê²½ê³  [main] org.apache.catalina.util.SessionIdGeneratorBase.createSecureRandom [SHA1PRNG] ì•Œê³ ë¦¬ì¦˜ì„ ì‚¬ìš©í•˜ì—¬, ì„¸ì…˜ IDë¥¼ ìƒì„±í•˜ê¸° ìœ„í•œ SecureRandom ê°ì²´ë¥¼ ìƒì„±í•˜ëŠ”ë°, [165] ë°€ë¦¬ì´ˆê°€ ì†Œìš”ëìŠµë‹ˆë‹¤.
+24-Sep-2025 11:42:55.315 ì •ë³´ [main] org.apache.catalina.startup.HostConfig.deployDescriptor ë°°ì¹˜ descriptor [C:\dev\workspace\jsp_webapp\src\main\webapp\conf\Catalina\localhost\ROOT.xml]ì˜ ë°°ì¹˜ê°€ [702] ë°€ë¦¬ì´ˆ ë‚´ì— ì™„ë£Œë˜ì—ˆìŠµë‹ˆë‹¤.
+24-Sep-2025 11:42:55.329 ì •ë³´ [main] org.apache.coyote.AbstractProtocol.start í”„ë¡œí† ì½œ í•¸ë“¤ëŸ¬ ["http-nio-8080"]ì„(ë¥¼) ì‹œì‘í•©ë‹ˆë‹¤.
+24-Sep-2025 11:42:55.506 ì •ë³´ [main] org.apache.catalina.startup.Catalina.start ì„œë²„ê°€ [968] ë°€ë¦¬ì´ˆ ë‚´ì— ì‹œì‘ë˜ì—ˆìŠµë‹ˆë‹¤.
+24-Sep-2025 11:43:39.632 ì •ë³´ [Thread-1] org.apache.coyote.AbstractProtocol.pause í”„ë¡œí† ì½œ í•¸ë“¤ëŸ¬ ["http-nio-8080"]ì„(ë¥¼) ì¼ì‹œ ì •ì§€ ì¤‘
+24-Sep-2025 11:43:39.872 ì •ë³´ [Thread-1] org.apache.catalina.core.StandardService.stopInternal ì„œë¹„ìŠ¤ [Catalina]ì„(ë¥¼) ì¤‘ì§€ì‹œí‚µë‹ˆë‹¤.
+24-Sep-2025 11:43:39.890 ì •ë³´ [Thread-1] org.apache.coyote.AbstractProtocol.stop í”„ë¡œí† ì½œ í•¸ë“¤ëŸ¬ ["http-nio-8080"]ì„(ë¥¼) ì¤‘ì§€ì‹œí‚µë‹ˆë‹¤.
+24-Sep-2025 11:43:39.901 ì •ë³´ [Thread-1] org.apache.coyote.AbstractProtocol.destroy í”„ë¡œí† ì½œ í•¸ë“¤ëŸ¬ ["http-nio-8080"]ì„(ë¥¼) ì†Œë©¸ì‹œí‚µë‹ˆë‹¤.
+24-Sep-2025 11:43:41.861 ì •ë³´ [main] org.apache.catalina.startup.VersionLoggerListener.log ì„œë²„ ë²„ì „ ì´ë¦„:    Apache Tomcat/9.0.109
+24-Sep-2025 11:43:41.867 ì •ë³´ [main] org.apache.catalina.startup.VersionLoggerListener.log Server ë¹Œë“œ ì‹œê°:  Sep 1 2025 12:15:33 UTC
+24-Sep-2025 11:43:41.867 ì •ë³´ [main] org.apache.catalina.startup.VersionLoggerListener.log Server ë²„ì „ ë²ˆí˜¸:  9.0.109.0
+24-Sep-2025 11:43:41.867 ì •ë³´ [main] org.apache.catalina.startup.VersionLoggerListener.log ìš´ì˜ì²´ì œ ì´ë¦„:     Windows 10
+24-Sep-2025 11:43:41.867 ì •ë³´ [main] org.apache.catalina.startup.VersionLoggerListener.log ìš´ì˜ì²´ì œ ë²„ì „:     10.0
+24-Sep-2025 11:43:41.868 ì •ë³´ [main] org.apache.catalina.startup.VersionLoggerListener.log ì•„í‚¤í…ì²˜:          amd64
+24-Sep-2025 11:43:41.868 ì •ë³´ [main] org.apache.catalina.startup.VersionLoggerListener.log ìë°” í™ˆ:           C:\Program Files\Eclipse Adoptium\jdk-17.0.16.8-hotspot
+24-Sep-2025 11:43:41.868 ì •ë³´ [main] org.apache.catalina.startup.VersionLoggerListener.log JVM ë²„ì „:          17.0.16+8
+24-Sep-2025 11:43:41.868 ì •ë³´ [main] org.apache.catalina.startup.VersionLoggerListener.log JVM ë²¤ë”:          Eclipse Adoptium
+24-Sep-2025 11:43:41.868 ì •ë³´ [main] org.apache.catalina.startup.VersionLoggerListener.log CATALINA_BASE:     C:\dev\workspace\jsp_webapp\src\main\webapp
+24-Sep-2025 11:43:41.868 ì •ë³´ [main] org.apache.catalina.startup.VersionLoggerListener.log CATALINA_HOME:     C:\dev\apache-tomcat-9.0.109
+24-Sep-2025 11:43:41.880 ì •ë³´ [main] org.apache.catalina.startup.VersionLoggerListener.log ëª…ë ¹ í–‰ ì•„ê·œë¨¼íŠ¸:  --add-opens=java.base/java.lang=ALL-UNNAMED
+24-Sep-2025 11:43:41.880 ì •ë³´ [main] org.apache.catalina.startup.VersionLoggerListener.log ëª…ë ¹ í–‰ ì•„ê·œë¨¼íŠ¸:  --add-opens=java.base/java.io=ALL-UNNAMED
+24-Sep-2025 11:43:41.882 ì •ë³´ [main] org.apache.catalina.startup.VersionLoggerListener.log ëª…ë ¹ í–‰ ì•„ê·œë¨¼íŠ¸:  --add-opens=java.base/java.util=ALL-UNNAMED
+24-Sep-2025 11:43:41.882 ì •ë³´ [main] org.apache.catalina.startup.VersionLoggerListener.log ëª…ë ¹ í–‰ ì•„ê·œë¨¼íŠ¸:  --add-opens=java.base/java.util.concurrent=ALL-UNNAMED
+24-Sep-2025 11:43:41.882 ì •ë³´ [main] org.apache.catalina.startup.VersionLoggerListener.log ëª…ë ¹ í–‰ ì•„ê·œë¨¼íŠ¸:  --add-opens=java.rmi/sun.rmi.transport=ALL-UNNAMED
+24-Sep-2025 11:43:41.883 ì •ë³´ [main] org.apache.catalina.startup.VersionLoggerListener.log ëª…ë ¹ í–‰ ì•„ê·œë¨¼íŠ¸:  -Dconsole.encoding=UTF-8
+24-Sep-2025 11:43:41.884 ì •ë³´ [main] org.apache.catalina.startup.VersionLoggerListener.log ëª…ë ¹ í–‰ ì•„ê·œë¨¼íŠ¸:  -Djava.util.logging.config.file=C:\dev\apache-tomcat-9.0.109\conf\logging.properties
+24-Sep-2025 11:43:41.884 ì •ë³´ [main] org.apache.catalina.startup.VersionLoggerListener.log ëª…ë ¹ í–‰ ì•„ê·œë¨¼íŠ¸:  -Dsun.stdout.encoding=UTF-8
+24-Sep-2025 11:43:41.884 ì •ë³´ [main] org.apache.catalina.startup.VersionLoggerListener.log ëª…ë ¹ í–‰ ì•„ê·œë¨¼íŠ¸:  -Dsun.stderr.encoding=UTF-8
+24-Sep-2025 11:43:41.885 ì •ë³´ [main] org.apache.catalina.startup.VersionLoggerListener.log ëª…ë ¹ í–‰ ì•„ê·œë¨¼íŠ¸:  -Dcatalina.home=C:\dev\apache-tomcat-9.0.109
+24-Sep-2025 11:43:41.885 ì •ë³´ [main] org.apache.catalina.startup.VersionLoggerListener.log ëª…ë ¹ í–‰ ì•„ê·œë¨¼íŠ¸:  -Dcatalina.base=C:\dev\workspace\jsp_webapp\src\main\webapp
+24-Sep-2025 11:43:41.885 ì •ë³´ [main] org.apache.catalina.startup.VersionLoggerListener.log ëª…ë ¹ í–‰ ì•„ê·œë¨¼íŠ¸:  -Djava.io.tmpdir=C:\dev\workspace\jsp_webapp\src\main\webapp\temp
+24-Sep-2025 11:43:41.885 ì •ë³´ [main] org.apache.catalina.startup.VersionLoggerListener.log ëª…ë ¹ í–‰ ì•„ê·œë¨¼íŠ¸:  -Djava.util.logging.manager=org.apache.juli.ClassLoaderLogManager
+24-Sep-2025 11:43:41.885 ì •ë³´ [main] org.apache.catalina.startup.VersionLoggerListener.log ëª…ë ¹ í–‰ ì•„ê·œë¨¼íŠ¸:  -javaagent:C:\Program Files\JetBrains\IntelliJ IDEA Community Edition 2025.2.2\lib\idea_rt.jar=56964
+24-Sep-2025 11:43:41.886 ì •ë³´ [main] org.apache.catalina.startup.VersionLoggerListener.log ëª…ë ¹ í–‰ ì•„ê·œë¨¼íŠ¸:  -Dfile.encoding=UTF-8
+24-Sep-2025 11:43:41.890 ì •ë³´ [main] org.apache.catalina.core.AprLifecycleListener.lifecycleEvent APR ë²„ì „ [1.7.4]ì„(ë¥¼) ì‚¬ìš©í•œ, APR ê¸°ë°˜ Apache Tomcat Native ë¼ì´ë¸ŒëŸ¬ë¦¬ [1.3.1]ì„(ë¥¼) ë¡œë“œí–ˆìŠµë‹ˆë‹¤.
+24-Sep-2025 11:43:41.890 ì •ë³´ [main] org.apache.catalina.core.AprLifecycleListener.lifecycleEvent APR ìš©ëŸ‰ì •ë³´ë“¤: IPv6 [true], sendfile [true], accept filters [false], random [true], UDS [true].
+24-Sep-2025 11:43:41.891 ì •ë³´ [main] org.apache.catalina.core.AprLifecycleListener.lifecycleEvent APR/OpenSSL ì„¤ì •: useAprConnector [false], useOpenSSL [true]
+24-Sep-2025 11:43:41.902 ì •ë³´ [main] org.apache.catalina.core.AprLifecycleListener.initializeSSL OpenSSLì´ ì„±ê³µì ìœ¼ë¡œ ì´ˆê¸°í™”ë˜ì—ˆìŠµë‹ˆë‹¤: [OpenSSL 3.0.14 4 Jun 2024]
+24-Sep-2025 11:43:42.275 ì •ë³´ [main] org.apache.coyote.AbstractProtocol.init í”„ë¡œí† ì½œ í•¸ë“¤ëŸ¬ ["http-nio-8080"]ì„(ë¥¼) ì´ˆê¸°í™”í•©ë‹ˆë‹¤.
+24-Sep-2025 11:43:42.307 ì •ë³´ [main] org.apache.catalina.startup.Catalina.load [796] ë°€ë¦¬ì´ˆ ë‚´ì— ì„œë²„ê°€ ì´ˆê¸°í™”ë˜ì—ˆìŠµë‹ˆë‹¤.
+24-Sep-2025 11:43:42.369 ì •ë³´ [main] org.apache.catalina.core.StandardService.startInternal ì„œë¹„ìŠ¤ [Catalina]ì„(ë¥¼) ì‹œì‘í•©ë‹ˆë‹¤.
+24-Sep-2025 11:43:42.369 ì •ë³´ [main] org.apache.catalina.core.StandardEngine.startInternal ì„œë²„ ì—”ì§„ì„ ì‹œì‘í•©ë‹ˆë‹¤: [Apache Tomcat/9.0.109]
+24-Sep-2025 11:43:42.380 ì •ë³´ [main] org.apache.catalina.startup.HostConfig.deployDescriptor ë°°ì¹˜ descriptor [C:\dev\workspace\jsp_webapp\src\main\webapp\conf\Catalina\localhost\ROOT.xml]ì„(ë¥¼) ë°°ì¹˜í•©ë‹ˆë‹¤.
+24-Sep-2025 11:43:43.076 ê²½ê³  [main] org.apache.catalina.util.SessionIdGeneratorBase.createSecureRandom [SHA1PRNG] ì•Œê³ ë¦¬ì¦˜ì„ ì‚¬ìš©í•˜ì—¬, ì„¸ì…˜ IDë¥¼ ìƒì„±í•˜ê¸° ìœ„í•œ SecureRandom ê°ì²´ë¥¼ ìƒì„±í•˜ëŠ”ë°, [116] ë°€ë¦¬ì´ˆê°€ ì†Œìš”ëìŠµë‹ˆë‹¤.
+24-Sep-2025 11:43:43.121 ì •ë³´ [main] org.apache.catalina.startup.HostConfig.deployDescriptor ë°°ì¹˜ descriptor [C:\dev\workspace\jsp_webapp\src\main\webapp\conf\Catalina\localhost\ROOT.xml]ì˜ ë°°ì¹˜ê°€ [741] ë°€ë¦¬ì´ˆ ë‚´ì— ì™„ë£Œë˜ì—ˆìŠµë‹ˆë‹¤.
+24-Sep-2025 11:43:43.143 ì •ë³´ [main] org.apache.coyote.AbstractProtocol.start í”„ë¡œí† ì½œ í•¸ë“¤ëŸ¬ ["http-nio-8080"]ì„(ë¥¼) ì‹œì‘í•©ë‹ˆë‹¤.
+24-Sep-2025 11:43:43.280 ì •ë³´ [main] org.apache.catalina.startup.Catalina.start ì„œë²„ê°€ [972] ë°€ë¦¬ì´ˆ ë‚´ì— ì‹œì‘ë˜ì—ˆìŠµë‹ˆë‹¤.
+24-Sep-2025 12:06:40.407 ì •ë³´ [Thread-1] org.apache.coyote.AbstractProtocol.pause í”„ë¡œí† ì½œ í•¸ë“¤ëŸ¬ ["http-nio-8080"]ì„(ë¥¼) ì¼ì‹œ ì •ì§€ ì¤‘
+24-Sep-2025 12:06:40.667 ì •ë³´ [Thread-1] org.apache.catalina.core.StandardService.stopInternal ì„œë¹„ìŠ¤ [Catalina]ì„(ë¥¼) ì¤‘ì§€ì‹œí‚µë‹ˆë‹¤.
+24-Sep-2025 12:06:40.682 ì •ë³´ [Thread-1] org.apache.coyote.AbstractProtocol.stop í”„ë¡œí† ì½œ í•¸ë“¤ëŸ¬ ["http-nio-8080"]ì„(ë¥¼) ì¤‘ì§€ì‹œí‚µë‹ˆë‹¤.
+24-Sep-2025 12:06:40.700 ì •ë³´ [Thread-1] org.apache.coyote.AbstractProtocol.destroy í”„ë¡œí† ì½œ í•¸ë“¤ëŸ¬ ["http-nio-8080"]ì„(ë¥¼) ì†Œë©¸ì‹œí‚µë‹ˆë‹¤.
+24-Sep-2025 12:06:46.730 ì •ë³´ [main] org.apache.catalina.startup.VersionLoggerListener.log ì„œë²„ ë²„ì „ ì´ë¦„:    Apache Tomcat/9.0.109
+24-Sep-2025 12:06:46.735 ì •ë³´ [main] org.apache.catalina.startup.VersionLoggerListener.log Server ë¹Œë“œ ì‹œê°:  Sep 1 2025 12:15:33 UTC
+24-Sep-2025 12:06:46.735 ì •ë³´ [main] org.apache.catalina.startup.VersionLoggerListener.log Server ë²„ì „ ë²ˆí˜¸:  9.0.109.0
+24-Sep-2025 12:06:46.736 ì •ë³´ [main] org.apache.catalina.startup.VersionLoggerListener.log ìš´ì˜ì²´ì œ ì´ë¦„:     Windows 10
+24-Sep-2025 12:06:46.736 ì •ë³´ [main] org.apache.catalina.startup.VersionLoggerListener.log ìš´ì˜ì²´ì œ ë²„ì „:     10.0
+24-Sep-2025 12:06:46.736 ì •ë³´ [main] org.apache.catalina.startup.VersionLoggerListener.log ì•„í‚¤í…ì²˜:          amd64
+24-Sep-2025 12:06:46.736 ì •ë³´ [main] org.apache.catalina.startup.VersionLoggerListener.log ìë°” í™ˆ:           C:\Program Files\Eclipse Adoptium\jdk-17.0.16.8-hotspot
+24-Sep-2025 12:06:46.736 ì •ë³´ [main] org.apache.catalina.startup.VersionLoggerListener.log JVM ë²„ì „:          17.0.16+8
+24-Sep-2025 12:06:46.737 ì •ë³´ [main] org.apache.catalina.startup.VersionLoggerListener.log JVM ë²¤ë”:          Eclipse Adoptium
+24-Sep-2025 12:06:46.737 ì •ë³´ [main] org.apache.catalina.startup.VersionLoggerListener.log CATALINA_BASE:     C:\dev\workspace\jsp_webapp\src\main\webapp
+24-Sep-2025 12:06:46.737 ì •ë³´ [main] org.apache.catalina.startup.VersionLoggerListener.log CATALINA_HOME:     C:\dev\apache-tomcat-9.0.109
+24-Sep-2025 12:06:46.749 ì •ë³´ [main] org.apache.catalina.startup.VersionLoggerListener.log ëª…ë ¹ í–‰ ì•„ê·œë¨¼íŠ¸:  --add-opens=java.base/java.lang=ALL-UNNAMED
+24-Sep-2025 12:06:46.750 ì •ë³´ [main] org.apache.catalina.startup.VersionLoggerListener.log ëª…ë ¹ í–‰ ì•„ê·œë¨¼íŠ¸:  --add-opens=java.base/java.io=ALL-UNNAMED
+24-Sep-2025 12:06:46.750 ì •ë³´ [main] org.apache.catalina.startup.VersionLoggerListener.log ëª…ë ¹ í–‰ ì•„ê·œë¨¼íŠ¸:  --add-opens=java.base/java.util=ALL-UNNAMED
+24-Sep-2025 12:06:46.750 ì •ë³´ [main] org.apache.catalina.startup.VersionLoggerListener.log ëª…ë ¹ í–‰ ì•„ê·œë¨¼íŠ¸:  --add-opens=java.base/java.util.concurrent=ALL-UNNAMED
+24-Sep-2025 12:06:46.751 ì •ë³´ [main] org.apache.catalina.startup.VersionLoggerListener.log ëª…ë ¹ í–‰ ì•„ê·œë¨¼íŠ¸:  --add-opens=java.rmi/sun.rmi.transport=ALL-UNNAMED
+24-Sep-2025 12:06:46.751 ì •ë³´ [main] org.apache.catalina.startup.VersionLoggerListener.log ëª…ë ¹ í–‰ ì•„ê·œë¨¼íŠ¸:  -Dconsole.encoding=UTF-8
+24-Sep-2025 12:06:46.751 ì •ë³´ [main] org.apache.catalina.startup.VersionLoggerListener.log ëª…ë ¹ í–‰ ì•„ê·œë¨¼íŠ¸:  -Djava.util.logging.config.file=C:\dev\apache-tomcat-9.0.109\conf\logging.properties
+24-Sep-2025 12:06:46.751 ì •ë³´ [main] org.apache.catalina.startup.VersionLoggerListener.log ëª…ë ¹ í–‰ ì•„ê·œë¨¼íŠ¸:  -Dsun.stdout.encoding=UTF-8
+24-Sep-2025 12:06:46.751 ì •ë³´ [main] org.apache.catalina.startup.VersionLoggerListener.log ëª…ë ¹ í–‰ ì•„ê·œë¨¼íŠ¸:  -Dsun.stderr.encoding=UTF-8
+24-Sep-2025 12:06:46.751 ì •ë³´ [main] org.apache.catalina.startup.VersionLoggerListener.log ëª…ë ¹ í–‰ ì•„ê·œë¨¼íŠ¸:  -Dcatalina.home=C:\dev\apache-tomcat-9.0.109
+24-Sep-2025 12:06:46.751 ì •ë³´ [main] org.apache.catalina.startup.VersionLoggerListener.log ëª…ë ¹ í–‰ ì•„ê·œë¨¼íŠ¸:  -Dcatalina.base=C:\dev\workspace\jsp_webapp\src\main\webapp
+24-Sep-2025 12:06:46.752 ì •ë³´ [main] org.apache.catalina.startup.VersionLoggerListener.log ëª…ë ¹ í–‰ ì•„ê·œë¨¼íŠ¸:  -Djava.io.tmpdir=C:\dev\workspace\jsp_webapp\src\main\webapp\temp
+24-Sep-2025 12:06:46.752 ì •ë³´ [main] org.apache.catalina.startup.VersionLoggerListener.log ëª…ë ¹ í–‰ ì•„ê·œë¨¼íŠ¸:  -Djava.util.logging.manager=org.apache.juli.ClassLoaderLogManager
+24-Sep-2025 12:06:46.752 ì •ë³´ [main] org.apache.catalina.startup.VersionLoggerListener.log ëª…ë ¹ í–‰ ì•„ê·œë¨¼íŠ¸:  -javaagent:C:\Program Files\JetBrains\IntelliJ IDEA Community Edition 2025.2.2\lib\idea_rt.jar=57109
+24-Sep-2025 12:06:46.752 ì •ë³´ [main] org.apache.catalina.startup.VersionLoggerListener.log ëª…ë ¹ í–‰ ì•„ê·œë¨¼íŠ¸:  -Dfile.encoding=UTF-8
+24-Sep-2025 12:06:46.890 ì •ë³´ [main] org.apache.catalina.core.AprLifecycleListener.lifecycleEvent APR ë²„ì „ [1.7.4]ì„(ë¥¼) ì‚¬ìš©í•œ, APR ê¸°ë°˜ Apache Tomcat Native ë¼ì´ë¸ŒëŸ¬ë¦¬ [1.3.1]ì„(ë¥¼) ë¡œë“œí–ˆìŠµë‹ˆë‹¤.
+24-Sep-2025 12:06:46.890 ì •ë³´ [main] org.apache.catalina.core.AprLifecycleListener.lifecycleEvent APR ìš©ëŸ‰ì •ë³´ë“¤: IPv6 [true], sendfile [true], accept filters [false], random [true], UDS [true].
+24-Sep-2025 12:06:46.890 ì •ë³´ [main] org.apache.catalina.core.AprLifecycleListener.lifecycleEvent APR/OpenSSL ì„¤ì •: useAprConnector [false], useOpenSSL [true]
+24-Sep-2025 12:06:46.900 ì •ë³´ [main] org.apache.catalina.core.AprLifecycleListener.initializeSSL OpenSSLì´ ì„±ê³µì ìœ¼ë¡œ ì´ˆê¸°í™”ë˜ì—ˆìŠµë‹ˆë‹¤: [OpenSSL 3.0.14 4 Jun 2024]
+24-Sep-2025 12:06:47.263 ì •ë³´ [main] org.apache.coyote.AbstractProtocol.init í”„ë¡œí† ì½œ í•¸ë“¤ëŸ¬ ["http-nio-8080"]ì„(ë¥¼) ì´ˆê¸°í™”í•©ë‹ˆë‹¤.
+24-Sep-2025 12:06:47.287 ì •ë³´ [main] org.apache.catalina.startup.Catalina.load [856] ë°€ë¦¬ì´ˆ ë‚´ì— ì„œë²„ê°€ ì´ˆê¸°í™”ë˜ì—ˆìŠµë‹ˆë‹¤.
+24-Sep-2025 12:06:47.357 ì •ë³´ [main] org.apache.catalina.core.StandardService.startInternal ì„œë¹„ìŠ¤ [Catalina]ì„(ë¥¼) ì‹œì‘í•©ë‹ˆë‹¤.
+24-Sep-2025 12:06:47.358 ì •ë³´ [main] org.apache.catalina.core.StandardEngine.startInternal ì„œë²„ ì—”ì§„ì„ ì‹œì‘í•©ë‹ˆë‹¤: [Apache Tomcat/9.0.109]
+24-Sep-2025 12:06:47.370 ì •ë³´ [main] org.apache.catalina.startup.HostConfig.deployDescriptor ë°°ì¹˜ descriptor [C:\dev\workspace\jsp_webapp\src\main\webapp\conf\Catalina\localhost\ROOT.xml]ì„(ë¥¼) ë°°ì¹˜í•©ë‹ˆë‹¤.
+24-Sep-2025 12:06:48.162 ê²½ê³  [main] org.apache.catalina.util.SessionIdGeneratorBase.createSecureRandom [SHA1PRNG] ì•Œê³ ë¦¬ì¦˜ì„ ì‚¬ìš©í•˜ì—¬, ì„¸ì…˜ IDë¥¼ ìƒì„±í•˜ê¸° ìœ„í•œ SecureRandom ê°ì²´ë¥¼ ìƒì„±í•˜ëŠ”ë°, [107] ë°€ë¦¬ì´ˆê°€ ì†Œìš”ëìŠµë‹ˆë‹¤.
+24-Sep-2025 12:06:48.199 ì •ë³´ [main] org.apache.catalina.startup.HostConfig.deployDescriptor ë°°ì¹˜ descriptor [C:\dev\workspace\jsp_webapp\src\main\webapp\conf\Catalina\localhost\ROOT.xml]ì˜ ë°°ì¹˜ê°€ [828] ë°€ë¦¬ì´ˆ ë‚´ì— ì™„ë£Œë˜ì—ˆìŠµë‹ˆë‹¤.
+24-Sep-2025 12:06:48.204 ì •ë³´ [main] org.apache.coyote.AbstractProtocol.start í”„ë¡œí† ì½œ í•¸ë“¤ëŸ¬ ["http-nio-8080"]ì„(ë¥¼) ì‹œì‘í•©ë‹ˆë‹¤.
+24-Sep-2025 12:06:48.320 ì •ë³´ [main] org.apache.catalina.startup.Catalina.start ì„œë²„ê°€ [1032] ë°€ë¦¬ì´ˆ ë‚´ì— ì‹œì‘ë˜ì—ˆìŠµë‹ˆë‹¤.
+24-Sep-2025 12:18:32.171 ì •ë³´ [Thread-1] org.apache.coyote.AbstractProtocol.pause í”„ë¡œí† ì½œ í•¸ë“¤ëŸ¬ ["http-nio-8080"]ì„(ë¥¼) ì¼ì‹œ ì •ì§€ ì¤‘
+24-Sep-2025 12:18:32.502 ì •ë³´ [Thread-1] org.apache.catalina.core.StandardService.stopInternal ì„œë¹„ìŠ¤ [Catalina]ì„(ë¥¼) ì¤‘ì§€ì‹œí‚µë‹ˆë‹¤.
+24-Sep-2025 12:18:32.529 ì •ë³´ [Thread-1] org.apache.coyote.AbstractProtocol.stop í”„ë¡œí† ì½œ í•¸ë“¤ëŸ¬ ["http-nio-8080"]ì„(ë¥¼) ì¤‘ì§€ì‹œí‚µë‹ˆë‹¤.
+24-Sep-2025 12:18:32.542 ì •ë³´ [Thread-1] org.apache.coyote.AbstractProtocol.destroy í”„ë¡œí† ì½œ í•¸ë“¤ëŸ¬ ["http-nio-8080"]ì„(ë¥¼) ì†Œë©¸ì‹œí‚µë‹ˆë‹¤.
