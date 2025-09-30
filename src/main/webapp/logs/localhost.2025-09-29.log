@@ -1,0 +1,126 @@
+29-Sep-2025 11:23:27.656 정보 [main] org.apache.catalina.core.ApplicationContext.log servlet context 가 시작됨 !!!!!!!!!!!!!!!!!!!!!
+29-Sep-2025 11:23:43.363 정보 [http-nio-8080-exec-1] org.apache.catalina.core.ApplicationContext.log servlet context 속성 추가org.apache.jasper.runtime.JspApplicationContextImpl@6e7f86f5
+29-Sep-2025 11:23:43.431 정보 [http-nio-8080-exec-1] org.apache.catalina.core.ApplicationContext.log servlet context 속성 추가org.apache.jasper.compiler.ELInterpreterFactory$DefaultELInterpreter@18cba251
+29-Sep-2025 11:23:43.433 정보 [http-nio-8080-exec-1] org.apache.catalina.core.ApplicationContext.log servlet context 속성 추가org.apache.jasper.compiler.StringInterpreterFactory$DefaultStringInterpreter@1db35acb
+29-Sep-2025 11:23:44.522 정보 [http-nio-8080-exec-1] org.apache.catalina.core.ApplicationContext.log session 생성됨 : 087A9A7EADA8DFB4B0B01B64812F69CA
+29-Sep-2025 13:42:38.119 정보 [Thread-1] org.apache.catalina.core.ApplicationContext.log servlet context 가 종료됨 !!!!!!!!!!!!!!!!!!!!
+29-Sep-2025 13:42:42.604 정보 [main] org.apache.catalina.core.ApplicationContext.log servlet context 가 시작됨 !!!!!!!!!!!!!!!!!!!!!
+29-Sep-2025 13:42:46.578 정보 [http-nio-8080-exec-1] org.apache.catalina.core.ApplicationContext.log servlet context 속성 추가org.apache.jasper.runtime.JspApplicationContextImpl@10ded1d
+29-Sep-2025 13:42:46.675 정보 [http-nio-8080-exec-1] org.apache.catalina.core.ApplicationContext.log servlet context 속성 추가org.apache.jasper.compiler.ELInterpreterFactory$DefaultELInterpreter@7d26e517
+29-Sep-2025 13:42:46.677 정보 [http-nio-8080-exec-1] org.apache.catalina.core.ApplicationContext.log servlet context 속성 추가org.apache.jasper.compiler.StringInterpreterFactory$DefaultStringInterpreter@808be39
+29-Sep-2025 13:42:47.775 정보 [http-nio-8080-exec-1] org.apache.catalina.core.ApplicationContext.log session 생성됨 : 195CB5E5EB8B0978D28FBA8A37C83302
+29-Sep-2025 13:45:20.259 정보 [Thread-1] org.apache.catalina.core.ApplicationContext.log servlet context 가 종료됨 !!!!!!!!!!!!!!!!!!!!
+29-Sep-2025 13:45:26.599 정보 [main] org.apache.catalina.core.ApplicationContext.log servlet context 가 시작됨 !!!!!!!!!!!!!!!!!!!!!
+29-Sep-2025 13:45:29.673 정보 [http-nio-8080-exec-1] org.apache.catalina.core.ApplicationContext.log servlet context 속성 추가org.apache.jasper.runtime.JspApplicationContextImpl@3b0ef715
+29-Sep-2025 13:45:29.773 정보 [http-nio-8080-exec-1] org.apache.catalina.core.ApplicationContext.log servlet context 속성 추가org.apache.jasper.compiler.ELInterpreterFactory$DefaultELInterpreter@e8bed
+29-Sep-2025 13:45:29.775 정보 [http-nio-8080-exec-1] org.apache.catalina.core.ApplicationContext.log servlet context 속성 추가org.apache.jasper.compiler.StringInterpreterFactory$DefaultStringInterpreter@7d706b31
+29-Sep-2025 14:01:08.928 정보 [Thread-1] org.apache.catalina.core.ApplicationContext.log servlet context 가 종료됨 !!!!!!!!!!!!!!!!!!!!
+29-Sep-2025 14:01:14.195 정보 [main] org.apache.catalina.core.ApplicationContext.log servlet context 가 시작됨 !!!!!!!!!!!!!!!!!!!!!
+29-Sep-2025 14:01:17.163 정보 [http-nio-8080-exec-1] org.apache.catalina.core.ApplicationContext.log servlet context 속성 추가org.apache.jasper.runtime.JspApplicationContextImpl@2893cb22
+29-Sep-2025 14:01:17.239 정보 [http-nio-8080-exec-1] org.apache.catalina.core.ApplicationContext.log servlet context 속성 추가org.apache.jasper.compiler.ELInterpreterFactory$DefaultELInterpreter@17d08583
+29-Sep-2025 14:01:17.243 정보 [http-nio-8080-exec-1] org.apache.catalina.core.ApplicationContext.log servlet context 속성 추가org.apache.jasper.compiler.StringInterpreterFactory$DefaultStringInterpreter@12e0e8b
+29-Sep-2025 14:02:15.743 정보 [http-nio-8080-exec-3] org.apache.catalina.core.ApplicationContext.log 뉴스 등록 중 Exception 발생
+29-Sep-2025 14:40:23.672 정보 [Thread-1] org.apache.catalina.core.ApplicationContext.log servlet context 가 종료됨 !!!!!!!!!!!!!!!!!!!!
+29-Sep-2025 14:40:28.067 정보 [main] org.apache.catalina.core.ApplicationContext.log servlet context 가 시작됨 !!!!!!!!!!!!!!!!!!!!!
+29-Sep-2025 14:40:54.295 정보 [http-nio-8080-exec-1] org.apache.catalina.core.ApplicationContext.log servlet context 속성 추가org.apache.jasper.runtime.JspApplicationContextImpl@330d9188
+29-Sep-2025 14:40:54.368 정보 [http-nio-8080-exec-1] org.apache.catalina.core.ApplicationContext.log servlet context 속성 추가org.apache.jasper.compiler.ELInterpreterFactory$DefaultELInterpreter@1828a886
+29-Sep-2025 14:40:54.370 정보 [http-nio-8080-exec-1] org.apache.catalina.core.ApplicationContext.log servlet context 속성 추가org.apache.jasper.compiler.StringInterpreterFactory$DefaultStringInterpreter@64a4224
+29-Sep-2025 14:41:04.456 정보 [http-nio-8080-exec-2] org.apache.catalina.core.ApplicationContext.log 뉴스 등록 중 Exception 발생
+29-Sep-2025 14:45:57.542 정보 [Thread-1] org.apache.catalina.core.ApplicationContext.log servlet context 가 종료됨 !!!!!!!!!!!!!!!!!!!!
+29-Sep-2025 14:46:03.346 정보 [main] org.apache.catalina.core.ApplicationContext.log servlet context 가 시작됨 !!!!!!!!!!!!!!!!!!!!!
+29-Sep-2025 14:46:11.473 정보 [http-nio-8080-exec-1] org.apache.catalina.core.ApplicationContext.log servlet context 속성 추가org.apache.jasper.runtime.JspApplicationContextImpl@34913bc5
+29-Sep-2025 14:46:11.557 정보 [http-nio-8080-exec-1] org.apache.catalina.core.ApplicationContext.log servlet context 속성 추가org.apache.jasper.compiler.ELInterpreterFactory$DefaultELInterpreter@577bb63c
+29-Sep-2025 14:46:11.558 정보 [http-nio-8080-exec-1] org.apache.catalina.core.ApplicationContext.log servlet context 속성 추가org.apache.jasper.compiler.StringInterpreterFactory$DefaultStringInterpreter@45996cb1
+29-Sep-2025 14:46:23.358 정보 [http-nio-8080-exec-2] org.apache.catalina.core.ApplicationContext.log 뉴스 등록 중 Exception 발생
+29-Sep-2025 14:47:48.499 정보 [Thread-1] org.apache.catalina.core.ApplicationContext.log servlet context 가 종료됨 !!!!!!!!!!!!!!!!!!!!
+29-Sep-2025 14:47:53.909 정보 [main] org.apache.catalina.core.ApplicationContext.log servlet context 가 시작됨 !!!!!!!!!!!!!!!!!!!!!
+29-Sep-2025 14:48:01.971 정보 [http-nio-8080-exec-1] org.apache.catalina.core.ApplicationContext.log servlet context 속성 추가org.apache.jasper.runtime.JspApplicationContextImpl@7867fa1b
+29-Sep-2025 14:48:02.036 정보 [http-nio-8080-exec-1] org.apache.catalina.core.ApplicationContext.log servlet context 속성 추가org.apache.jasper.compiler.ELInterpreterFactory$DefaultELInterpreter@234b9055
+29-Sep-2025 14:48:02.037 정보 [http-nio-8080-exec-1] org.apache.catalina.core.ApplicationContext.log servlet context 속성 추가org.apache.jasper.compiler.StringInterpreterFactory$DefaultStringInterpreter@472565d0
+29-Sep-2025 14:48:31.313 정보 [http-nio-8080-exec-3] org.apache.catalina.core.ApplicationContext.log 뉴스 등록 중 Exception 발생
+29-Sep-2025 14:51:28.084 정보 [Thread-1] org.apache.catalina.core.ApplicationContext.log servlet context 가 종료됨 !!!!!!!!!!!!!!!!!!!!
+29-Sep-2025 14:51:35.205 정보 [main] org.apache.catalina.core.ApplicationContext.log servlet context 가 시작됨 !!!!!!!!!!!!!!!!!!!!!
+29-Sep-2025 14:51:37.479 정보 [http-nio-8080-exec-1] org.apache.catalina.core.ApplicationContext.log servlet context 속성 추가org.apache.jasper.runtime.JspApplicationContextImpl@6ea7648
+29-Sep-2025 14:51:37.567 정보 [http-nio-8080-exec-1] org.apache.catalina.core.ApplicationContext.log servlet context 속성 추가org.apache.jasper.compiler.ELInterpreterFactory$DefaultELInterpreter@12d95da1
+29-Sep-2025 14:51:37.569 정보 [http-nio-8080-exec-1] org.apache.catalina.core.ApplicationContext.log servlet context 속성 추가org.apache.jasper.compiler.StringInterpreterFactory$DefaultStringInterpreter@1657134f
+29-Sep-2025 14:53:12.341 정보 [Thread-1] org.apache.catalina.core.ApplicationContext.log servlet context 가 종료됨 !!!!!!!!!!!!!!!!!!!!
+29-Sep-2025 14:53:18.646 정보 [main] org.apache.catalina.core.ApplicationContext.log servlet context 가 시작됨 !!!!!!!!!!!!!!!!!!!!!
+29-Sep-2025 14:53:21.004 정보 [http-nio-8080-exec-1] org.apache.catalina.core.ApplicationContext.log servlet context 속성 추가org.apache.jasper.runtime.JspApplicationContextImpl@34913bc5
+29-Sep-2025 14:53:21.076 정보 [http-nio-8080-exec-1] org.apache.catalina.core.ApplicationContext.log servlet context 속성 추가org.apache.jasper.compiler.ELInterpreterFactory$DefaultELInterpreter@577bb63c
+29-Sep-2025 14:53:21.081 정보 [http-nio-8080-exec-1] org.apache.catalina.core.ApplicationContext.log servlet context 속성 추가org.apache.jasper.compiler.StringInterpreterFactory$DefaultStringInterpreter@45996cb1
+29-Sep-2025 14:56:55.811 정보 [Thread-1] org.apache.catalina.core.ApplicationContext.log servlet context 가 종료됨 !!!!!!!!!!!!!!!!!!!!
+29-Sep-2025 14:57:01.010 정보 [main] org.apache.catalina.core.ApplicationContext.log servlet context 가 시작됨 !!!!!!!!!!!!!!!!!!!!!
+29-Sep-2025 14:57:06.201 정보 [http-nio-8080-exec-1] org.apache.catalina.core.ApplicationContext.log servlet context 속성 추가org.apache.jasper.runtime.JspApplicationContextImpl@39252601
+29-Sep-2025 14:57:06.279 정보 [http-nio-8080-exec-1] org.apache.catalina.core.ApplicationContext.log servlet context 속성 추가org.apache.jasper.compiler.ELInterpreterFactory$DefaultELInterpreter@103e2991
+29-Sep-2025 14:57:06.280 정보 [http-nio-8080-exec-1] org.apache.catalina.core.ApplicationContext.log servlet context 속성 추가org.apache.jasper.compiler.StringInterpreterFactory$DefaultStringInterpreter@4db3088a
+29-Sep-2025 15:05:13.908 정보 [Thread-1] org.apache.catalina.core.ApplicationContext.log servlet context 가 종료됨 !!!!!!!!!!!!!!!!!!!!
+29-Sep-2025 15:05:20.705 정보 [main] org.apache.catalina.core.ApplicationContext.log servlet context 가 시작됨 !!!!!!!!!!!!!!!!!!!!!
+29-Sep-2025 15:05:23.469 정보 [http-nio-8080-exec-1] org.apache.catalina.core.ApplicationContext.log servlet context 속성 추가org.apache.jasper.runtime.JspApplicationContextImpl@66be1b6a
+29-Sep-2025 15:05:23.555 정보 [http-nio-8080-exec-1] org.apache.catalina.core.ApplicationContext.log servlet context 속성 추가org.apache.jasper.compiler.ELInterpreterFactory$DefaultELInterpreter@2bf84820
+29-Sep-2025 15:05:23.557 정보 [http-nio-8080-exec-1] org.apache.catalina.core.ApplicationContext.log servlet context 속성 추가org.apache.jasper.compiler.StringInterpreterFactory$DefaultStringInterpreter@49a7a794
+29-Sep-2025 15:32:30.258 정보 [Thread-1] org.apache.catalina.core.ApplicationContext.log servlet context 가 종료됨 !!!!!!!!!!!!!!!!!!!!
+29-Sep-2025 15:32:35.744 정보 [main] org.apache.catalina.core.ApplicationContext.log servlet context 가 시작됨 !!!!!!!!!!!!!!!!!!!!!
+29-Sep-2025 15:32:44.647 정보 [http-nio-8080-exec-1] org.apache.catalina.core.ApplicationContext.log servlet context 속성 추가org.apache.jasper.runtime.JspApplicationContextImpl@425f2a3e
+29-Sep-2025 15:32:44.728 정보 [http-nio-8080-exec-1] org.apache.catalina.core.ApplicationContext.log servlet context 속성 추가org.apache.jasper.compiler.ELInterpreterFactory$DefaultELInterpreter@5536de88
+29-Sep-2025 15:32:44.729 정보 [http-nio-8080-exec-1] org.apache.catalina.core.ApplicationContext.log servlet context 속성 추가org.apache.jasper.compiler.StringInterpreterFactory$DefaultStringInterpreter@3c189473
+29-Sep-2025 15:37:14.439 정보 [Thread-1] org.apache.catalina.core.ApplicationContext.log servlet context 가 종료됨 !!!!!!!!!!!!!!!!!!!!
+29-Sep-2025 15:37:20.735 정보 [main] org.apache.catalina.core.ApplicationContext.log servlet context 가 시작됨 !!!!!!!!!!!!!!!!!!!!!
+29-Sep-2025 15:37:23.872 정보 [http-nio-8080-exec-1] org.apache.catalina.core.ApplicationContext.log servlet context 속성 추가org.apache.jasper.runtime.JspApplicationContextImpl@50b4e939
+29-Sep-2025 15:37:23.963 정보 [http-nio-8080-exec-1] org.apache.catalina.core.ApplicationContext.log servlet context 속성 추가org.apache.jasper.compiler.ELInterpreterFactory$DefaultELInterpreter@17d27e5f
+29-Sep-2025 15:37:23.964 정보 [http-nio-8080-exec-1] org.apache.catalina.core.ApplicationContext.log servlet context 속성 추가org.apache.jasper.compiler.StringInterpreterFactory$DefaultStringInterpreter@a33afd5
+29-Sep-2025 15:45:33.363 정보 [Thread-1] org.apache.catalina.core.ApplicationContext.log servlet context 가 종료됨 !!!!!!!!!!!!!!!!!!!!
+29-Sep-2025 15:45:38.590 정보 [main] org.apache.catalina.core.ApplicationContext.log servlet context 가 시작됨 !!!!!!!!!!!!!!!!!!!!!
+29-Sep-2025 15:45:42.508 정보 [http-nio-8080-exec-1] org.apache.catalina.core.ApplicationContext.log servlet context 속성 추가org.apache.jasper.runtime.JspApplicationContextImpl@66be1b6a
+29-Sep-2025 15:45:42.624 정보 [http-nio-8080-exec-1] org.apache.catalina.core.ApplicationContext.log servlet context 속성 추가org.apache.jasper.compiler.ELInterpreterFactory$DefaultELInterpreter@5536de88
+29-Sep-2025 15:45:42.626 정보 [http-nio-8080-exec-1] org.apache.catalina.core.ApplicationContext.log servlet context 속성 추가org.apache.jasper.compiler.StringInterpreterFactory$DefaultStringInterpreter@3c189473
+29-Sep-2025 15:45:56.121 정보 [http-nio-8080-exec-3] org.apache.catalina.core.ApplicationContext.log 뉴스 등록 중 Exception 발생
+29-Sep-2025 15:46:23.563 정보 [Thread-1] org.apache.catalina.core.ApplicationContext.log servlet context 가 종료됨 !!!!!!!!!!!!!!!!!!!!
+29-Sep-2025 15:46:30.352 정보 [main] org.apache.catalina.core.ApplicationContext.log servlet context 가 시작됨 !!!!!!!!!!!!!!!!!!!!!
+29-Sep-2025 15:46:37.616 정보 [http-nio-8080-exec-2] org.apache.catalina.core.ApplicationContext.log servlet context 속성 추가org.apache.jasper.runtime.JspApplicationContextImpl@4d70375a
+29-Sep-2025 15:46:37.691 정보 [http-nio-8080-exec-2] org.apache.catalina.core.ApplicationContext.log servlet context 속성 추가org.apache.jasper.compiler.ELInterpreterFactory$DefaultELInterpreter@5e0cdab4
+29-Sep-2025 15:46:37.693 정보 [http-nio-8080-exec-2] org.apache.catalina.core.ApplicationContext.log servlet context 속성 추가org.apache.jasper.compiler.StringInterpreterFactory$DefaultStringInterpreter@3f0b83d2
+29-Sep-2025 15:46:51.300 정보 [http-nio-8080-exec-1] org.apache.catalina.core.ApplicationContext.log 뉴스 등록 중 Exception 발생
+29-Sep-2025 15:48:02.833 정보 [Thread-1] org.apache.catalina.core.ApplicationContext.log servlet context 가 종료됨 !!!!!!!!!!!!!!!!!!!!
+29-Sep-2025 15:48:09.199 정보 [main] org.apache.catalina.core.ApplicationContext.log servlet context 가 시작됨 !!!!!!!!!!!!!!!!!!!!!
+29-Sep-2025 15:48:14.699 정보 [http-nio-8080-exec-1] org.apache.catalina.core.ApplicationContext.log servlet context 속성 추가org.apache.jasper.runtime.JspApplicationContextImpl@a8303cb
+29-Sep-2025 15:48:14.774 정보 [http-nio-8080-exec-1] org.apache.catalina.core.ApplicationContext.log servlet context 속성 추가org.apache.jasper.compiler.ELInterpreterFactory$DefaultELInterpreter@2ac54e36
+29-Sep-2025 15:48:14.777 정보 [http-nio-8080-exec-1] org.apache.catalina.core.ApplicationContext.log servlet context 속성 추가org.apache.jasper.compiler.StringInterpreterFactory$DefaultStringInterpreter@7e108ece
+29-Sep-2025 15:48:29.202 정보 [http-nio-8080-exec-2] org.apache.catalina.core.ApplicationContext.log 뉴스 등록 중 Exception 발생
+29-Sep-2025 15:48:52.718 정보 [Thread-1] org.apache.catalina.core.ApplicationContext.log servlet context 가 종료됨 !!!!!!!!!!!!!!!!!!!!
+29-Sep-2025 15:49:00.251 정보 [main] org.apache.catalina.core.ApplicationContext.log servlet context 가 시작됨 !!!!!!!!!!!!!!!!!!!!!
+29-Sep-2025 15:49:03.809 정보 [http-nio-8080-exec-1] org.apache.catalina.core.ApplicationContext.log servlet context 속성 추가org.apache.jasper.runtime.JspApplicationContextImpl@389a516b
+29-Sep-2025 15:49:03.892 정보 [http-nio-8080-exec-1] org.apache.catalina.core.ApplicationContext.log servlet context 속성 추가org.apache.jasper.compiler.ELInterpreterFactory$DefaultELInterpreter@2ac54e36
+29-Sep-2025 15:49:03.893 정보 [http-nio-8080-exec-1] org.apache.catalina.core.ApplicationContext.log servlet context 속성 추가org.apache.jasper.compiler.StringInterpreterFactory$DefaultStringInterpreter@7e108ece
+29-Sep-2025 15:49:15.634 정보 [http-nio-8080-exec-2] org.apache.catalina.core.ApplicationContext.log 뉴스 등록 중 Exception 발생
+29-Sep-2025 15:57:38.474 정보 [Thread-1] org.apache.catalina.core.ApplicationContext.log servlet context 가 종료됨 !!!!!!!!!!!!!!!!!!!!
+29-Sep-2025 15:57:44.401 정보 [main] org.apache.catalina.core.ApplicationContext.log servlet context 가 시작됨 !!!!!!!!!!!!!!!!!!!!!
+29-Sep-2025 15:57:48.215 정보 [http-nio-8080-exec-1] org.apache.catalina.core.ApplicationContext.log servlet context 속성 추가org.apache.jasper.runtime.JspApplicationContextImpl@63480ace
+29-Sep-2025 15:57:48.334 정보 [http-nio-8080-exec-1] org.apache.catalina.core.ApplicationContext.log servlet context 속성 추가org.apache.jasper.compiler.ELInterpreterFactory$DefaultELInterpreter@2ee5a270
+29-Sep-2025 15:57:48.335 정보 [http-nio-8080-exec-1] org.apache.catalina.core.ApplicationContext.log servlet context 속성 추가org.apache.jasper.compiler.StringInterpreterFactory$DefaultStringInterpreter@3c04457e
+29-Sep-2025 15:59:19.241 정보 [Thread-1] org.apache.catalina.core.ApplicationContext.log servlet context 가 종료됨 !!!!!!!!!!!!!!!!!!!!
+29-Sep-2025 15:59:23.607 정보 [main] org.apache.catalina.core.ApplicationContext.log servlet context 가 시작됨 !!!!!!!!!!!!!!!!!!!!!
+29-Sep-2025 15:59:28.232 정보 [http-nio-8080-exec-1] org.apache.catalina.core.ApplicationContext.log servlet context 속성 추가org.apache.jasper.runtime.JspApplicationContextImpl@762e4e95
+29-Sep-2025 15:59:28.299 정보 [http-nio-8080-exec-1] org.apache.catalina.core.ApplicationContext.log servlet context 속성 추가org.apache.jasper.compiler.ELInterpreterFactory$DefaultELInterpreter@2ee5a270
+29-Sep-2025 15:59:28.300 정보 [http-nio-8080-exec-1] org.apache.catalina.core.ApplicationContext.log servlet context 속성 추가org.apache.jasper.compiler.StringInterpreterFactory$DefaultStringInterpreter@3c04457e
+29-Sep-2025 16:04:05.155 정보 [Thread-1] org.apache.catalina.core.ApplicationContext.log servlet context 가 종료됨 !!!!!!!!!!!!!!!!!!!!
+29-Sep-2025 16:04:11.796 정보 [main] org.apache.catalina.core.ApplicationContext.log servlet context 가 시작됨 !!!!!!!!!!!!!!!!!!!!!
+29-Sep-2025 16:04:22.242 정보 [http-nio-8080-exec-1] org.apache.catalina.core.ApplicationContext.log servlet context 속성 추가org.apache.jasper.runtime.JspApplicationContextImpl@6453cc77
+29-Sep-2025 16:04:22.318 정보 [http-nio-8080-exec-1] org.apache.catalina.core.ApplicationContext.log servlet context 속성 추가org.apache.jasper.compiler.ELInterpreterFactory$DefaultELInterpreter@205a34b5
+29-Sep-2025 16:04:22.320 정보 [http-nio-8080-exec-1] org.apache.catalina.core.ApplicationContext.log servlet context 속성 추가org.apache.jasper.compiler.StringInterpreterFactory$DefaultStringInterpreter@55bc4b1a
+29-Sep-2025 16:31:50.505 정보 [Thread-1] org.apache.catalina.core.ApplicationContext.log servlet context 가 종료됨 !!!!!!!!!!!!!!!!!!!!
+29-Sep-2025 16:31:56.713 정보 [main] org.apache.catalina.core.ApplicationContext.log servlet context 가 시작됨 !!!!!!!!!!!!!!!!!!!!!
+29-Sep-2025 16:31:59.947 정보 [http-nio-8080-exec-1] org.apache.catalina.core.ApplicationContext.log servlet context 속성 추가org.apache.jasper.runtime.JspApplicationContextImpl@379781e
+29-Sep-2025 16:32:00.028 정보 [http-nio-8080-exec-1] org.apache.catalina.core.ApplicationContext.log servlet context 속성 추가org.apache.jasper.compiler.ELInterpreterFactory$DefaultELInterpreter@49412a3b
+29-Sep-2025 16:32:00.030 정보 [http-nio-8080-exec-1] org.apache.catalina.core.ApplicationContext.log servlet context 속성 추가org.apache.jasper.compiler.StringInterpreterFactory$DefaultStringInterpreter@58e00566
+29-Sep-2025 16:32:36.357 정보 [Thread-1] org.apache.catalina.core.ApplicationContext.log servlet context 가 종료됨 !!!!!!!!!!!!!!!!!!!!
+29-Sep-2025 16:32:40.882 정보 [main] org.apache.catalina.core.ApplicationContext.log servlet context 가 시작됨 !!!!!!!!!!!!!!!!!!!!!
+29-Sep-2025 16:32:44.308 정보 [http-nio-8080-exec-1] org.apache.catalina.core.ApplicationContext.log servlet context 속성 추가org.apache.jasper.runtime.JspApplicationContextImpl@10a29384
+29-Sep-2025 16:32:44.384 정보 [http-nio-8080-exec-1] org.apache.catalina.core.ApplicationContext.log servlet context 속성 추가org.apache.jasper.compiler.ELInterpreterFactory$DefaultELInterpreter@5cbc814e
+29-Sep-2025 16:32:44.386 정보 [http-nio-8080-exec-1] org.apache.catalina.core.ApplicationContext.log servlet context 속성 추가org.apache.jasper.compiler.StringInterpreterFactory$DefaultStringInterpreter@2dca5a51
+29-Sep-2025 16:39:34.322 정보 [http-nio-8080-exec-10] org.apache.catalina.core.ApplicationContext.log 뉴스 삭제 중 Exception 발생
+29-Sep-2025 16:52:24.306 정보 [Thread-1] org.apache.catalina.core.ApplicationContext.log servlet context 가 종료됨 !!!!!!!!!!!!!!!!!!!!
+29-Sep-2025 16:57:36.236 정보 [main] org.apache.catalina.core.ApplicationContext.log servlet context 가 시작됨 !!!!!!!!!!!!!!!!!!!!!
+29-Sep-2025 16:57:40.970 정보 [http-nio-8080-exec-1] org.apache.catalina.core.ApplicationContext.log servlet context 속성 추가org.apache.jasper.runtime.JspApplicationContextImpl@38da98fa
+29-Sep-2025 16:57:41.073 정보 [http-nio-8080-exec-1] org.apache.catalina.core.ApplicationContext.log servlet context 속성 추가org.apache.jasper.compiler.ELInterpreterFactory$DefaultELInterpreter@2cb1b77f
+29-Sep-2025 16:57:41.075 정보 [http-nio-8080-exec-1] org.apache.catalina.core.ApplicationContext.log servlet context 속성 추가org.apache.jasper.compiler.StringInterpreterFactory$DefaultStringInterpreter@5954754f
+29-Sep-2025 17:09:57.172 정보 [Thread-1] org.apache.catalina.core.ApplicationContext.log servlet context 가 종료됨 !!!!!!!!!!!!!!!!!!!!
